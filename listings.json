@@ -9593,6 +9593,913 @@
         2028
       ],
       "tags": []
+    },
+    {
+      "mark": "FC",
+      "org": "Fanatics Collectibles",
+      "title": "Game Design Intern",
+      "type": "Internship",
+      "location": "Seattle, WA",
+      "pay": "$27/hr",
+      "due": "",
+      "field": "Design & arts",
+      "details": "Summer 2027 on-site trading card game design internship. Help playtest games, design cards and document findings. Current bachelor's or master's student; strong interest in board games and trading card games required.",
+      "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507816009",
+      "skills": [
+        "game design",
+        "playtesting",
+        "documentation"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "FC",
+      "org": "Fanatics Collectibles",
+      "title": "Industrial Engineering Intern",
+      "type": "Internship",
+      "location": "Sunnyvale, TX",
+      "pay": "Not listed",
+      "due": "",
+      "field": "Engineering",
+      "details": "On-site Summer 2027 manufacturing internship focused on standard work, time studies, process documentation and continuous improvement. Pursuing industrial, manufacturing or a related engineering degree.",
+      "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507650009",
+      "skills": [
+        "industrial engineering",
+        "process mapping",
+        "time studies",
+        "Lean manufacturing"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "FC",
+      "org": "Fanatics Collectibles",
+      "title": "Legal Intern",
+      "type": "Internship",
+      "location": "New York, NY",
+      "pay": "$27/hr",
+      "due": "",
+      "field": "Law & policy",
+      "details": "Summer 2027 in-house legal internship covering research, licensing, commercial agreements and legal operations. Current JD enrollment required; 2L preferred.",
+      "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507830009",
+      "skills": [
+        "legal research",
+        "writing",
+        "Microsoft Office"
+      ],
+      "levels": [
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "FC",
+      "org": "Fanatics Collectibles",
+      "title": "Manufacturing Automation & Controls Intern",
+      "type": "Internship",
+      "location": "Sunnyvale, TX",
+      "pay": "Not listed",
+      "due": "",
+      "field": "Engineering",
+      "details": "June 7–August 13, 2027, five days per week on site. Support preventive maintenance, detection-system integration, PLCs, sensors and equipment troubleshooting. Technical degree or equivalent hands-on experience accepted.",
+      "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507793009",
+      "skills": [
+        "PLCs",
+        "electronics",
+        "mechanical systems",
+        "pneumatics",
+        "troubleshooting"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "FC",
+      "org": "Fanatics Collectibles",
+      "title": "Manufacturing Engineering & Capital Projects Intern",
+      "type": "Internship",
+      "location": "Sunnyvale, TX",
+      "pay": "Not listed",
+      "due": "",
+      "field": "Engineering",
+      "details": "June 7–August 13, 2027, on-site internship supporting manufacturing engineering, equipment capability and capital projects in trading-card production.",
+      "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507781009",
+      "skills": [
+        "manufacturing engineering",
+        "project management",
+        "process improvement"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "FC",
+      "org": "Fanatics Collectibles",
+      "title": "Product Management Intern",
+      "type": "Internship",
+      "location": "Seattle, WA",
+      "pay": "$27/hr",
+      "due": "",
+      "field": "Technology",
+      "details": "Summer 2027 product management internship in Fanatics Collectibles' Seattle operation. Review the official listing for team-specific degree and application requirements.",
+      "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507819009",
+      "skills": [
+        "product management",
+        "research",
+        "communication"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "FC",
+      "org": "Fanatics Collectibles",
+      "title": "Product Management Intern, Card Tech",
+      "type": "Internship",
+      "location": "New York, NY",
+      "pay": "$27/hr",
+      "due": "",
+      "field": "Technology",
+      "details": "Summer 2027 product management internship supporting card technology. Review the official listing for current degree, schedule and work-authorization requirements.",
+      "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4519886009",
+      "skills": [
+        "product management",
+        "technology",
+        "communication"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "F&P",
+      "org": "Fehr & Peers",
+      "title": "Transportation Internship — Bay Area",
+      "type": "Internship",
+      "location": "San Francisco, CA; Oakland, CA",
+      "pay": "Not listed",
+      "due": "",
+      "field": "Engineering",
+      "details": "On-site transportation planning and engineering internship. Junior, senior or master's enrollment in civil or transportation engineering, planning, geography, public policy, economics, sociology, statistics, anthropology, design, data science, GIS or a related field.",
+      "url": "https://jobs.lever.co/fehrandpeers/0de96e34-753e-4632-9ccb-4e905ee91ee4",
+      "skills": [
+        "transportation planning",
+        "Excel",
+        "GIS",
+        "data analysis"
+      ],
+      "levels": [
+        "Junior",
+        "Senior",
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "F&P",
+      "org": "Fehr & Peers",
+      "title": "Transportation Internship — San Diego",
+      "type": "Internship",
+      "location": "San Diego, CA",
+      "pay": "Not listed",
+      "due": "",
+      "field": "Engineering",
+      "details": "On-site Summer 2027 transportation planning and engineering internship. Junior, senior or master's students across engineering, planning, policy, social science, design, data and GIS fields are considered.",
+      "url": "https://jobs.lever.co/fehrandpeers/3f7375ac-1762-4f57-9a12-56687b5cf891",
+      "skills": [
+        "transportation planning",
+        "Excel",
+        "GIS",
+        "communication"
+      ],
+      "levels": [
+        "Junior",
+        "Senior",
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "F&P",
+      "org": "Fehr & Peers",
+      "title": "Transportation Internship — Washington, DC",
+      "type": "Internship",
+      "location": "Washington, DC",
+      "pay": "Not listed",
+      "due": "",
+      "field": "Engineering",
+      "details": "On-site Summer 2027 transportation planning and engineering internship with work that may include traffic operations, transit planning, community engagement and data analysis.",
+      "url": "https://jobs.lever.co/fehrandpeers/1590be98-3787-4e37-925b-564cae50d042",
+      "skills": [
+        "transportation planning",
+        "data analysis",
+        "communication"
+      ],
+      "levels": [
+        "Junior",
+        "Senior",
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "F&P",
+      "org": "Fehr & Peers",
+      "title": "Transportation Internship — Orange County",
+      "type": "Internship",
+      "location": "Orange County, CA",
+      "pay": "Not listed",
+      "due": "",
+      "field": "Engineering",
+      "details": "On-site Summer 2027 transportation planning and engineering internship for junior, senior or master's students in a broad range of technical, policy, social science and design majors.",
+      "url": "https://jobs.lever.co/fehrandpeers/5c6a5d09-3a89-4069-bae5-fa138b67a4aa",
+      "skills": [
+        "transportation planning",
+        "Excel",
+        "GIS"
+      ],
+      "levels": [
+        "Junior",
+        "Senior",
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "F&P",
+      "org": "Fehr & Peers",
+      "title": "Transportation Internship — Sacramento/Roseville",
+      "type": "Internship",
+      "location": "Sacramento, CA; Roseville, CA",
+      "pay": "Not listed",
+      "due": "",
+      "field": "Engineering",
+      "details": "On-site Summer 2027 transportation planning and engineering internship. Interns perform work similar to entry-level staff and receive continuous feedback.",
+      "url": "https://jobs.lever.co/fehrandpeers/eaac4489-7f75-4b58-a0b6-27dcc08396e7",
+      "skills": [
+        "transportation planning",
+        "data analysis",
+        "GIS"
+      ],
+      "levels": [
+        "Junior",
+        "Senior",
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "F&P",
+      "org": "Fehr & Peers",
+      "title": "Transportation Internship — Orlando",
+      "type": "Internship",
+      "location": "Orlando, FL",
+      "pay": "Not listed",
+      "due": "",
+      "field": "Engineering",
+      "details": "On-site Summer 2027 transportation planning and engineering internship. Degrees considered include engineering, planning, geography, public policy, economics, sociology, statistics, anthropology, design, data science and GIS.",
+      "url": "https://jobs.lever.co/fehrandpeers/248aaebe-1da9-4f91-a793-88849f5487b3",
+      "skills": [
+        "transportation planning",
+        "Excel",
+        "GIS"
+      ],
+      "levels": [
+        "Junior",
+        "Senior",
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "F&P",
+      "org": "Fehr & Peers",
+      "title": "Transportation Internship — Riverside",
+      "type": "Internship",
+      "location": "Riverside, CA",
+      "pay": "Not listed",
+      "due": "",
+      "field": "Engineering",
+      "details": "On-site Summer 2027 transportation planning and engineering internship with traffic, mobility, transit and community-focused project exposure.",
+      "url": "https://jobs.lever.co/fehrandpeers/144326a3-774b-4bf2-8248-fc33f3850282",
+      "skills": [
+        "transportation planning",
+        "data analysis",
+        "communication"
+      ],
+      "levels": [
+        "Junior",
+        "Senior",
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "F&P",
+      "org": "Fehr & Peers",
+      "title": "Transportation Internship — Los Angeles",
+      "type": "Internship",
+      "location": "Los Angeles, CA",
+      "pay": "$25–$28/hr",
+      "due": "",
+      "field": "Engineering",
+      "details": "On-site internship with work in traffic operations, bicycle and pedestrian plans, transit, modeling and community engagement. Junior, senior or master's students in many engineering, policy, social science, design and data fields are considered.",
+      "url": "https://jobs.lever.co/fehrandpeers/de59e4af-bc9d-4a6b-bf5c-c3b6fb9f6a30",
+      "skills": [
+        "transportation planning",
+        "Excel",
+        "ArcGIS",
+        "AutoCAD",
+        "data analysis"
+      ],
+      "levels": [
+        "Junior",
+        "Senior",
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "F&P",
+      "org": "Fehr & Peers",
+      "title": "Transportation Internship — Seattle",
+      "type": "Internship",
+      "location": "Seattle, WA",
+      "pay": "Not listed",
+      "due": "",
+      "field": "Engineering",
+      "details": "On-site Summer 2027 transportation internship. A cover letter and responses about interest in transportation planning, engineering or design are required in the application.",
+      "url": "https://jobs.lever.co/fehrandpeers/7d7ae1aa-d77a-40d1-85d1-5ff71f91559a",
+      "skills": [
+        "transportation planning",
+        "communication",
+        "data analysis"
+      ],
+      "levels": [
+        "Junior",
+        "Senior",
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "F&P",
+      "org": "Fehr & Peers",
+      "title": "Transportation Internship — Portland",
+      "type": "Internship",
+      "location": "Portland, OR",
+      "pay": "Not listed",
+      "due": "",
+      "field": "Engineering",
+      "details": "On-site Summer 2027 transportation planning and engineering internship with entry-level-style project responsibilities and ongoing feedback.",
+      "url": "https://jobs.lever.co/fehrandpeers/46994aaf-a1cd-4789-a611-e27a60296cf4",
+      "skills": [
+        "transportation planning",
+        "GIS",
+        "data analysis"
+      ],
+      "levels": [
+        "Junior",
+        "Senior",
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "UMG",
+      "org": "Universal Music Group",
+      "title": "Brand & Label Operations Internship Program",
+      "type": "Internship",
+      "location": "Los Angeles, CA; Santa Monica, CA; Miami, FL; New York, NY; Nashville, TN",
+      "pay": "Not listed",
+      "due": "",
+      "field": "Marketing & communications",
+      "details": "June 14–August 20, 2027. Multiple brand, label and operations assignments. Current student at a U.S. two- or four-year institution; undergraduate, graduate and law students considered. Requires U.S. work authorization without current or future sponsorship.",
+      "url": "https://umusic.wd5.myworkdayjobs.com/en-US/umgus/job/Santa-Monica-California/Universal-Music-Group-2027-Summer-Internship-Program--Brand---Label-Opportunities--Operations--Multiple-Locations--CA--FL--NY---TN-_UMG-28539",
+      "skills": [
+        "marketing",
+        "operations",
+        "music business",
+        "communication"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "UMG",
+      "org": "Universal Music Group",
+      "title": "Studio Opportunities Internship Program",
+      "type": "Internship",
+      "location": "New York, NY; Santa Monica, CA; Nashville, TN",
+      "pay": "Not listed",
+      "due": "",
+      "field": "Design & arts",
+      "details": "June 14–August 20, 2027. Studio opportunities for students graduating spring 2027 through fall 2029. Students must arrange local housing and transportation and need U.S. work authorization without sponsorship.",
+      "url": "https://umusic.wd5.myworkdayjobs.com/en-US/umgus/job/New-York-New-York/Universal-Music-Group-2027-Summer-Internship-Program--Studio-Opportunities---Multiple-Locations--CA--NY--TN-_UMG-28532",
+      "skills": [
+        "audio production",
+        "studio operations",
+        "music"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "gradYears": [
+        2027,
+        2028,
+        2029
+      ],
+      "tags": []
+    },
+    {
+      "mark": "UMG",
+      "org": "Universal Music Group",
+      "title": "Global Technology Internship Program",
+      "type": "Internship",
+      "location": "Nashville, TN; Santa Monica, CA; New York, NY",
+      "pay": "Not listed",
+      "due": "",
+      "field": "Technology",
+      "details": "June 14–August 20, 2027. Global technology assignments for current U.S. college, university, graduate or law students. Requires local housing and transportation and U.S. work authorization without sponsorship.",
+      "url": "https://umusic.wd5.myworkdayjobs.com/en-US/UMGUS/job/Nashville-Tennessee/Universal-Music-Group-2027-Summer-Internship-Program--Global-Technology-Opportunities---Multiple-Locations--CA--NY--TN-_UMG-28534",
+      "skills": [
+        "technology",
+        "business process",
+        "data analysis"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "PM",
+      "org": "POP MART",
+      "title": "Summer Internship Program",
+      "type": "Internship",
+      "location": "Culver City, CA",
+      "pay": "$19/hr",
+      "due": "",
+      "field": "All majors",
+      "details": "Ten-week, full-time, on-site program from June 14–August 20, 2027. Departments include wholesale, real estate, retail operations, brand marketing and TikTok/social commerce.",
+      "url": "https://popmart.wd102.myworkdayjobs.com/en-US/popmart/job/Culver-City-CA/XMLNAME-2027-Summer-Internship-Program_JR102492",
+      "skills": [
+        "marketing",
+        "sales",
+        "operations",
+        "research",
+        "social media"
+      ],
+      "levels": [],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "V",
+      "org": "Veeva Systems",
+      "title": "Software Engineer Intern",
+      "type": "Internship",
+      "location": "Pleasanton, CA",
+      "pay": "Not listed",
+      "due": "",
+      "field": "Computer science",
+      "details": "On-site Summer 2027 internship for students graduating spring 2028 or earlier with a bachelor's degree in computer science, data science or a related field. Requires 3.0–4.0 GPA, U.S. work authorization and zero to one year of professional software experience.",
+      "url": "https://jobs.lever.co/veeva/f277bc52-1dd6-4447-ac3b-a6127e625ec7",
+      "skills": [
+        "software engineering",
+        "data science",
+        "programming"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "minGpa": 3,
+      "gradYears": [
+        2027,
+        2028
+      ],
+      "tags": [
+        "No prior experience"
+      ]
+    },
+    {
+      "mark": "D",
+      "org": "The Walt Disney Company",
+      "title": "Finance Intern",
+      "type": "Internship",
+      "location": "Burbank, CA",
+      "pay": "$23/hr",
+      "due": "",
+      "field": "Business & finance",
+      "details": "Full-time approximately June–August 2027. Current college enrollment required; finance, accounting, economics or business coursework and junior or senior standing preferred. Intern provides own housing and transportation and needs unrestricted work authorization.",
+      "url": "https://join.disneycareers.com/global/en/job/10166372/Finance-Intern-Summer-2027",
+      "skills": [
+        "finance",
+        "accounting",
+        "Excel",
+        "PowerPoint",
+        "data visualization"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "LOC",
+      "org": "Library of Congress",
+      "title": "Summer Remote Internship Program",
+      "type": "Internship",
+      "location": "Remote — United States",
+      "pay": "$17.47–$18.79/hr",
+      "due": "",
+      "field": "All majors",
+      "details": "Paid, full-time remote program June 1–August 6, 2027 with projects in communications, constitutional law, IT, quality assurance, literacy, recruiting and user research. U.S. citizens who are current undergraduate or graduate students, including community-college students, or 2026 graduates may apply. Resume and PDF transcript or enrollment proof required; recommendation letters are not required.",
+      "url": "https://www.usajobs.gov/job/897103700",
+      "skills": [
+        "Microsoft Office",
+        "communication",
+        "research"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate",
+        "Recent graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [
+        "Community college"
+      ]
+    },
+    {
+      "mark": "H",
+      "org": "Havas",
+      "title": "Health Network Creative Internship Program",
+      "type": "Internship",
+      "location": "New York, NY",
+      "pay": "Not listed",
+      "due": "",
+      "field": "Marketing & communications",
+      "details": "Ten-week hybrid program June 1–August 6, 2027 in health advertising and communications. Creative interns work on hands-on assignments and are placed based on interests, skills and experience.",
+      "url": "https://havas.wd3.myworkdayjobs.com/en-US/groupexternalcareersite/job/New-York---Midtown/Summer-Internship-Program--Health-Network--Creative-Roles---Summer-2027_JR0102200",
+      "skills": [
+        "creative",
+        "advertising",
+        "communication",
+        "design"
+      ],
+      "levels": [],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "G",
+      "org": "Galderma",
+      "title": "Aesthetics Marketing Intern",
+      "type": "Internship",
+      "location": "Orange County, CA",
+      "pay": "$35/hr",
+      "due": "",
+      "field": "Marketing & communications",
+      "details": "Hybrid internship May 31–July 23, 2027 with three office days weekly. Current bachelor's or master's student; marketing, business, communications or related fields preferred.",
+      "url": "https://galderma.wd3.myworkdayjobs.com/external/job/orange-county/galderma-summer-2027-intern--aesthetics-marketing_jr022306-1",
+      "skills": [
+        "marketing",
+        "research",
+        "project management",
+        "communication"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "VSI",
+      "org": "Varda Space Industries",
+      "title": "Pharmaceutical Lab Intern — Crystallization",
+      "type": "Internship",
+      "location": "Los Angeles, CA",
+      "pay": "Not listed",
+      "due": "",
+      "field": "Science",
+      "details": "Full-time on-site internship between May and August supporting small-molecule or biologic crystallization experiments. Current bachelor's or graduate student in chemistry, chemical engineering, materials science, biology, biomedical engineering or a related field; hands-on lab experience required.",
+      "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8040897003",
+      "skills": [
+        "crystallization",
+        "laboratory",
+        "chemistry",
+        "materials science",
+        "data analysis"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "LACC",
+      "org": "Los Angeles County Counsel",
+      "title": "Law Student Summer Internship",
+      "type": "Internship",
+      "location": "Los Angeles, CA; Hybrid",
+      "pay": "Unpaid; school funding or credit may be available",
+      "due": "",
+      "field": "Law & policy",
+      "details": "Hybrid Summer 2027 government-law internship for law students. Divisions include affirmative litigation and consumer protection, government services, and labor and employment. Applications opened in December 2026; interviews begin January 2027.",
+      "url": "https://counsel.lacounty.gov/internship-program/",
+      "skills": [
+        "legal research",
+        "writing",
+        "public law"
+      ],
+      "levels": [
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "LACSD",
+      "org": "Los Angeles County Sanitation Districts",
+      "title": "Environmental Sciences Intern",
+      "type": "Internship",
+      "location": "Whittier, CA",
+      "pay": "Paid; amount not listed",
+      "due": "",
+      "field": "Science",
+      "details": "Full-time Summer 2027 student-worker role for at least 12 weeks. Supports field sampling, environmental monitoring, wastewater data analysis and reporting. Intended for biology, chemistry, environmental science or related students.",
+      "url": "https://www.governmentjobs.com/careers/lacsd/jobs/newprint/5553323",
+      "skills": [
+        "environmental science",
+        "field sampling",
+        "data analysis",
+        "research"
+      ],
+      "levels": [],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "DOJ",
+      "org": "U.S. Department of Justice",
+      "title": "Law Student Summer Internship",
+      "type": "Internship",
+      "location": "Alexandria, VA",
+      "pay": "Unpaid; school credit or public-interest stipend may be available",
+      "due": "2027-01-15",
+      "field": "Law & policy",
+      "details": "Civil and Criminal Division internships involving legal research, writing, case preparation and trial support. U.S. citizens actively enrolled in accredited law school throughout summer 2027; rising second- and third-year students. Applications reviewed on a rolling basis.",
+      "url": "https://www.justice.gov/legal-careers/job/law-student-summer-2027-internship",
+      "skills": [
+        "legal research",
+        "writing",
+        "case preparation"
+      ],
+      "levels": [
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "GFI",
+      "org": "Governing for Impact",
+      "title": "Legal Policy Intern",
+      "type": "Internship",
+      "location": "United States; location not listed",
+      "pay": "Paid; amount not listed",
+      "due": "",
+      "field": "Law & policy",
+      "details": "Full-time, typically eight- to ten-week Summer 2027 legal-policy internship. Interns develop public work product involving administrative law, statutory interpretation and policy development. Strong legal research and writing expected.",
+      "url": "https://governingforimpact.org/wp-content/uploads/2026/11/2027-GFI-Intern-Posting.pdf",
+      "skills": [
+        "legal research",
+        "writing",
+        "policy"
+      ],
+      "levels": [
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "EP",
+      "org": "EP Wealth Advisors",
+      "title": "Marketing Intern",
+      "type": "Internship",
+      "location": "Torrance, CA",
+      "pay": "Paid; amount not listed",
+      "due": "2026-12-31",
+      "field": "Marketing & communications",
+      "details": "Paid ten-week Summer 2027 internship, up to 32 hours weekly. Support marketing, branding, communications and events. Apply by December 31, 2026.",
+      "url": "https://jobs.lever.co/epwealth/31ba8fbf-48c2-4339-9cb3-cccb5e3b51d7",
+      "skills": [
+        "marketing",
+        "branding",
+        "communication",
+        "event coordination"
+      ],
+      "levels": [],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "Z",
+      "org": "Zoox",
+      "title": "UX Researcher Intern, Rider Experience",
+      "type": "Internship",
+      "location": "Foster City, CA; Hybrid",
+      "pay": "$5,500–$7,500/month",
+      "due": "",
+      "field": "Design & arts",
+      "details": "Full-time 12-week Summer 2027 internship. Master's or PhD student in HCI, human factors, information science, psychology, sociology, statistics or related field graduating fall 2027 through summer 2028. Relocation to the Bay Area required; relocation stipend may be available.",
+      "url": "https://jobs.lever.co/zoox/0bb7b3e0-d003-4c08-a00e-c21f6a697c6d",
+      "skills": [
+        "UX research",
+        "qualitative research",
+        "surveys",
+        "statistics",
+        "SQL",
+        "Python",
+        "R"
+      ],
+      "levels": [
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "gradYears": [
+        2027,
+        2028
+      ],
+      "tags": [
+        "Relocation"
+      ]
+    },
+    {
+      "mark": "Z",
+      "org": "Zoox",
+      "title": "Hardware Engineer Intern, Vehicle Development",
+      "type": "Internship",
+      "location": "Foster City, CA; Hybrid",
+      "pay": "$6,500–$8,500/month",
+      "due": "",
+      "field": "Engineering",
+      "details": "Full-time 12-week Summer 2027 vehicle engineering internship. Open to relevant bachelor's through doctoral engineering students graduating fall 2027 through summer 2028. CAD, testing and mechanical or electrical design foundations expected; FSAE or Baja is a bonus. Relocation stipend may be available.",
+      "url": "https://jobs.lever.co/zoox/0accbf9e-9b09-4733-b495-fb6dce13ba62",
+      "skills": [
+        "CAD",
+        "GD&T",
+        "testing",
+        "Python",
+        "MATLAB",
+        "FSAE"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "gradYears": [
+        2027,
+        2028
+      ],
+      "tags": [
+        "Relocation"
+      ]
+    },
+    {
+      "mark": "Z",
+      "org": "Zoox",
+      "title": "Supply Chain AI Intern",
+      "type": "Internship",
+      "location": "Foster City, CA",
+      "pay": "$5,500–$9,500/month",
+      "due": "",
+      "field": "Business & finance",
+      "details": "Full-time 12-week Summer 2027 internship for master's or MBA students in supply chain, business analytics, information systems, industrial engineering or related fields. Uses supply-chain data, Google Sheets, SAP and AI tools. Housing or relocation assistance may be available based on eligibility.",
+      "url": "https://jobs.lever.co/zoox/1a41e141-7e0b-4474-b4eb-bf89032bd7a8",
+      "skills": [
+        "supply chain",
+        "Google Sheets",
+        "SAP",
+        "data analysis",
+        "AI"
+      ],
+      "levels": [
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing",
+        "Relocation"
+      ]
+    },
+    {
+      "mark": "Z",
+      "org": "Zoox",
+      "title": "Hardware Engineer Intern, Vehicle Systems",
+      "type": "Internship",
+      "location": "Foster City, CA; Hybrid",
+      "pay": "Not listed",
+      "due": "",
+      "field": "Engineering",
+      "details": "Summer 2027 advanced hardware internship spanning vehicle hardware development, quality, reliability or sourcing. Pursuing a relevant electrical, computer, mechanical, systems or industrial engineering degree; business, operations or supply-chain students may fit sourcing assignments.",
+      "url": "https://jobs.lever.co/zoox/0c32245b-f51d-40d2-8e57-a0be1b744c5b",
+      "skills": [
+        "hardware engineering",
+        "quality",
+        "reliability",
+        "sourcing"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
     }
   ]
 }

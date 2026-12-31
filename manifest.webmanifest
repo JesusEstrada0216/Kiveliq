@@ -1,0 +1,13 @@
+{
+  "name": "LaunchPath Student Opportunities",
+  "short_name": "LaunchPath",
+  "description": "Free internships, scholarships, programs and early-career opportunities for students.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f9f8f5",
+  "theme_color": "#5941ce",
+  "icons": [
+    {"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}
+  ]
+}
