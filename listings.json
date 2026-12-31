@@ -11,7 +11,13 @@
       "due": "2027-01-06",
       "field": "Research",
       "details": "Spend ten weeks at a national lab. Full-time undergraduates should check GPA and credit minimums. First-year applicants need 12 college credits including six in STEM. Recommendations are due by 5 p.m. ET with the application.",
-      "url": "https://science.osti.gov/wdts/suli/"
+      "url": "https://science.osti.gov/wdts/suli/",
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "levels": [
+        "Freshman",
+        "Undergraduate"
+      ]
     },
     {
       "mark": "GA",
@@ -23,7 +29,12 @@
       "due": "",
       "field": "Engineering",
       "details": "Ten weeks starting June 1 or June 21. Continuing engineering students with CAD, Formula SAE or aircraft design experience are encouraged. A 3.0 GPA is preferred.",
-      "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?PageType=JobDetails&jobid=5238580&partnerid=25539&siteid=5313"
+      "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?PageType=JobDetails&gh_src=Community+Development+Foundation+job+board&jobid=5238580&partnerid=25539&siteid=5313",
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "levels": [
+        "Undergraduate"
+      ]
     },
     {
       "mark": "NASA",
@@ -35,7 +46,13 @@
       "due": "2027-03-01",
       "field": "STEM",
       "details": "Work with a NASA mentor from June 7 to August 13. U.S. citizens with a 3.0 GPA who will be 18 by the start date can explore project-specific requirements. Complete the Gateway profile by 11:59 p.m. ET. No recommendation letter required.",
-      "url": "https://www.nasa.gov/learning-resources/internship-programs/"
+      "url": "https://www.nasa.gov/learning-resources/internship-programs/",
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ]
     },
     {
       "mark": "AF",
@@ -47,7 +64,12 @@
       "due": "2027-01-11",
       "field": "Research",
       "details": "Full-time, on-site research. U.S. citizens studying at least half time in spring and in good standing can apply. Minimum age 16 by the deadline, 18 for California. Prepare a résumé and transcripts. A recommendation is encouraged. Due 11:59 p.m. CT.",
-      "url": "https://afrlscholars.usra.edu/scholarsprogram/dates/"
+      "url": "https://afrlscholars.usra.edu/scholarsprogram/dates/",
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "levels": [
+        "Undergraduate"
+      ]
     },
     {
       "mark": "RL",
@@ -59,7 +81,12 @@
       "due": "",
       "field": "Engineering",
       "details": "Update turbopump drawings and analyze test data. Relevant engineering or physics degree in progress, GPA of 3.0 or higher, three months of applied experience and a semester remaining. Commit to 12 weeks on site.",
-      "url": "https://rocketlabcorp.com/careers/positions/turbomachinery-intern-summer-2027-long-beach-ca-7987208003/"
+      "url": "https://rocketlabcorp.com/careers/positions/turbomachinery-intern-summer-2027-long-beach-ca-7987208003/",
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "levels": [
+        "Undergraduate"
+      ]
     },
     {
       "mark": "HSF",
@@ -72,7 +99,12 @@
       "field": "All majors",
       "details": "Show leadership and commitment to the Hispanic community. College applicants need a 2.5 GPA, eligible immigration status, full-time enrollment in 2027–28 and FAFSA. Awards depend on funding and need.",
       "opens": "2027-01-05",
-      "url": "https://www.hsf.net/scholarship/"
+      "url": "https://www.hsf.net/scholarship/",
+      "added": "2026-12-30",
+      "term": "2027–28",
+      "levels": [
+        "Undergraduate"
+      ]
     },
     {
       "mark": "FF",
@@ -84,7 +116,12 @@
       "due": "",
       "field": "Engineering",
       "details": "Help prepare launch equipment and procedures. Engineering, science or math students and recent graduates should be ready for outdoor work and overtime. Export restrictions apply.",
-      "url": "https://fireflyspace.com/careers/?job=JR100485"
+      "url": "https://fireflyspace.com/careers/?job=JR100485",
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "levels": [
+        "Undergraduate"
+      ]
     },
     {
       "mark": "ME",
@@ -96,7 +133,12 @@
       "due": "2027-02-15",
       "field": "Engineering",
       "details": "ASME membership and full-time study required. Students in related majors must take at least 25% of credits each semester through mechanical engineering. Recommendations due February 19.",
-      "url": "https://www.asme.org/asme-programs/students-and-faculty/scholarships/4-year-baccalaureate-graduate-students"
+      "url": "https://www.asme.org/asme-programs/students-and-faculty/scholarships/4-year-baccalaureate-graduate-students",
+      "added": "2026-12-30",
+      "term": "2027–28",
+      "levels": [
+        "Undergraduate"
+      ]
     },
     {
       "mark": "V",
@@ -108,7 +150,12 @@
       "due": "",
       "field": "Engineering",
       "details": "On-site summer work for enrolled students. Review the fluid mechanics, thermodynamics and numerical methods prerequisites. CFD, Linux and Python or MATLAB experience required.",
-      "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010632003"
+      "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010632003",
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "levels": [
+        "Undergraduate"
+      ]
     },
     {
       "mark": "M",
@@ -120,19 +167,12 @@
       "due": "",
       "field": "Engineering",
       "details": "Spend 12 weeks in person working on aircraft and vehicle design. Enrolled aerospace or related engineering students should check export eligibility.",
-      "url": "https://job-boards.greenhouse.io/machindustries/jobs/4420631009"
-    },
-    {
-      "mark": "J",
-      "org": "Joby Aviation & DART",
-      "title": "Aircraft Maintenance Apprentice",
-      "type": "Apprenticeship",
-      "location": "Watsonville / Marina, CA",
-      "pay": "Paid",
-      "due": "",
-      "field": "Aviation",
-      "details": "A one-to-three-year route toward FAA airframe and powerplant exams. Requires U.S. work eligibility and daily on-site availability. Check cohort availability before planning a move.",
-      "url": "https://mbdart.org/opportunity/aircraft-maintenance-apprentice/"
+      "url": "https://job-boards.greenhouse.io/machindustries/jobs/4420631009",
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "levels": [
+        "Undergraduate"
+      ]
     },
     {
       "mark": "UA",
@@ -144,7 +184,3162 @@
       "due": "",
       "field": "Aviation",
       "details": "Two-year full-time training pathway. External applicants first need a qualifying Utility Specialist job. Eligible employees bid for openings by seniority. Check station availability.",
-      "url": "https://careers.united.com/us/en/calibrate"
+      "url": "https://careers.united.com/us/en/calibrate",
+      "added": "2026-12-30",
+      "term": "Multi-year",
+      "levels": []
+    },
+    {
+      "mark": "FC",
+      "org": "Fanatics Collectibles",
+      "title": "Intern - Accounting & Finance Automation Intern",
+      "type": "Internship",
+      "location": "Los Angeles, CA",
+      "pay": "$27/hr",
+      "due": "",
+      "field": "Finance & accounting",
+      "details": "Study level mentioned by the employer: Undergraduate.",
+      "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4515586009",
+      "skills": [
+        "Python",
+        "Excel",
+        "SQL",
+        "accounting",
+        "finance"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "R",
+      "org": "Robinhood",
+      "title": "Financial Reporting Intern",
+      "type": "Internship",
+      "location": "Menlo Park, CA",
+      "pay": "$29/hr",
+      "due": "",
+      "field": "Finance & accounting",
+      "details": "Study level mentioned by the employer: Undergraduate. Graduation date in winter 2027 or spring 2028.",
+      "url": "https://job-boards.greenhouse.io/robinhood/jobs/8475675",
+      "skills": [
+        "Excel",
+        "project management",
+        "accounting",
+        "finance",
+        "research"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "FC",
+      "org": "Fanatics Collectibles",
+      "title": "Accounting & Controllership Intern Intern",
+      "type": "Internship",
+      "location": "New York, NY",
+      "pay": "$27/hr",
+      "due": "",
+      "field": "Finance & accounting",
+      "details": "Study level mentioned by the employer: Undergraduate.",
+      "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507797009",
+      "skills": [
+        "Excel",
+        "accounting",
+        "finance"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "R",
+      "org": "Robinhood",
+      "title": "Internal Audit Intern",
+      "type": "Internship",
+      "location": "Chicago, IL; Menlo Park, CA",
+      "pay": "$29–33/hr",
+      "due": "",
+      "field": "Finance & accounting",
+      "details": "Study level mentioned by the employer: Undergraduate, Graduate. Graduation date in winter 2027 or summer 2028.",
+      "url": "https://job-boards.greenhouse.io/robinhood/jobs/8412547",
+      "skills": [
+        "Python",
+        "SQL",
+        "finance",
+        "writing"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "AI",
+      "org": "Anduril Industries",
+      "title": "Brand Marketing Intern",
+      "type": "Internship",
+      "location": "Costa Mesa, California",
+      "pay": "$24 - $40/hr",
+      "due": "",
+      "field": "Marketing & communications",
+      "details": "Study level mentioned by the employer: Senior, Undergraduate, Graduate.",
+      "url": "https://job-boards.greenhouse.io/andurilindustries/jobs/5261731007",
+      "skills": [
+        "journalism",
+        "communications",
+        "marketing",
+        "research"
+      ],
+      "levels": [
+        "Senior",
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "O",
+      "org": "OpenSesame",
+      "title": "Marketing Internship",
+      "type": "Internship",
+      "location": "Remote",
+      "pay": "$20/hr",
+      "due": "2027-02-14",
+      "field": "Marketing & communications",
+      "details": "U.S. remote role for students or graduates within the past 12 months.",
+      "url": "https://job-boards.greenhouse.io/opensesame/jobs/8418164",
+      "skills": [
+        "social media",
+        "marketing",
+        "research"
+      ],
+      "levels": [
+        "Recent graduate",
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "SM",
+      "org": "Sony Music Entertainment",
+      "title": "Music Industry Internship",
+      "type": "Internship",
+      "location": "Los Angeles, California",
+      "pay": "$17.20/hr",
+      "due": "2027-01-15",
+      "field": "Media & entertainment",
+      "details": "Sophomore standing or higher. Enrolled associate, bachelor’s and graduate students can apply.",
+      "url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8965995002",
+      "skills": [
+        "marketing"
+      ],
+      "levels": [
+        "Sophomore",
+        "Junior",
+        "Senior",
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "NL",
+      "org": "National Life Insurance Company",
+      "title": "Digital Marketing Intern",
+      "type": "Internship",
+      "location": "Addison, TX; Montpelier, VT",
+      "pay": "$19 - $28/hr",
+      "due": "",
+      "field": "Marketing & communications",
+      "details": "Check the employer’s posting for student eligibility and application materials.",
+      "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4403684009",
+      "skills": [
+        "Photoshop",
+        "social media",
+        "graphic design",
+        "communications",
+        "marketing"
+      ],
+      "levels": [],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "G",
+      "org": "GoFundMe",
+      "title": "Social & Community Intern",
+      "type": "Internship",
+      "location": "San Francisco, CA",
+      "pay": "$30/hr",
+      "due": "",
+      "field": "Marketing & communications",
+      "details": "Study level mentioned by the employer: Undergraduate.",
+      "url": "https://job-boards.greenhouse.io/gofundme/jobs/8380150",
+      "skills": [
+        "marketing"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "G",
+      "org": "GoFundMe",
+      "title": "Revenue Enablement Intern",
+      "type": "Internship",
+      "location": "San Diego, CA",
+      "pay": "$30/hr",
+      "due": "",
+      "field": "Business & sales",
+      "details": "Study level mentioned by the employer: Undergraduate.",
+      "url": "https://job-boards.greenhouse.io/gofundme/jobs/8380287",
+      "skills": [
+        "project management",
+        "communications",
+        "marketing"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "RL",
+      "org": "Rocket Lab",
+      "title": "People & Culture Intern",
+      "type": "Internship",
+      "location": "Long Beach, CA",
+      "pay": "$25/hr",
+      "due": "",
+      "field": "Human resources & education",
+      "details": "Study level mentioned by the employer: Undergraduate, Graduate.",
+      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990245003",
+      "skills": [
+        "Excel",
+        "PowerPoint"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "RL",
+      "org": "Rocket Lab",
+      "title": "Total Rewards Intern",
+      "type": "Internship",
+      "location": "Long Beach, CA",
+      "pay": "$25/hr",
+      "due": "",
+      "field": "Human resources & education",
+      "details": "Study level mentioned by the employer: Undergraduate, Graduate.",
+      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8208976003",
+      "skills": [
+        "Excel",
+        "PowerPoint"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "FC",
+      "org": "Fanatics Collectibles",
+      "title": "Strategic Finance Intern Intern",
+      "type": "Internship",
+      "location": "Los Angeles, CA",
+      "pay": "$27/hr",
+      "due": "",
+      "field": "Finance & accounting",
+      "details": "Study level mentioned by the employer: Undergraduate. Graduation date in 2028.",
+      "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507802009",
+      "skills": [
+        "Python",
+        "Excel",
+        "SQL",
+        "PowerPoint",
+        "economics",
+        "accounting",
+        "finance"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "G",
+      "org": "GoFundMe",
+      "title": "Finance Intern",
+      "type": "Internship",
+      "location": "San Francisco, CA",
+      "pay": "$30/hr",
+      "due": "",
+      "field": "Finance & accounting",
+      "details": "Study level mentioned by the employer: Undergraduate.",
+      "url": "https://job-boards.greenhouse.io/gofundme/jobs/8379980",
+      "skills": [
+        "Excel",
+        "economics",
+        "accounting",
+        "finance",
+        "research"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "R",
+      "org": "RCLCO",
+      "title": "Intern, Investments & Portfolio Management",
+      "type": "Internship",
+      "location": "Los Angeles, CA",
+      "pay": "$5,800/month",
+      "due": "",
+      "field": "Finance & accounting",
+      "details": "For rising seniors in a quantitative field such as economics or finance.",
+      "url": "https://job-boards.greenhouse.io/rclco/jobs/8243963",
+      "skills": [
+        "Excel",
+        "PowerPoint",
+        "economics",
+        "finance",
+        "research"
+      ],
+      "levels": [
+        "Senior"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "E",
+      "org": "Endeavour",
+      "title": "Endeavour - 2027 Summer FP&A Analyst Intern",
+      "type": "Internship",
+      "location": "Remote - US",
+      "pay": "See posting",
+      "due": "",
+      "field": "Finance & accounting",
+      "details": "Study level mentioned by the employer: Senior.",
+      "url": "https://job-boards.greenhouse.io/summer_intern_program/jobs/4533281009",
+      "skills": [
+        "Excel",
+        "economics",
+        "accounting",
+        "finance"
+      ],
+      "levels": [
+        "Senior"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "R",
+      "org": "Robinhood",
+      "title": "Financial Analyst Intern",
+      "type": "Internship",
+      "location": "New York, NY",
+      "pay": "$29/hr",
+      "due": "",
+      "field": "Finance & accounting",
+      "details": "Study level mentioned by the employer: Undergraduate. Graduation date of winter 2027 or spring 2028.",
+      "url": "https://job-boards.greenhouse.io/robinhood/jobs/8430220",
+      "skills": [
+        "Excel",
+        "accounting",
+        "finance",
+        "research"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "F",
+      "org": "Freeform",
+      "title": "Electrical Engineering Intern",
+      "type": "Internship",
+      "location": "Los Angeles, CA",
+      "pay": "From $32/hr",
+      "due": "",
+      "field": "Engineering",
+      "details": "Study level mentioned by the employer: Undergraduate.",
+      "url": "https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7895657003",
+      "skills": [],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "RL",
+      "org": "Rocket Lab",
+      "title": "Electrical Engineering Intern",
+      "type": "Internship",
+      "location": "Pasadena, CA",
+      "pay": "$28/hr",
+      "due": "",
+      "field": "Engineering",
+      "details": "Study level mentioned by the employer: Undergraduate, Graduate.",
+      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7998598003",
+      "skills": [
+        "Excel"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "DU",
+      "org": "DoorDash USA",
+      "title": "Electrical Engineer, Intern - Labs",
+      "type": "Internship",
+      "location": "Oakland, CA",
+      "pay": "See posting",
+      "due": "",
+      "field": "Engineering",
+      "details": "Study level mentioned by the employer: Undergraduate, Graduate. Graduation window: fall 2027 to summer 2028.",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8274095",
+      "skills": [
+        "Python",
+        "Excel"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "RL",
+      "org": "Rocket Lab",
+      "title": "Electrical Engineering Intern",
+      "type": "Internship",
+      "location": "Long Beach, CA",
+      "pay": "$28/hr",
+      "due": "",
+      "field": "Engineering",
+      "details": "Study level mentioned by the employer: Undergraduate, Graduate.",
+      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990683003",
+      "skills": [
+        "Python",
+        "computer science"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "AI",
+      "org": "Anduril Industries",
+      "title": "Electrical Engineer Intern",
+      "type": "Internship",
+      "location": "Atlanta, Georgia; Boston, Massachusetts; Broomfield, Colorado; Colorado Springs, Colorado; Costa Mesa, California; Fort Collins, Colorado; Irvine, California; Reston, Virginia; Seattle, Washington",
+      "pay": "$30 - $45/hr",
+      "due": "",
+      "field": "Engineering",
+      "details": "Study level mentioned by the employer: Undergraduate, Graduate.",
+      "url": "https://job-boards.greenhouse.io/andurilindustries/jobs/5148101007",
+      "skills": [
+        "Python",
+        "communications"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "KP",
+      "org": "Kairos Power",
+      "title": "Electrical Engineering Internship",
+      "type": "Internship",
+      "location": "Alameda, CA, Albuquerque, NM or Oak Ridge, TN",
+      "pay": "$31-35/hr",
+      "due": "",
+      "field": "Engineering",
+      "details": "Candidate pool for anticipated openings. Check the employer’s location and degree requirements.",
+      "url": "https://job-boards.greenhouse.io/kairospower/jobs/6123657004",
+      "skills": [
+        "Excel",
+        "PowerPoint",
+        "data analysis",
+        "mechanical engineering",
+        "research"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "F",
+      "org": "Freeform",
+      "title": "Mechanical Engineering Intern",
+      "type": "Internship",
+      "location": "Los Angeles, CA",
+      "pay": "From $30/hr",
+      "due": "",
+      "field": "Engineering",
+      "details": "Study level mentioned by the employer: Undergraduate.",
+      "url": "https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7894117003",
+      "skills": [
+        "aerospace",
+        "mechanical engineering"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "MI",
+      "org": "Mach Industries",
+      "title": "Engineering Internship, Mechanical",
+      "type": "Internship",
+      "location": "Huntington Beach, California; San Francisco, California; San Luis Obispo, California; Victorville, California",
+      "pay": "$30 - $55/hr",
+      "due": "",
+      "field": "Engineering",
+      "details": "Check the employer’s posting for student eligibility and application materials.",
+      "url": "https://job-boards.greenhouse.io/machindustries/jobs/4420611009",
+      "skills": [
+        "Excel",
+        "CAD",
+        "research"
+      ],
+      "levels": [],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "D",
+      "org": "Divergent",
+      "title": "Engineering Intern",
+      "type": "Internship",
+      "location": "Torrance, California",
+      "pay": "$38 - $45/hr",
+      "due": "",
+      "field": "Engineering",
+      "details": "Study level mentioned by the employer: Undergraduate, Graduate.",
+      "url": "https://job-boards.greenhouse.io/divergent/jobs/5350151008",
+      "skills": [
+        "Python",
+        "MATLAB",
+        "CAD",
+        "SolidWorks",
+        "aerospace",
+        "mechanical engineering",
+        "computer science"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "DU",
+      "org": "DoorDash USA",
+      "title": "Mechanical Engineering, Intern - Labs",
+      "type": "Internship",
+      "location": "Oakland, CA",
+      "pay": "See posting",
+      "due": "",
+      "field": "Engineering",
+      "details": "Study level mentioned by the employer: Undergraduate, Graduate.",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8313401",
+      "skills": [
+        "Excel",
+        "CAD",
+        "SolidWorks",
+        "aerospace",
+        "mechanical engineering"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "F",
+      "org": "Freeform",
+      "title": "Manufacturing Engineering Intern, CNC Machining",
+      "type": "Internship",
+      "location": "Los Angeles, CA",
+      "pay": "From $30/hr",
+      "due": "",
+      "field": "Engineering",
+      "details": "Study level mentioned by the employer: Undergraduate.",
+      "url": "https://job-boards.greenhouse.io/freeformfuturecorp/jobs/8004101003",
+      "skills": [
+        "CAD",
+        "aerospace"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "F",
+      "org": "Freeform",
+      "title": "Manufacturing Engineering Intern",
+      "type": "Internship",
+      "location": "Los Angeles, CA",
+      "pay": "From $30/hr",
+      "due": "",
+      "field": "Engineering",
+      "details": "Study level mentioned by the employer: Undergraduate.",
+      "url": "https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7895700003",
+      "skills": [
+        "aerospace"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "AI",
+      "org": "Anduril Industries",
+      "title": "Mechanical Engineer Intern",
+      "type": "Internship",
+      "location": "Atlanta, Georgia; Boston, Massachusetts; Broomfield, Colorado; Colorado Springs, Colorado; Costa Mesa, California; Fort Collins, Colorado; Irvine, California; Reston, Virginia; Seattle, Washington",
+      "pay": "$30 - $45/hr",
+      "due": "",
+      "field": "Engineering",
+      "details": "Study level mentioned by the employer: Undergraduate, Graduate.",
+      "url": "https://job-boards.greenhouse.io/andurilindustries/jobs/5153187007",
+      "skills": [
+        "CAD",
+        "SolidWorks",
+        "communications",
+        "mechanical engineering"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "PE",
+      "org": "Peak Energy",
+      "title": "Mechanical Design Intern",
+      "type": "Internship",
+      "location": "Burlingame, California",
+      "pay": "$35/hr",
+      "due": "",
+      "field": "Engineering",
+      "details": "Check the employer’s posting for student eligibility and application materials.",
+      "url": "https://job-boards.greenhouse.io/peakenergy/jobs/5317339007",
+      "skills": [
+        "MATLAB",
+        "CAD",
+        "communications",
+        "mechanical engineering"
+      ],
+      "levels": [],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "GM",
+      "org": "General Matter",
+      "title": "Civil Engineering Intern",
+      "type": "Internship",
+      "location": "Los Angeles, CA",
+      "pay": "$30–$40/hr",
+      "due": "",
+      "field": "Construction & architecture",
+      "details": "Study level mentioned by the employer: Undergraduate, Graduate.",
+      "url": "https://job-boards.greenhouse.io/generalmatter/jobs/5377122008",
+      "skills": [
+        "civil engineering"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "S",
+      "org": "SpaceX",
+      "title": "Civil Engineering Internship",
+      "type": "Internship",
+      "location": "Multiple SpaceX sites",
+      "pay": "From $28/hr",
+      "due": "",
+      "field": "Engineering",
+      "details": "Study level mentioned by the employer: Freshman, Sophomore, Junior, Senior, Undergraduate, Graduate.",
+      "url": "https://job-boards.greenhouse.io/spacex/jobs/8636144002",
+      "skills": [
+        "communications",
+        "aerospace",
+        "civil engineering"
+      ],
+      "levels": [
+        "Freshman",
+        "Sophomore",
+        "Junior",
+        "Senior",
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "KP",
+      "org": "Kairos Power",
+      "title": "Civil Engineering Internship",
+      "type": "Internship",
+      "location": "Alameda, CA, Albuquerque, NM or Oak Ridge TN",
+      "pay": "$31-33/hr",
+      "due": "",
+      "field": "Construction & architecture",
+      "details": "Candidate pool for anticipated openings. Check the employer’s location and degree requirements.",
+      "url": "https://job-boards.greenhouse.io/kairospower/jobs/6123620004",
+      "skills": [
+        "Python",
+        "Excel",
+        "CAD",
+        "SolidWorks",
+        "PowerPoint",
+        "civil engineering",
+        "research"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "LE",
+      "org": "Langan Engineering & Environmental Services",
+      "title": "Intern/Co-op – Geotechnical Engineering",
+      "type": "Internship",
+      "location": "Irvine, California",
+      "pay": "$25 - $32/hr",
+      "due": "",
+      "field": "Construction & architecture",
+      "details": "Study level mentioned by the employer: Undergraduate.",
+      "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4382663009",
+      "skills": [],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "GM",
+      "org": "General Matter",
+      "title": "Architectural Engineering Intern",
+      "type": "Internship",
+      "location": "Los Angeles, CA",
+      "pay": "$28–$40/hr",
+      "due": "",
+      "field": "Construction & architecture",
+      "details": "Study level mentioned by the employer: Junior, Senior, Recent graduate.",
+      "url": "https://job-boards.greenhouse.io/generalmatter/jobs/5377117008",
+      "skills": [
+        "Python"
+      ],
+      "levels": [
+        "Junior",
+        "Senior",
+        "Recent graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "A",
+      "org": "ACLU",
+      "title": "Legal Intern, SCOTUS Docket",
+      "type": "Internship",
+      "location": "Hybrid · New York, NY, San Francisco, CA or Remote",
+      "pay": "Conditional stipend",
+      "due": "",
+      "field": "Law & public policy",
+      "details": "Check funding and enrollment rules. The priority deadline has passed. Applications continue while the listing is open.",
+      "url": "https://job-boards.greenhouse.io/acluinternships/jobs/8843060002",
+      "skills": [
+        "research",
+        "writing"
+      ],
+      "levels": [
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "A",
+      "org": "ACLU",
+      "title": "Legal Intern, Disability Rights Program",
+      "type": "Internship",
+      "location": "Hybrid / remote · Washington D.C. or San Francisco CA",
+      "pay": "Conditional stipend",
+      "due": "",
+      "field": "Law & public policy",
+      "details": "Check funding and enrollment rules. The priority deadline has passed. Applications continue while the listing is open.",
+      "url": "https://job-boards.greenhouse.io/acluinternships/jobs/8846199002",
+      "skills": [
+        "research",
+        "writing"
+      ],
+      "levels": [
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "R",
+      "org": "Robinhood",
+      "title": "Government Affairs Intern",
+      "type": "Internship",
+      "location": "Washington, DC",
+      "pay": "$29/hr",
+      "due": "",
+      "field": "Law & public policy",
+      "details": "Study level mentioned by the employer: Undergraduate, Graduate.",
+      "url": "https://job-boards.greenhouse.io/robinhood/jobs/8415762",
+      "skills": [
+        "political science",
+        "economics",
+        "communications",
+        "finance"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "S",
+      "org": "Secretariat",
+      "title": "Intern, Damages & Valuations",
+      "type": "Internship",
+      "location": "Los Angeles, California",
+      "pay": "$20 - $30/hr",
+      "due": "",
+      "field": "Finance & accounting",
+      "details": "Study level mentioned by the employer: Undergraduate, Graduate.",
+      "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4401579009",
+      "skills": [
+        "Python",
+        "Excel",
+        "SQL",
+        "data analysis",
+        "economics",
+        "statistics",
+        "accounting"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "D",
+      "org": "Divergent",
+      "title": "Legal Intern",
+      "type": "Internship",
+      "location": "Torrance, California",
+      "pay": "$34.73 - $47.75/hr",
+      "due": "",
+      "field": "Law & public policy",
+      "details": "Study level mentioned by the employer: Graduate.",
+      "url": "https://job-boards.greenhouse.io/divergent/jobs/5376576008",
+      "skills": [
+        "aerospace",
+        "research",
+        "writing"
+      ],
+      "levels": [
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "MS",
+      "org": "Muon Space",
+      "title": "Legal Intern",
+      "type": "Internship",
+      "location": "Remote",
+      "pay": "$50/hr",
+      "due": "",
+      "field": "Law & public policy",
+      "details": "Open to first- and second-year law students.",
+      "url": "https://job-boards.greenhouse.io/muonspace/jobs/5253395007",
+      "skills": [
+        "aerospace",
+        "research",
+        "writing"
+      ],
+      "levels": [
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "G",
+      "org": "GoFundMe",
+      "title": "Corporate Affairs Intern",
+      "type": "Internship",
+      "location": "San Francisco, CA",
+      "pay": "$50/hr",
+      "due": "",
+      "field": "Marketing & communications",
+      "details": "Check the employer’s posting for student eligibility and application materials.",
+      "url": "https://job-boards.greenhouse.io/gofundme/jobs/8380023",
+      "skills": [
+        "public relations",
+        "communications",
+        "research"
+      ],
+      "levels": [],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "SM",
+      "org": "Sony Music Entertainment",
+      "title": "Design and Production Internship, Los Angeles - Onsite",
+      "type": "Internship",
+      "location": "Los Angeles, California",
+      "pay": "$17.20/hr",
+      "due": "2027-01-15",
+      "field": "Design & arts",
+      "details": "Sophomore standing or higher. Enrolled associate, bachelor’s and graduate students can apply.",
+      "url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8966042002",
+      "skills": [
+        "JavaScript",
+        "Figma",
+        "Illustrator",
+        "Photoshop",
+        "social media",
+        "graphic design",
+        "marketing"
+      ],
+      "levels": [
+        "Sophomore",
+        "Junior",
+        "Senior",
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "JM",
+      "org": "Jomboy Media",
+      "title": "Social Graphics Internship-",
+      "type": "Internship",
+      "location": "New York, New York",
+      "pay": "Unpaid · credit",
+      "due": "",
+      "field": "Design & arts",
+      "details": "School credit is required.",
+      "url": "https://job-boards.greenhouse.io/jomboymedia/jobs/4478071009",
+      "skills": [
+        "Photoshop",
+        "social media",
+        "graphic design"
+      ],
+      "levels": [],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "HI",
+      "org": "HP IQ",
+      "title": "Experience Design Intern",
+      "type": "Internship",
+      "location": "San Francisco, CA",
+      "pay": "$40–$50/hr",
+      "due": "",
+      "field": "Design & arts",
+      "details": "Check the employer’s posting for student eligibility and application materials.",
+      "url": "https://job-boards.greenhouse.io/hpiq/jobs/6230959004",
+      "skills": [
+        "mechanical engineering",
+        "writing"
+      ],
+      "levels": [],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "PC",
+      "org": "Phoenix Contact",
+      "title": "Creative Media Intern",
+      "type": "Internship",
+      "location": "Middletown, Pennsylvania",
+      "pay": "See posting",
+      "due": "",
+      "field": "Design & arts",
+      "details": "Check the employer’s posting for student eligibility and application materials.",
+      "url": "https://job-boards.greenhouse.io/phoenixcontact/jobs/8241714003",
+      "skills": [
+        "Photoshop",
+        "Premiere Pro",
+        "video editing",
+        "graphic design",
+        "communications",
+        "marketing",
+        "research"
+      ],
+      "levels": [],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "I",
+      "org": "iCapital",
+      "title": "Brand and Communications - Summer 2027 Intern",
+      "type": "Internship",
+      "location": "New York, New York",
+      "pay": "$43.50/hr",
+      "due": "",
+      "field": "Marketing & communications",
+      "details": "Study level mentioned by the employer: Junior, Senior.",
+      "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8949799002",
+      "skills": [
+        "Excel",
+        "PowerPoint",
+        "social media",
+        "project management",
+        "journalism",
+        "communications",
+        "finance"
+      ],
+      "levels": [
+        "Junior",
+        "Senior"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "PF",
+      "org": "Pacific Fusion",
+      "title": "Experimental Physics, X-Ray Diagnostics Internship",
+      "type": "Internship",
+      "location": "San Leandro, CA",
+      "pay": "$30 - $48/hr",
+      "due": "",
+      "field": "Sciences",
+      "details": "For juniors and seniors studying physics or electrical engineering.",
+      "url": "https://job-boards.greenhouse.io/pacificfusion/jobs/4505604009",
+      "skills": [
+        "Python",
+        "Excel",
+        "MATLAB",
+        "CAD",
+        "data analysis",
+        "research",
+        "writing"
+      ],
+      "levels": [
+        "Junior",
+        "Senior",
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "PA",
+      "org": "Precision AQ",
+      "title": "Internship, Market Access Consulting",
+      "type": "Internship",
+      "location": "New York, NY",
+      "pay": "$32/hr",
+      "due": "",
+      "field": "Health & life sciences",
+      "details": "Study level mentioned by the employer: Undergraduate, Graduate.",
+      "url": "https://job-boards.greenhouse.io/precisionaq/jobs/6205781004",
+      "skills": [
+        "Excel",
+        "PowerPoint",
+        "economics",
+        "research"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "G",
+      "org": "GoFundMe",
+      "title": "College Athlete Engagement Intern",
+      "type": "Internship",
+      "location": "San Diego, CA; San Francisco, CA",
+      "pay": "$30/hr",
+      "due": "",
+      "field": "Marketing & communications",
+      "details": "For current college athletes with campus outreach experience.",
+      "url": "https://job-boards.greenhouse.io/gofundme/jobs/8380054",
+      "skills": [],
+      "levels": [],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "H",
+      "org": "Heartflow",
+      "title": "System Test Intern",
+      "type": "Internship",
+      "location": "San Francisco, California",
+      "pay": "$45 to $60/hr",
+      "due": "",
+      "field": "Health & life sciences",
+      "details": "Study level mentioned by the employer: Graduate.",
+      "url": "https://job-boards.greenhouse.io/heartflowinc/jobs/6279613004",
+      "skills": [
+        "Python",
+        "JavaScript",
+        "computer science",
+        "writing"
+      ],
+      "levels": [
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "GM",
+      "org": "General Matter",
+      "title": "Environmental, Health & Safety (EHS) Intern",
+      "type": "Internship",
+      "location": "Los Angeles, CA",
+      "pay": "$28–$36/hr",
+      "due": "",
+      "field": "Health & life sciences",
+      "details": "Study level mentioned by the employer: Undergraduate.",
+      "url": "https://job-boards.greenhouse.io/generalmatter/jobs/5376633008",
+      "skills": [],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "LA",
+      "org": "Lincoln Avenue Communities",
+      "title": "Originations Intern",
+      "type": "Internship",
+      "location": "Santa Monica, CA",
+      "pay": "See posting",
+      "due": "",
+      "field": "Finance & accounting",
+      "details": "Study level mentioned by the employer: Senior. Graduation: spring 2027.",
+      "url": "https://job-boards.greenhouse.io/lincolnavenue/jobs/4485573009",
+      "skills": [
+        "finance",
+        "research"
+      ],
+      "levels": [
+        "Senior"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "SP",
+      "org": "Southern Poverty Law Center",
+      "title": "Intern, State Community Organizer, Georgia State Office",
+      "type": "Internship",
+      "location": "Atlanta, GA",
+      "pay": "$18.40/hr",
+      "due": "2027-01-08",
+      "field": "Social impact",
+      "details": "Prepare a résumé, cover letter and transcript. Check the local attendance requirement.",
+      "url": "https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8994266002",
+      "skills": [
+        "communications",
+        "research",
+        "writing"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "SP",
+      "org": "Southern Poverty Law Center",
+      "title": "Intern, Justice, Equity, Diversity & Inclusion - JEDI",
+      "type": "Internship",
+      "location": "Atlanta, GA; Jackson, MS; New Orleans, LA; Miami, FL; Montgomery, AL; Washington, D.C.",
+      "pay": "$18.40/hr",
+      "due": "2027-01-04",
+      "field": "Social impact",
+      "details": "Prepare a résumé, cover letter and transcript. Include work samples.",
+      "url": "https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8985982002",
+      "skills": [
+        "communications",
+        "research",
+        "writing"
+      ],
+      "levels": [
+        "Sophomore",
+        "Junior",
+        "Senior",
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "D",
+      "org": "Divergent",
+      "title": "Learning Architecture and Design Intern",
+      "type": "Internship",
+      "location": "Torrance, California",
+      "pay": "$37 - $40/hr",
+      "due": "",
+      "field": "Human resources & education",
+      "details": "Check the employer’s posting for student eligibility and application materials.",
+      "url": "https://job-boards.greenhouse.io/divergent/jobs/5393542008",
+      "skills": [
+        "aerospace",
+        "research",
+        "writing"
+      ],
+      "levels": [],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "FC",
+      "org": "Fanatics Collectibles",
+      "title": "Collector Relations Intern Intern",
+      "type": "Internship",
+      "location": "Los Angeles, CA",
+      "pay": "$27/hr",
+      "due": "",
+      "field": "Business & sales",
+      "details": "Study level mentioned by the employer: Undergraduate.",
+      "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507821009",
+      "skills": [
+        "Excel",
+        "economics",
+        "communications",
+        "finance",
+        "marketing",
+        "research"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "AS",
+      "org": "Attain Sports",
+      "title": "Photography Intern - Frederick Keys",
+      "type": "Internship",
+      "location": "Frederick, MD",
+      "pay": "Unpaid · credit",
+      "due": "",
+      "field": "Media & entertainment",
+      "details": "College credit placement with the Frederick Keys.",
+      "url": "https://job-boards.greenhouse.io/attainsports/jobs/5519816008",
+      "skills": [
+        "Excel",
+        "PowerPoint",
+        "social media",
+        "journalism",
+        "marketing"
+      ],
+      "levels": [],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "AS",
+      "org": "Attain Sports",
+      "title": "Broadcast Intern - Frederick Keys",
+      "type": "Internship",
+      "location": "Frederick, MD",
+      "pay": "Unpaid · credit",
+      "due": "",
+      "field": "Media & entertainment",
+      "details": "College credit placement with the Frederick Keys.",
+      "url": "https://job-boards.greenhouse.io/attainsports/jobs/5519802008",
+      "skills": [
+        "Excel",
+        "InDesign",
+        "Premiere Pro",
+        "PowerPoint",
+        "journalism",
+        "marketing"
+      ],
+      "levels": [],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "FC",
+      "org": "Fanatics Collectibles",
+      "title": "MBA Internship - Strategy Intern",
+      "type": "Internship",
+      "location": "Los Angeles, CA",
+      "pay": "$27/hr",
+      "due": "",
+      "field": "Business & sales",
+      "details": "Study level mentioned by the employer: Graduate.",
+      "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507770009",
+      "skills": [
+        "marketing",
+        "research"
+      ],
+      "levels": [
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "AS",
+      "org": "Attain Sports",
+      "title": "Marketing Intern - Frederick Keys",
+      "type": "Internship",
+      "location": "Frederick, MD",
+      "pay": "Unpaid · credit",
+      "due": "",
+      "field": "Marketing & communications",
+      "details": "College credit placement with the Frederick Keys.",
+      "url": "https://job-boards.greenhouse.io/attainsports/jobs/5519769008",
+      "skills": [
+        "Excel",
+        "Photoshop",
+        "PowerPoint",
+        "social media",
+        "marketing"
+      ],
+      "levels": [],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "AS",
+      "org": "Attain Sports",
+      "title": "Community Outreach and Stadium Events Intern - Frederick Keys",
+      "type": "Internship",
+      "location": "Frederick, MD",
+      "pay": "Unpaid · credit",
+      "due": "",
+      "field": "Social impact",
+      "details": "College credit placement with the Frederick Keys.",
+      "url": "https://job-boards.greenhouse.io/attainsports/jobs/5519827008",
+      "skills": [
+        "Excel",
+        "PowerPoint",
+        "social media",
+        "communications",
+        "marketing"
+      ],
+      "levels": [],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "D",
+      "org": "Divergent",
+      "title": "Supply Chain Intern",
+      "type": "Internship",
+      "location": "Torrance, California",
+      "pay": "$37 - $40/hr",
+      "due": "",
+      "field": "Operations & logistics",
+      "details": "Study level mentioned by the employer: Undergraduate, Graduate.",
+      "url": "https://job-boards.greenhouse.io/divergent/jobs/5393546008",
+      "skills": [
+        "Excel",
+        "data analysis",
+        "communications",
+        "aerospace"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "RL",
+      "org": "Rocket Lab",
+      "title": "Supply Chain Intern",
+      "type": "Internship",
+      "location": "Long Beach, CA",
+      "pay": "$25/hr",
+      "due": "",
+      "field": "Operations & logistics",
+      "details": "Study level mentioned by the employer: Undergraduate, Graduate.",
+      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984568003",
+      "skills": [
+        "Python",
+        "Excel",
+        "SQL"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "RL",
+      "org": "Rocket Lab",
+      "title": "Indirect Procurement Intern",
+      "type": "Internship",
+      "location": "Long Beach, CA",
+      "pay": "$25/hr",
+      "due": "",
+      "field": "Operations & logistics",
+      "details": "Study level mentioned by the employer: Undergraduate, Graduate.",
+      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7989063003",
+      "skills": [
+        "Python",
+        "Excel",
+        "data analysis"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "L",
+      "org": "Lightmatter",
+      "title": "Supply Chain Internship",
+      "type": "Internship",
+      "location": "Mountain View, CA",
+      "pay": "$53 - $57/hr",
+      "due": "",
+      "field": "Operations & logistics",
+      "details": "Check the employer’s posting for student eligibility and application materials.",
+      "url": "https://job-boards.greenhouse.io/lightmatter/jobs/5475089008",
+      "skills": [
+        "research"
+      ],
+      "levels": [],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "VS",
+      "org": "Varda Space Industries",
+      "title": "Supply Chain Internship",
+      "type": "Internship",
+      "location": "El Segundo, California",
+      "pay": "$33/hr",
+      "due": "",
+      "field": "Operations & logistics",
+      "details": "Study level mentioned by the employer: Undergraduate, Graduate.",
+      "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8222826003",
+      "skills": [
+        "Python",
+        "Excel",
+        "SQL",
+        "data analysis",
+        "statistics",
+        "communications",
+        "aerospace"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "BT",
+      "org": "BETA Technologies",
+      "title": "Operations & Supply Chain Internships",
+      "type": "Internship",
+      "location": "South Burlington, Vermont",
+      "pay": "$22 - $32/hr",
+      "due": "",
+      "field": "Operations & logistics",
+      "details": "Check the employer’s posting for student eligibility and application materials.",
+      "url": "https://job-boards.greenhouse.io/summer2027/jobs/4399968009",
+      "skills": [
+        "Excel",
+        "Figma",
+        "data analysis",
+        "project management",
+        "journalism",
+        "political science",
+        "economics"
+      ],
+      "levels": [],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "PF",
+      "org": "Pacific Fusion",
+      "title": "Inventory, Facility, and Logistics Internship",
+      "type": "Internship",
+      "location": "Los Lunas, NM",
+      "pay": "$30 - $48/hr",
+      "due": "",
+      "field": "Operations & logistics",
+      "details": "Check the employer’s posting for student eligibility and application materials.",
+      "url": "https://job-boards.greenhouse.io/pacificfusion/jobs/4517332009",
+      "skills": [
+        "Excel",
+        "data analysis"
+      ],
+      "levels": [],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "D",
+      "org": "Divergent",
+      "title": "Business Intelligence Intern",
+      "type": "Internship",
+      "location": "Torrance, California",
+      "pay": "$39 - $45/hr",
+      "due": "",
+      "field": "Data & AI",
+      "details": "Check the employer’s posting for student eligibility and application materials.",
+      "url": "https://job-boards.greenhouse.io/divergent/jobs/5393519008",
+      "skills": [
+        "Python",
+        "Excel",
+        "SQL",
+        "Tableau",
+        "Power BI",
+        "project management",
+        "economics"
+      ],
+      "levels": [],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "CA",
+      "org": "C3 AI",
+      "title": "Data Science - Intern",
+      "type": "Internship",
+      "location": "Redwood City, CA",
+      "pay": "See posting",
+      "due": "",
+      "field": "Data & AI",
+      "details": "Study level mentioned by the employer: Graduate.",
+      "url": "https://job-boards.greenhouse.io/c3ascend/jobs/8738917002",
+      "skills": [
+        "Python",
+        "JavaScript",
+        "statistics",
+        "machine learning",
+        "computer science"
+      ],
+      "levels": [
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "AI",
+      "org": "Anduril Industries",
+      "title": "Machine Learning Engineer Intern",
+      "type": "Internship",
+      "location": "Santa Ana, California",
+      "pay": "$42 - $60/hr",
+      "due": "",
+      "field": "Data & AI",
+      "details": "Study level mentioned by the employer: Undergraduate, Graduate.",
+      "url": "https://job-boards.greenhouse.io/andurilindustries/jobs/5274037007",
+      "skills": [
+        "Python",
+        "CAD",
+        "statistics",
+        "machine learning",
+        "communications",
+        "computer science",
+        "research"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "G",
+      "org": "GoFundMe",
+      "title": "Data Science Intern, Masters or PHD",
+      "type": "Internship",
+      "location": "San Francisco, CA",
+      "pay": "$50/hr",
+      "due": "",
+      "field": "Data & AI",
+      "details": "Study level mentioned by the employer: Graduate.",
+      "url": "https://job-boards.greenhouse.io/gofundme/jobs/8380488",
+      "skills": [
+        "Python",
+        "SQL",
+        "economics",
+        "statistics",
+        "machine learning",
+        "computer science",
+        "research"
+      ],
+      "levels": [
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "S",
+      "org": "SharkNinja",
+      "title": "Summer 2027: Data Science Intern (May to August)",
+      "type": "Internship",
+      "location": "Needham, MA",
+      "pay": "$26 - $33/hr",
+      "due": "",
+      "field": "Data & AI",
+      "details": "Study level mentioned by the employer: Undergraduate, Graduate.",
+      "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4727539006",
+      "skills": [
+        "Python",
+        "SQL",
+        "Tableau",
+        "Power BI",
+        "data analysis",
+        "statistics",
+        "machine learning"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "FC",
+      "org": "Fanatics Collectibles",
+      "title": "People Intelligence Intern Intern",
+      "type": "Internship",
+      "location": "New York, NY",
+      "pay": "$27/hr",
+      "due": "",
+      "field": "Human resources & education",
+      "details": "Study level mentioned by the employer: Undergraduate, Graduate.",
+      "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4505998009",
+      "skills": [
+        "Python",
+        "SQL",
+        "economics",
+        "statistics",
+        "computer science",
+        "marketing"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "LE",
+      "org": "Langan Engineering & Environmental Services",
+      "title": "Intern/Co-op - Environmental",
+      "type": "Internship",
+      "location": "San Francisco, California; San Jose, California",
+      "pay": "$25 - $32/hr",
+      "due": "",
+      "field": "Environment",
+      "details": "Study level mentioned by the employer: Undergraduate.",
+      "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4386122009",
+      "skills": [],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "LE",
+      "org": "Langan Engineering & Environmental Services",
+      "title": "Intern/Co-op - Environmental",
+      "type": "Internship",
+      "location": "Syracuse, NY",
+      "pay": "$23 - $30/hr",
+      "due": "",
+      "field": "Environment",
+      "details": "Study level mentioned by the employer: Undergraduate.",
+      "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4429571009",
+      "skills": [],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "LE",
+      "org": "Langan Engineering & Environmental Services",
+      "title": "Intern/Co-op - Environmental",
+      "type": "Internship",
+      "location": "Tampa, Florida",
+      "pay": "See posting",
+      "due": "",
+      "field": "Environment",
+      "details": "Study level mentioned by the employer: Undergraduate.",
+      "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4408765009",
+      "skills": [],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "LE",
+      "org": "Langan Engineering & Environmental Services",
+      "title": "Intern/Co-op - Environmental",
+      "type": "Internship",
+      "location": "New York, NY",
+      "pay": "$25 - $32/hr",
+      "due": "",
+      "field": "Environment",
+      "details": "Study level mentioned by the employer: Undergraduate.",
+      "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4355695009",
+      "skills": [],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "O",
+      "org": "OpenSesame",
+      "title": "Sales Internship",
+      "type": "Internship",
+      "location": "Remote",
+      "pay": "$20/hr",
+      "due": "2027-02-14",
+      "field": "Business & sales",
+      "details": "U.S. remote role for students or graduates within the past 12 months.",
+      "url": "https://job-boards.greenhouse.io/opensesame/jobs/8418206",
+      "skills": [
+        "research"
+      ],
+      "levels": [
+        "Recent graduate",
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "GM",
+      "org": "General Matter",
+      "title": "Business Development Intern",
+      "type": "Internship",
+      "location": "South Bay, Los Angeles, CA",
+      "pay": "$28–$36/hr",
+      "due": "",
+      "field": "Business & sales",
+      "details": "Study level mentioned by the employer: Undergraduate, Graduate.",
+      "url": "https://job-boards.greenhouse.io/generalmatter/jobs/5377119008",
+      "skills": [
+        "economics",
+        "communications",
+        "finance"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "NL",
+      "org": "National Life Group - Interns",
+      "title": "Distribution Sales Intern",
+      "type": "Internship",
+      "location": "Addison, TX",
+      "pay": "$19 - $28/hr",
+      "due": "",
+      "field": "Business & sales",
+      "details": "Check the employer’s posting for student eligibility and application materials.",
+      "url": "https://job-boards.greenhouse.io/nlginterns/jobs/4394381009",
+      "skills": [
+        "Salesforce",
+        "social media",
+        "marketing",
+        "research"
+      ],
+      "levels": [],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "O",
+      "org": "OpenSesame",
+      "title": "Sales Operations Internship",
+      "type": "Internship",
+      "location": "Remote",
+      "pay": "$20/hr",
+      "due": "2027-02-14",
+      "field": "Business & sales",
+      "details": "U.S. remote role for students or graduates within the past 12 months.",
+      "url": "https://job-boards.greenhouse.io/opensesame/jobs/8417908",
+      "skills": [
+        "finance",
+        "research"
+      ],
+      "levels": [
+        "Recent graduate",
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "F",
+      "org": "Freeform",
+      "title": "Software Engineering Intern",
+      "type": "Internship",
+      "location": "Los Angeles, CA",
+      "pay": "From $34/hr",
+      "due": "",
+      "field": "Computer science & IT",
+      "details": "Study level mentioned by the employer: Undergraduate.",
+      "url": "https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7872198003",
+      "skills": [
+        "computer science",
+        "writing"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "DU",
+      "org": "DoorDash USA",
+      "title": "Software Engineer, Intern (Summer 2027) - US",
+      "type": "Internship",
+      "location": "New York, NY; San Francisco, CA; Sunnyvale, CA; Los Angeles, CA; Seattle, WA",
+      "pay": "See posting",
+      "due": "",
+      "field": "Computer science & IT",
+      "details": "Study level mentioned by the employer: Undergraduate, Graduate. Graduation window: fall 2027 to summer 2028.",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8171041",
+      "skills": [
+        "Python",
+        "Excel",
+        "SQL",
+        "computer science",
+        "research",
+        "writing"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "F",
+      "org": "Figma",
+      "title": "Software Engineer Intern",
+      "type": "Internship",
+      "location": "San Francisco, CA • New York, NY",
+      "pay": "$55/hr",
+      "due": "",
+      "field": "Computer science & IT",
+      "details": "Check the employer’s posting for student eligibility and application materials.",
+      "url": "https://job-boards.greenhouse.io/figma/jobs/6143238004",
+      "skills": [
+        "Python",
+        "JavaScript",
+        "writing"
+      ],
+      "levels": [],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "S",
+      "org": "SpaceX",
+      "title": "Software Engineering Internship/Co-op",
+      "type": "Internship",
+      "location": "Multiple SpaceX sites",
+      "pay": "From $30/hr",
+      "due": "",
+      "field": "Computer science & IT",
+      "details": "Study level mentioned by the employer: Freshman, Sophomore, Junior, Senior, Undergraduate, Graduate.",
+      "url": "https://job-boards.greenhouse.io/spacex/jobs/8621757002",
+      "skills": [
+        "Python",
+        "JavaScript",
+        "communications",
+        "aerospace"
+      ],
+      "levels": [
+        "Freshman",
+        "Sophomore",
+        "Junior",
+        "Senior",
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "A",
+      "org": "Affirm",
+      "title": "IT Engineer Intern (Summer 2027), Early Career",
+      "type": "Internship",
+      "location": "San Francisco, California",
+      "pay": "$50/hr",
+      "due": "",
+      "field": "Computer science & IT",
+      "details": "Check the employer’s posting for student eligibility and application materials.",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8011375003",
+      "skills": [
+        "Python",
+        "JavaScript",
+        "React"
+      ],
+      "levels": [],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "CA",
+      "org": "C3 AI",
+      "title": "Software Engineer - Intern",
+      "type": "Internship",
+      "location": "Redwood City, CA",
+      "pay": "See posting",
+      "due": "",
+      "field": "Computer science & IT",
+      "details": "Study level mentioned by the employer: Undergraduate, Graduate.",
+      "url": "https://job-boards.greenhouse.io/c3ascend/jobs/8739036002",
+      "skills": [
+        "JavaScript",
+        "computer science"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "DG",
+      "org": "DLR Group",
+      "title": "Landscape Architecture Intern",
+      "type": "Internship",
+      "location": "Dallas, Texas; Los Angeles, California; Overland Park, Kansas; Phoenix, Arizona",
+      "pay": "$18 - $26/hr",
+      "due": "",
+      "field": "Design & arts",
+      "details": "Study level mentioned by the employer: Undergraduate, Graduate.",
+      "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441426008",
+      "skills": [
+        "CAD",
+        "marketing",
+        "research"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "L",
+      "org": "Lightmatter",
+      "title": "Chip Architecture Intern",
+      "type": "Internship",
+      "location": "Boston, MA; Mountain View, CA",
+      "pay": "$57 - $67/hr",
+      "due": "",
+      "field": "Computer science & IT",
+      "details": "Study level mentioned by the employer: Graduate.",
+      "url": "https://job-boards.greenhouse.io/lightmatter/jobs/5468924008",
+      "skills": [
+        "Python",
+        "MATLAB",
+        "research"
+      ],
+      "levels": [
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "FC",
+      "org": "Fanatics Collectibles",
+      "title": "Intern - Pre-Press & Business Operations",
+      "type": "Internship",
+      "location": "New York, NY",
+      "pay": "$27/hr",
+      "due": "",
+      "field": "Business & sales",
+      "details": "Study level mentioned by the employer: Undergraduate.",
+      "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507753009",
+      "skills": [
+        "Excel",
+        "project management",
+        "marketing"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "FC",
+      "org": "Fanatics Collectibles",
+      "title": "Manufacturing and Business Operations Summer 2027 Intern Intern",
+      "type": "Internship",
+      "location": "Sunnyvale, TX",
+      "pay": "See posting",
+      "due": "",
+      "field": "Business & sales",
+      "details": "Study level mentioned by the employer: Undergraduate.",
+      "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507664009",
+      "skills": [
+        "Excel",
+        "data analysis",
+        "marketing"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "FC",
+      "org": "Fanatics Collectibles",
+      "title": "Product Intern Intern",
+      "type": "Internship",
+      "location": "Coppell, TX",
+      "pay": "See posting",
+      "due": "",
+      "field": "Business & sales",
+      "details": "Study level mentioned by the employer: Undergraduate.",
+      "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507757009",
+      "skills": [
+        "Excel",
+        "PowerPoint",
+        "project management",
+        "communications",
+        "marketing",
+        "research"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "FC",
+      "org": "Fanatics Collectibles",
+      "title": "MBA Internship - Partnerships & Licensing Intern",
+      "type": "Internship",
+      "location": "Los Angeles, CA",
+      "pay": "$27/hr",
+      "due": "",
+      "field": "Business & sales",
+      "details": "Study level mentioned by the employer: Graduate.",
+      "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507489009",
+      "skills": [
+        "PowerPoint",
+        "project management",
+        "communications",
+        "research"
+      ],
+      "levels": [
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "KP",
+      "org": "Kairos Power",
+      "title": "Chemical and Materials Engineering Internship",
+      "type": "Internship",
+      "location": "Alameda, CA, Albuquerque, NM or Oak Ridge, TN",
+      "pay": "$31-33/hr",
+      "due": "",
+      "field": "Sciences",
+      "details": "Candidate pool for anticipated openings. Check the employer’s location and degree requirements.",
+      "url": "https://job-boards.greenhouse.io/kairospower/jobs/6122803004",
+      "skills": [
+        "Python",
+        "Excel",
+        "MATLAB",
+        "PowerPoint",
+        "chemistry",
+        "research"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "F",
+      "org": "Formlabs",
+      "title": "Materials Intern",
+      "type": "Internship",
+      "location": "Somerville, MA",
+      "pay": "See posting",
+      "due": "",
+      "field": "Sciences",
+      "details": "Check the employer’s posting for student eligibility and application materials.",
+      "url": "https://job-boards.greenhouse.io/formlabsinternships/jobs/8200036",
+      "skills": [
+        "Python",
+        "CAD",
+        "SolidWorks",
+        "chemistry",
+        "research"
+      ],
+      "levels": [],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "RL",
+      "org": "Rocket Lab",
+      "title": "Additive Manufacturing Intern",
+      "type": "Internship",
+      "location": "Long Beach, CA",
+      "pay": "$28/hr",
+      "due": "",
+      "field": "Engineering",
+      "details": "Study level mentioned by the employer: Undergraduate, Graduate.",
+      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984600003",
+      "skills": [
+        "CAD",
+        "SolidWorks"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "F",
+      "org": "Freeform",
+      "title": "Materials Engineering Intern",
+      "type": "Internship",
+      "location": "Los Angeles, CA",
+      "pay": "From $30/hr",
+      "due": "",
+      "field": "Sciences",
+      "details": "Study level mentioned by the employer: Undergraduate.",
+      "url": "https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7907965003",
+      "skills": [
+        "data analysis",
+        "mechanical engineering",
+        "research"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "NL",
+      "org": "National Life Insurance Company",
+      "title": "Affiliated Distribution Strategy & Marketing Intern",
+      "type": "Internship",
+      "location": "Montpelier, VT",
+      "pay": "$19 - $28/hr",
+      "due": "",
+      "field": "Marketing & communications",
+      "details": "Study level mentioned by the employer: Undergraduate.",
+      "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4390937009",
+      "skills": [
+        "Excel",
+        "social media",
+        "communications",
+        "marketing",
+        "research"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "O",
+      "org": "OpenSesame",
+      "title": "Curation Internship",
+      "type": "Internship",
+      "location": "Remote",
+      "pay": "$20/hr",
+      "due": "2027-02-14",
+      "field": "Human resources & education",
+      "details": "U.S. remote role for students or graduates within the past 12 months.",
+      "url": "https://job-boards.greenhouse.io/opensesame/jobs/8444587",
+      "skills": [
+        "research"
+      ],
+      "levels": [
+        "Recent graduate",
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "F",
+      "org": "fairlife",
+      "title": "Engineering Utilities Intern",
+      "type": "Internship",
+      "location": "Goodyear, Arizona",
+      "pay": "$28/hr",
+      "due": "",
+      "field": "Engineering",
+      "details": "Study level mentioned by the employer: Senior, Undergraduate.",
+      "url": "https://job-boards.greenhouse.io/fairlife/jobs/5231477007",
+      "skills": [
+        "project management",
+        "writing"
+      ],
+      "levels": [
+        "Senior",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "JC",
+      "org": "JRM Construction Management, LLC",
+      "title": "Construction Management Intern",
+      "type": "Internship",
+      "location": "Boca Raton, FL",
+      "pay": "$22/hr",
+      "due": "",
+      "field": "Construction & architecture",
+      "details": "Study level mentioned by the employer: Junior, Senior.",
+      "url": "https://job-boards.greenhouse.io/jrmconstructionmanagementllc/jobs/4719359006",
+      "skills": [
+        "Excel",
+        "PowerPoint",
+        "project management",
+        "statistics",
+        "accounting",
+        "finance",
+        "mechanical engineering"
+      ],
+      "levels": [
+        "Junior",
+        "Senior"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "S",
+      "org": "Secretariat",
+      "title": "Intern, Economics",
+      "type": "Internship",
+      "location": "Washington, District of Columbia",
+      "pay": "$20 - $30/hr",
+      "due": "",
+      "field": "Finance & accounting",
+      "details": "Study level mentioned by the employer: Undergraduate.",
+      "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4408897009",
+      "skills": [
+        "Python",
+        "Excel",
+        "PowerPoint",
+        "economics",
+        "statistics",
+        "finance",
+        "research"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "R",
+      "org": "RCLCO",
+      "title": "Intern, Real Estate Economics & Consulting",
+      "type": "Internship",
+      "location": "Washington, D.C.",
+      "pay": "See posting",
+      "due": "",
+      "field": "Finance & accounting",
+      "details": "Study level mentioned by the employer: Undergraduate, Graduate.",
+      "url": "https://job-boards.greenhouse.io/rclco/jobs/8266046",
+      "skills": [
+        "Excel",
+        "PowerPoint",
+        "political science",
+        "economics",
+        "finance",
+        "research"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "TB",
+      "org": "The Brattle Group",
+      "title": "Research Analyst Intern (Economics & Finance)",
+      "type": "Internship",
+      "location": "New York, New York",
+      "pay": "See posting",
+      "due": "",
+      "field": "Finance & accounting",
+      "details": "Study level mentioned by the employer: Undergraduate.",
+      "url": "https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735791005",
+      "skills": [
+        "Python",
+        "Excel",
+        "data analysis",
+        "economics",
+        "finance",
+        "research",
+        "writing"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "SM",
+      "org": "Sony Music Entertainment",
+      "title": "Design and Production Internship, New York - Onsite",
+      "type": "Internship",
+      "location": "New York, New York",
+      "pay": "$17/hr",
+      "due": "2027-01-15",
+      "field": "Design & arts",
+      "details": "Sophomore standing or higher. Enrolled associate, bachelor’s and graduate students can apply.",
+      "url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8966034002",
+      "skills": [
+        "JavaScript",
+        "Figma",
+        "Illustrator",
+        "Photoshop",
+        "social media",
+        "graphic design",
+        "marketing"
+      ],
+      "levels": [
+        "Sophomore",
+        "Junior",
+        "Senior",
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "VS",
+      "org": "Varda Space Industries",
+      "title": "Cybersecurity Internship",
+      "type": "Internship",
+      "location": "El Segundo, California",
+      "pay": "$33/hr",
+      "due": "",
+      "field": "Computer science & IT",
+      "details": "Study level mentioned by the employer: Undergraduate, Graduate.",
+      "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8005821003",
+      "skills": [
+        "Python",
+        "computer science",
+        "writing"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "GM",
+      "org": "General Matter",
+      "title": "Information Security Engineer Intern",
+      "type": "Internship",
+      "location": "Los Angeles, CA",
+      "pay": "$32–$46/hr",
+      "due": "",
+      "field": "Computer science & IT",
+      "details": "Study level mentioned by the employer: Undergraduate, Graduate.",
+      "url": "https://job-boards.greenhouse.io/generalmatter/jobs/5448019008",
+      "skills": [
+        "Python",
+        "computer science",
+        "research",
+        "writing"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "R",
+      "org": "Robinhood",
+      "title": "Enterprise Security Intern",
+      "type": "Internship",
+      "location": "Menlo Park, CA",
+      "pay": "$45/hr",
+      "due": "",
+      "field": "Computer science & IT",
+      "details": "Study level mentioned by the employer: Graduate. Graduation date in spring 2027.",
+      "url": "https://job-boards.greenhouse.io/robinhood/jobs/8383312",
+      "skills": [
+        "Python",
+        "finance",
+        "computer science"
+      ],
+      "levels": [
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "H",
+      "org": "Heartflow",
+      "title": "Information Security Analyst Intern",
+      "type": "Internship",
+      "location": "San Francisco, California",
+      "pay": "$45 to $60/hr",
+      "due": "",
+      "field": "Computer science & IT",
+      "details": "Check the employer’s posting for student eligibility and application materials. Graduation: late 2027 or spring 2028.",
+      "url": "https://job-boards.greenhouse.io/heartflowinc/jobs/6279609004",
+      "skills": [
+        "computer science"
+      ],
+      "levels": [],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "R",
+      "org": "Robinhood",
+      "title": "Security Risk Management Intern",
+      "type": "Internship",
+      "location": "Menlo Park, CA",
+      "pay": "$42/hr",
+      "due": "",
+      "field": "Computer science & IT",
+      "details": "Study level mentioned by the employer: Undergraduate, Graduate. Graduation date of winter 2027 or spring 2028.",
+      "url": "https://job-boards.greenhouse.io/robinhood/jobs/8207970",
+      "skills": [
+        "finance",
+        "computer science"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "IU",
+      "org": "IDMe University Recruiting",
+      "title": "Summer Intern 2027 - Product Security Engineering Intern",
+      "type": "Internship",
+      "location": "Mountain View, CA",
+      "pay": "$60 - $70/hr",
+      "due": "",
+      "field": "Computer science & IT",
+      "details": "Study level mentioned by the employer: Undergraduate, Graduate.",
+      "url": "https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/8076649003",
+      "skills": [
+        "computer science"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "FC",
+      "org": "Fanatics Collectibles",
+      "title": "Creative & Illustration Intern Intern",
+      "type": "Internship",
+      "location": "Seattle, WA",
+      "pay": "$27/hr",
+      "due": "",
+      "field": "Design & arts",
+      "details": "Check the employer’s posting for student eligibility and application materials.",
+      "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507814009",
+      "skills": [
+        "Illustrator"
+      ],
+      "levels": [],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "N",
+      "org": "Nex",
+      "title": "2D Character Artist Intern",
+      "type": "Internship",
+      "location": "San Jose, California",
+      "pay": "See posting",
+      "due": "",
+      "field": "Design & arts",
+      "details": "Study level mentioned by the employer: Undergraduate, Graduate.",
+      "url": "https://job-boards.greenhouse.io/nex/jobs/5461348008",
+      "skills": [
+        "Illustrator",
+        "Photoshop"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "N",
+      "org": "Nex",
+      "title": "UI Motion Artist Intern",
+      "type": "Internship",
+      "location": "San Jose, California",
+      "pay": "See posting",
+      "due": "",
+      "field": "Design & arts",
+      "details": "Study level mentioned by the employer: Undergraduate, Graduate.",
+      "url": "https://job-boards.greenhouse.io/nex/jobs/5461373008",
+      "skills": [
+        "Illustrator",
+        "Photoshop"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "O",
+      "org": "OpenSesame",
+      "title": "AI Internship",
+      "type": "Internship",
+      "location": "Remote",
+      "pay": "$20/hr",
+      "due": "2027-02-14",
+      "field": "Data & AI",
+      "details": "U.S. remote role for students or graduates within the past 12 months.",
+      "url": "https://job-boards.greenhouse.io/opensesame/jobs/8435502",
+      "skills": [
+        "finance",
+        "marketing",
+        "research"
+      ],
+      "levels": [
+        "Recent graduate",
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "SS",
+      "org": "Senra Systems",
+      "title": "Emerging Talent - Manufacturing Engineering Intern",
+      "type": "Internship",
+      "location": "Cypress, California",
+      "pay": "$30/hr",
+      "due": "",
+      "field": "Engineering",
+      "details": "For rising seniors graduating in 2028. Graduation: 2028.",
+      "url": "https://job-boards.greenhouse.io/senrasystems/jobs/5482256008",
+      "skills": [
+        "Excel",
+        "CAD",
+        "SolidWorks",
+        "PowerPoint",
+        "data analysis",
+        "aerospace"
+      ],
+      "levels": [
+        "Senior",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "MS",
+      "org": "Muon Space",
+      "title": "Industrial Engineering Intern",
+      "type": "Internship",
+      "location": "San Jose, CA",
+      "pay": "See posting",
+      "due": "",
+      "field": "Engineering",
+      "details": "Study level mentioned by the employer: Undergraduate, Graduate.",
+      "url": "https://job-boards.greenhouse.io/muonspace/jobs/5256284007",
+      "skills": [
+        "Python",
+        "Excel",
+        "SQL",
+        "CAD",
+        "Tableau",
+        "Power BI",
+        "data analysis"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "AD",
+      "org": "ARCO Design/Build",
+      "title": "Regional Events Intern",
+      "type": "Internship",
+      "location": "Raleigh, NC",
+      "pay": "See posting",
+      "due": "",
+      "field": "Marketing & communications",
+      "details": "Check the employer’s posting for student eligibility and application materials.",
+      "url": "https://job-boards.greenhouse.io/arcodb/jobs/4532441009",
+      "skills": [
+        "Excel",
+        "PowerPoint",
+        "project management",
+        "public relations",
+        "communications",
+        "marketing",
+        "research"
+      ],
+      "levels": [],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "S",
+      "org": "SpaceX",
+      "title": "Business Operations Internship/Co-op",
+      "type": "Internship",
+      "location": "Multiple SpaceX sites",
+      "pay": "From $24.50/hr",
+      "due": "",
+      "field": "Operations & logistics",
+      "details": "Study level mentioned by the employer: Freshman, Sophomore, Junior, Senior, Undergraduate, Graduate.",
+      "url": "https://job-boards.greenhouse.io/spacex/jobs/8621771002",
+      "skills": [
+        "data analysis",
+        "accounting",
+        "finance",
+        "research"
+      ],
+      "levels": [
+        "Freshman",
+        "Sophomore",
+        "Junior",
+        "Senior",
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "AS",
+      "org": "Attain Sports",
+      "title": "Sales and Hospitality Intern - Frederick Keys",
+      "type": "Internship",
+      "location": "Frederick, MD",
+      "pay": "Unpaid · credit",
+      "due": "",
+      "field": "Business & sales",
+      "details": "College credit placement with the Frederick Keys.",
+      "url": "https://job-boards.greenhouse.io/attainsports/jobs/5519782008",
+      "skills": [
+        "Excel",
+        "PowerPoint",
+        "marketing",
+        "research"
+      ],
+      "levels": [],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "H",
+      "org": "Heartflow",
+      "title": "Software Development Intern (Reporting and Visualization)",
+      "type": "Internship",
+      "location": "San Francisco, California",
+      "pay": "$45–60/hr",
+      "due": "",
+      "field": "Health & life sciences",
+      "details": "Study level mentioned by the employer: Graduate.",
+      "url": "https://job-boards.greenhouse.io/heartflowinc/jobs/6282222004",
+      "skills": [
+        "JavaScript",
+        "computer science"
+      ],
+      "levels": [
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "SP",
+      "org": "Southern Poverty Law Center",
+      "title": "Intern, Development - Major Gifts and Institutional Giving",
+      "type": "Internship",
+      "location": "Atlanta, GA; Jackson, MS; New Orleans, LA; Miami, FL; Montgomery, AL; Washington, D.C.",
+      "pay": "$18.40/hr",
+      "due": "2027-01-08",
+      "field": "Social impact",
+      "details": "Prepare a résumé, cover letter and transcript. Check the local attendance requirement.",
+      "url": "https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8993279002",
+      "skills": [
+        "research",
+        "writing"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "SP",
+      "org": "Southern Poverty Law Center",
+      "title": "Intern, Development - Digital Fundraising",
+      "type": "Internship",
+      "location": "Atlanta, GA; Jackson, MS; New Orleans, LA; Miami, FL; Montgomery, AL; Washington, D.C.",
+      "pay": "$18.40/hr",
+      "due": "2027-01-06",
+      "field": "Social impact",
+      "details": "Prepare a résumé, cover letter and transcript. Check the local attendance requirement.",
+      "url": "https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8993380002",
+      "skills": [
+        "research",
+        "writing"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "A",
+      "org": "ACLU",
+      "title": "Undergraduate Intern, Speech, Privacy and Technology Project",
+      "type": "Internship",
+      "location": "Hybrid / remote · New York, NY",
+      "pay": "Conditional stipend",
+      "due": "",
+      "field": "Law & public policy",
+      "details": "Check funding and enrollment rules. Complete a year of undergraduate study before starting.",
+      "url": "https://job-boards.greenhouse.io/acluinternships/jobs/8843314002",
+      "skills": [
+        "Excel",
+        "PowerPoint",
+        "communications",
+        "research",
+        "writing"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "SP",
+      "org": "Southern Poverty Law Center",
+      "title": "Intern, Intelligence Project - History, Advocacy and Extremist Research",
+      "type": "Internship",
+      "location": "Atlanta, GA; Jackson, MS; Miami, FL; Montgomery, AL; New Orleans, LA; Washington, DC",
+      "pay": "$18.40/hr",
+      "due": "2027-01-06",
+      "field": "Social impact",
+      "details": "Prepare a résumé, cover letter and transcript. Check the local attendance requirement.",
+      "url": "https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8993166002",
+      "skills": [
+        "research"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "R",
+      "org": "Robinhood",
+      "title": "Internal Communications Intern",
+      "type": "Internship",
+      "location": "New York, NY",
+      "pay": "$33/hr",
+      "due": "2027-01-01",
+      "field": "Marketing & communications",
+      "details": "Check the employer’s posting for student eligibility and application materials.",
+      "url": "https://job-boards.greenhouse.io/robinhood/jobs/8412429",
+      "skills": [
+        "public relations",
+        "graphic design",
+        "communications",
+        "finance",
+        "marketing"
+      ],
+      "levels": [],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "SP",
+      "org": "Southern Poverty Law Center",
+      "title": "Intern, Intelligence Project",
+      "type": "Internship",
+      "location": "Atlanta, GA; Jackson, MS; Miami, FL; Montgomery, AL; New Orleans, LA; Washington, DC",
+      "pay": "$18.40/hr",
+      "due": "2027-01-06",
+      "field": "Social impact",
+      "details": "Prepare a résumé, cover letter and transcript. Check the local attendance requirement.",
+      "url": "https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8993331002",
+      "skills": [
+        "research"
+      ],
+      "levels": [
+        "Junior",
+        "Senior",
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "RL",
+      "org": "Rocket Lab",
+      "title": "Government Operations Intern",
+      "type": "Internship",
+      "location": "Washington, DC",
+      "pay": "$22/hr",
+      "due": "",
+      "field": "Law & public policy",
+      "details": "Study level mentioned by the employer: Undergraduate, Graduate.",
+      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7992754003",
+      "skills": [],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "R",
+      "org": "Robinhood",
+      "title": "Crypto Compliance Intern",
+      "type": "Internship",
+      "location": "New York, NY",
+      "pay": "$29/hr",
+      "due": "",
+      "field": "Finance & accounting",
+      "details": "Check the employer’s posting for student eligibility and application materials.",
+      "url": "https://job-boards.greenhouse.io/robinhood/jobs/8421058",
+      "skills": [
+        "political science",
+        "economics",
+        "finance"
+      ],
+      "levels": [],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "H",
+      "org": "Heartflow",
+      "title": "Platform Engineering Intern",
+      "type": "Internship",
+      "location": "San Francisco, California",
+      "pay": "$45–60/hr",
+      "due": "",
+      "field": "Health & life sciences",
+      "details": "Check the employer’s posting for student eligibility and application materials.",
+      "url": "https://job-boards.greenhouse.io/heartflowinc/jobs/6263395004",
+      "skills": [
+        "computer science"
+      ],
+      "levels": [],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "F",
+      "org": "Formlabs",
+      "title": "Build Team Intern",
+      "type": "Internship",
+      "location": "Somerville, MA",
+      "pay": "See posting",
+      "due": "",
+      "field": "Engineering",
+      "details": "Check the employer’s posting for student eligibility and application materials.",
+      "url": "https://job-boards.greenhouse.io/formlabsinternships/jobs/8381588",
+      "skills": [
+        "CAD"
+      ],
+      "levels": [],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "CH",
+      "org": "Courier Health",
+      "title": "Software Engineering Intern",
+      "type": "Internship",
+      "location": "New York, New York",
+      "pay": "$45/hr",
+      "due": "",
+      "field": "Computer science & IT",
+      "details": "For rising seniors in computer science or a related discipline.",
+      "url": "https://job-boards.greenhouse.io/courierhealth/jobs/5258913007",
+      "skills": [
+        "React",
+        "computer science"
+      ],
+      "levels": [
+        "Senior"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "M",
+      "org": "Mill",
+      "title": "Product Design Engineering Intern",
+      "type": "Internship",
+      "location": "San Bruno, California",
+      "pay": "See posting",
+      "due": "",
+      "field": "Engineering",
+      "details": "Check the employer’s posting for student eligibility and application materials.",
+      "url": "https://job-boards.greenhouse.io/mill/jobs/4737767005",
+      "skills": [
+        "CAD",
+        "mechanical engineering"
+      ],
+      "levels": [],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "PF",
+      "org": "Pacific Fusion",
+      "title": "Modeling and Simulation Intern",
+      "type": "Internship",
+      "location": "San Leandro, CA",
+      "pay": "$30–48/hr",
+      "due": "",
+      "field": "Sciences",
+      "details": "Study level mentioned by the employer: Graduate.",
+      "url": "https://job-boards.greenhouse.io/pacificfusion/jobs/4505730009",
+      "skills": [
+        "Python",
+        "aerospace",
+        "research"
+      ],
+      "levels": [
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "SM",
+      "org": "Sony Music Entertainment",
+      "title": "Sony Music Nashville Marketing & Digital Internship, Nashville, TN - Onsite",
+      "type": "Internship",
+      "location": "Nashville, Tennessee",
+      "pay": "See posting",
+      "due": "",
+      "field": "Marketing & communications",
+      "details": "Sophomore standing or higher. Enrolled associate, bachelor’s and graduate students can apply.",
+      "url": "https://job-boards.greenhouse.io/sonymusicinternshipsus/jobs/8966955002",
+      "skills": [
+        "social media",
+        "marketing"
+      ],
+      "levels": [
+        "Sophomore",
+        "Junior",
+        "Senior",
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
+    },
+    {
+      "mark": "R",
+      "org": "Robinhood",
+      "title": "External Affairs Intern",
+      "type": "Internship",
+      "location": "New York, NY; Washington, DC",
+      "pay": "$29/hr",
+      "due": "",
+      "field": "Marketing & communications",
+      "details": "Check the employer’s posting for student eligibility and application materials. Graduation date in winter 2027 or spring 2028.",
+      "url": "https://job-boards.greenhouse.io/robinhood/jobs/8430292",
+      "skills": [
+        "communications",
+        "finance",
+        "marketing",
+        "research"
+      ],
+      "levels": [],
+      "added": "2026-12-30",
+      "term": "Summer 2027"
     }
   ]
 }
