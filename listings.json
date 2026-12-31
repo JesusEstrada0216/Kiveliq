@@ -1,0 +1,150 @@
+{
+  "checked": "2026-12-30",
+  "items": [
+    {
+      "mark": "DOE",
+      "org": "U.S. Department of Energy",
+      "title": "Science Undergraduate Laboratory Internships",
+      "type": "Program",
+      "location": "Nationwide",
+      "pay": "Paid",
+      "due": "2027-01-06",
+      "field": "Research",
+      "details": "Spend ten weeks at a national lab. Full-time undergraduates should check GPA and credit minimums. First-year applicants need 12 college credits including six in STEM. Recommendations are due by 5 p.m. ET with the application.",
+      "url": "https://science.osti.gov/wdts/suli/"
+    },
+    {
+      "mark": "GA",
+      "org": "General Atomics",
+      "title": "Aircraft Design Engineer Intern",
+      "type": "Internship",
+      "location": "Adelanto, CA",
+      "pay": "$30–32/hr",
+      "due": "",
+      "field": "Engineering",
+      "details": "Ten weeks starting June 1 or June 21. Continuing engineering students with CAD, Formula SAE or aircraft design experience are encouraged. A 3.0 GPA is preferred.",
+      "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?PageType=JobDetails&jobid=5238580&partnerid=25539&siteid=5313"
+    },
+    {
+      "mark": "NASA",
+      "org": "NASA",
+      "title": "OSTEM Summer Internship",
+      "type": "Internship",
+      "location": "Nationwide",
+      "pay": "Paid",
+      "due": "2027-03-01",
+      "field": "STEM",
+      "details": "Work with a NASA mentor from June 7 to August 13. U.S. citizens with a 3.0 GPA who will be 18 by the start date can explore project-specific requirements. Complete the Gateway profile by 11:59 p.m. ET. No recommendation letter required.",
+      "url": "https://www.nasa.gov/learning-resources/internship-programs/"
+    },
+    {
+      "mark": "AF",
+      "org": "AFRL Scholars",
+      "title": "Summer Research Scholars",
+      "type": "Program",
+      "location": "Nationwide",
+      "pay": "Paid",
+      "due": "2027-01-11",
+      "field": "Research",
+      "details": "Full-time, on-site research. U.S. citizens studying at least half time in spring and in good standing can apply. Minimum age 16 by the deadline, 18 for California. Prepare a résumé and transcripts. A recommendation is encouraged. Due 11:59 p.m. CT.",
+      "url": "https://afrlscholars.usra.edu/scholarsprogram/dates/"
+    },
+    {
+      "mark": "RL",
+      "org": "Rocket Lab",
+      "title": "Turbomachinery Intern",
+      "type": "Internship",
+      "location": "Long Beach, CA",
+      "pay": "$28/hr",
+      "due": "",
+      "field": "Engineering",
+      "details": "Update turbopump drawings and analyze test data. Relevant engineering or physics degree in progress, GPA of 3.0 or higher, three months of applied experience and a semester remaining. Commit to 12 weeks on site.",
+      "url": "https://rocketlabcorp.com/careers/positions/turbomachinery-intern-summer-2027-long-beach-ca-7987208003/"
+    },
+    {
+      "mark": "HSF",
+      "org": "Hispanic Scholarship Fund",
+      "title": "HSF Scholar Program",
+      "type": "Scholarship",
+      "location": "Nationwide",
+      "pay": "$500–5,000",
+      "due": "2027-02-15",
+      "field": "All majors",
+      "details": "Show leadership and commitment to the Hispanic community. College applicants need a 2.5 GPA, eligible immigration status, full-time enrollment in 2027–28 and FAFSA. Awards depend on funding and need.",
+      "opens": "2027-01-05",
+      "url": "https://www.hsf.net/scholarship/"
+    },
+    {
+      "mark": "FF",
+      "org": "Firefly Aerospace",
+      "title": "Launch Site Intern",
+      "type": "Internship",
+      "location": "Vandenberg, CA",
+      "pay": "Pay unspecified",
+      "due": "",
+      "field": "Engineering",
+      "details": "Help prepare launch equipment and procedures. Engineering, science or math students and recent graduates should be ready for outdoor work and overtime. Export restrictions apply.",
+      "url": "https://fireflyspace.com/careers/?job=JR100485"
+    },
+    {
+      "mark": "ME",
+      "org": "ASME",
+      "title": "Undergraduate Engineering Scholarships",
+      "type": "Scholarship",
+      "location": "Nationwide",
+      "pay": "Varies",
+      "due": "2027-02-15",
+      "field": "Engineering",
+      "details": "ASME membership and full-time study required. Students in related majors must take at least 25% of credits each semester through mechanical engineering. Recommendations due February 19.",
+      "url": "https://www.asme.org/asme-programs/students-and-faculty/scholarships/4-year-baccalaureate-graduate-students"
+    },
+    {
+      "mark": "V",
+      "org": "Varda Space Industries",
+      "title": "Aerodynamics & Analysis Intern",
+      "type": "Internship",
+      "location": "El Segundo, CA",
+      "pay": "$33/hr",
+      "due": "",
+      "field": "Engineering",
+      "details": "On-site summer work for enrolled students. Review the fluid mechanics, thermodynamics and numerical methods prerequisites. CFD, Linux and Python or MATLAB experience required.",
+      "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010632003"
+    },
+    {
+      "mark": "M",
+      "org": "Mach Industries",
+      "title": "Aerospace Engineering Intern",
+      "type": "Internship",
+      "location": "Huntington Beach / Victorville, CA",
+      "pay": "$30–55/hr",
+      "due": "",
+      "field": "Engineering",
+      "details": "Spend 12 weeks in person working on aircraft and vehicle design. Enrolled aerospace or related engineering students should check export eligibility.",
+      "url": "https://job-boards.greenhouse.io/machindustries/jobs/4420631009"
+    },
+    {
+      "mark": "J",
+      "org": "Joby Aviation & DART",
+      "title": "Aircraft Maintenance Apprentice",
+      "type": "Apprenticeship",
+      "location": "Watsonville / Marina, CA",
+      "pay": "Paid",
+      "due": "",
+      "field": "Aviation",
+      "details": "A one-to-three-year route toward FAA airframe and powerplant exams. Requires U.S. work eligibility and daily on-site availability. Check cohort availability before planning a move.",
+      "url": "https://mbdart.org/opportunity/aircraft-maintenance-apprentice/"
+    },
+    {
+      "mark": "UA",
+      "org": "United Airlines",
+      "title": "Calibrate Aircraft Maintenance",
+      "type": "Apprenticeship",
+      "location": "Multiple U.S. airports",
+      "pay": "Paid",
+      "due": "",
+      "field": "Aviation",
+      "details": "Two-year full-time training pathway. External applicants first need a qualifying Utility Specialist job. Eligible employees bid for openings by seniority. Check station availability.",
+      "url": "https://careers.united.com/us/en/calibrate"
+    }
+  ]
+}
