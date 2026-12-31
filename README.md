@@ -1,8 +1,8 @@
 # Kiveliq
 
-[Open the free student opportunity board](https://jesusestrada0216.github.io/LaunchPath/)
+[Open the free student opportunity board](https://jesusestrada0216.github.io/Kiveliq/)
 
-Owned and published by [@JesusEstrada0216](https://github.com/JesusEstrada0216). The official site for this project is **https://jesusestrada0216.github.io/LaunchPath/**.
+Owned and published by [@JesusEstrada0216](https://github.com/JesusEstrada0216). The official site for this project is **https://jesusestrada0216.github.io/Kiveliq/**.
 
 Anyone can browse, share the link and use the student tools for free. Profiles, saved roles and tracker notes stay in the visitor’s browser. Check the employer’s site before sharing application details.
 
@@ -12,6 +12,6 @@ Anyone can browse, share the link and use the student tools for free. Profiles, 
 
 ## Report an impersonation
 
-[Open a public issue](https://github.com/JesusEstrada0216/LaunchPath/issues/new) with the public URL and a brief description. Leave out personal details and credentials.
+[Open a public issue](https://github.com/JesusEstrada0216/Kiveliq/issues/new) with the public URL and a brief description. Leave out personal details and credentials.
 
-[Project history](https://github.com/JesusEstrada0216/LaunchPath/commits/main/) · [Website revision history](https://github.com/JesusEstrada0216/LaunchPath/commits/main/index.html)
+[Project history](https://github.com/JesusEstrada0216/Kiveliq/commits/main/) · [Website revision history](https://github.com/JesusEstrada0216/Kiveliq/commits/main/index.html)
