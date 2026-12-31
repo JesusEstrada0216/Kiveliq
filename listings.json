@@ -1,6 +1,3255 @@
 {
-  "checked": "2026-12-30",
+  "checked": "2026-12-31",
   "items": [
+    {
+      "mark": "AHP",
+      "org": "Art House Productions",
+      "title": "Art House Internship Program",
+      "type": "Internship",
+      "location": "Jersey City, NJ",
+      "pay": "$100/week",
+      "due": "2026-12-31",
+      "field": "Design & arts",
+      "details": "Choose technical theater, arts education or marketing and administration. January through June. Ages 18+ within commuting distance, 10–15 hours weekly including some evenings and weekends. Technical track requires basic theater experience. Email a resume and cover letter explaining your goals.",
+      "url": "https://www.arthouseproductions.org/pages/internship",
+      "skills": [
+        "theater",
+        "arts education",
+        "marketing"
+      ],
+      "levels": [],
+      "added": "2026-12-31",
+      "term": "Spring 2027",
+      "tags": []
+    },
+    {
+      "mark": "R",
+      "org": "Robinhood",
+      "title": "Corporate and Commercial Legal Intern",
+      "type": "Internship",
+      "location": "Washington, DC",
+      "pay": "$29/hr",
+      "due": "2027-01-01",
+      "field": "Law & public policy",
+      "details": "First- or second-year law students at ABA-accredited schools. Support commercial and corporate legal work. At least three office days weekly.",
+      "url": "https://job-boards.greenhouse.io/robinhood/jobs/8415840",
+      "skills": [
+        "corporate law",
+        "legal research"
+      ],
+      "levels": [
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "T",
+      "org": "Tapestry",
+      "title": "Summer Marketing Internship",
+      "type": "Internship",
+      "location": "Hybrid · New York, NY",
+      "pay": "$20/hr + overtime",
+      "due": "2027-01-01",
+      "field": "Marketing & communications",
+      "details": "Students and recent graduates. Support retail campaigns and social media. June 1 to August 6, Hudson Yards Tuesday through Thursday. Selected candidates complete a video interview. No sponsorship.",
+      "url": "https://tapestry.wd108.myworkdayjobs.com/en-US/Tapestry_Careers/job/Summer-Marketing-Internship_JR20970",
+      "skills": [
+        "social media",
+        "market research",
+        "retail"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Recent graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "EC",
+      "org": "Emerson Collective",
+      "title": "Brand Creative Studio – Creative & Brand Insights Intern",
+      "type": "Internship",
+      "location": "Culver City, CA",
+      "pay": "$25/hr",
+      "due": "2027-01-05",
+      "field": "Marketing & communications",
+      "details": "Rising sophomores, juniors or seniors. Explore cultural trends through design, marketing or humanities research. Required paid online onboarding June 8–10. On site June 14 to August 6, 40 hours weekly. Need-based housing and travel allowances possible. Apply by noon Pacific.",
+      "url": "https://jobs.lever.co/emersoncollective/89650721-83c9-45a6-8f39-92fd082d1fa6",
+      "skills": [
+        "brand research",
+        "communications"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "mark": "EC",
+      "org": "Emerson Collective",
+      "title": "Brand Creative Studio – Production & Operations Intern",
+      "type": "Internship",
+      "location": "Culver City, CA",
+      "pay": "$25/hr",
+      "due": "2027-01-05",
+      "field": "Media & entertainment",
+      "details": "Rising sophomores, juniors or seniors. Coordinate studio schedules and spreadsheets. No video editing background required. Required paid online onboarding June 8–10. On site June 14 to August 6, 40 hours weekly. Need-based housing and travel allowances possible. Apply by noon Pacific.",
+      "url": "https://jobs.lever.co/emersoncollective/ce4fe650-722f-4b66-8c09-dbef5f7c7247",
+      "skills": [
+        "production",
+        "project management"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "mark": "EC",
+      "org": "Emerson Collective",
+      "title": "Chicago CRED – Data Intern",
+      "type": "Internship",
+      "location": "Chicago, IL",
+      "pay": "$25/hr",
+      "due": "2027-01-05",
+      "field": "Data & AI",
+      "details": "Rising sophomores, juniors or seniors. Data, computing, policy or related students with Excel and pivot table skills. Required paid online onboarding June 8–10. On site June 14 to August 6, 40 hours weekly. Need-based housing and travel allowances possible. Apply by noon Pacific.",
+      "url": "https://jobs.lever.co/emersoncollective/5209b0ac-a8a3-4280-a9b3-92086a2482b5",
+      "skills": [
+        "Excel",
+        "data analysis"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "mark": "EC",
+      "org": "Emerson Collective",
+      "title": "Chicago CRED – Policy Intern",
+      "type": "Internship",
+      "location": "Chicago, IL",
+      "pay": "$25/hr",
+      "due": "2027-01-05",
+      "field": "Law & public policy",
+      "details": "Rising sophomores, juniors or seniors. Research social issues. Policy, politics or sociology background preferred. Required paid online onboarding June 8–10. On site June 14 to August 6, 40 hours weekly. Need-based housing and travel allowances possible. Apply by noon Pacific.",
+      "url": "https://jobs.lever.co/emersoncollective/ec75d511-b085-4539-b61d-5ba65ecac1aa",
+      "skills": [
+        "policy research",
+        "sociology"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "mark": "EC",
+      "org": "Emerson Collective",
+      "title": "Communications Intern",
+      "type": "Internship",
+      "location": "Washington, DC",
+      "pay": "$25/hr",
+      "due": "2027-01-05",
+      "field": "Marketing & communications",
+      "details": "Rising sophomores, juniors or seniors. Research news and write summaries. Media or journalism background preferred. Required paid online onboarding June 8–10. On site June 14 to August 6, 40 hours weekly. Need-based housing and travel allowances possible. Apply by noon Pacific.",
+      "url": "https://jobs.lever.co/emersoncollective/3d079905-7259-47ec-956b-de07e5ae51bc",
+      "skills": [
+        "journalism",
+        "writing"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "mark": "EC",
+      "org": "Emerson Collective",
+      "title": "Communications – Social Media Intern",
+      "type": "Internship",
+      "location": "Washington, DC",
+      "pay": "$25/hr",
+      "due": "2027-01-05",
+      "field": "Marketing & communications",
+      "details": "Rising sophomores, juniors or seniors. Create and edit short videos and write social content. Required paid online onboarding June 8–10. On site June 14 to August 6, 40 hours weekly. Need-based housing and travel allowances possible. Apply by noon Pacific.",
+      "url": "https://jobs.lever.co/emersoncollective/01a2f791-a203-4867-9ff0-cc5d34fd39aa",
+      "skills": [
+        "video editing",
+        "social media"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "mark": "EC",
+      "org": "Emerson Collective",
+      "title": "E Pluribus Unum – Accelerator Cities Intern",
+      "type": "Internship",
+      "location": "New Orleans, LA",
+      "pay": "$25/hr",
+      "due": "2027-01-05",
+      "field": "Social impact",
+      "details": "Rising juniors or seniors. Apply data analysis and research skills to community development. Required paid online onboarding June 8–10. On site June 14 to August 6, 40 hours weekly. Need-based housing and travel allowances possible. Apply by noon Pacific.",
+      "url": "https://jobs.lever.co/emersoncollective/3a5e0652-78e4-45c0-a38c-2f6089e7b5c5",
+      "skills": [
+        "community development",
+        "research"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "mark": "EC",
+      "org": "Emerson Collective",
+      "title": "Experience – Events Production Intern",
+      "type": "Internship",
+      "location": "Palo Alto, CA",
+      "pay": "$25/hr",
+      "due": "2027-01-05",
+      "field": "Operations & logistics",
+      "details": "Rising juniors or seniors. Coordinate event logistics. Hospitality or event management studies preferred. Required paid online onboarding June 8–10. On site June 14 to August 6, 40 hours weekly. Need-based housing and travel allowances possible. Apply by noon Pacific.",
+      "url": "https://jobs.lever.co/emersoncollective/e0d3e4b9-ec46-4de5-96e2-079d5dba78e6",
+      "skills": [
+        "events",
+        "hospitality"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "mark": "EC",
+      "org": "Emerson Collective",
+      "title": "Finance Intern",
+      "type": "Internship",
+      "location": "Palo Alto, CA; San Francisco, CA",
+      "pay": "$25/hr",
+      "due": "2027-01-05",
+      "field": "Finance & accounting",
+      "details": "Rising sophomores, juniors or seniors. Finance, economics, business or computing studies preferred. Split time between two offices. Required paid online onboarding June 8–10. On site June 14 to August 6, 40 hours weekly. Need-based housing and travel allowances possible. Apply by noon Pacific.",
+      "url": "https://jobs.lever.co/emersoncollective/36b6fde7-959c-42d4-8040-255923060a39",
+      "skills": [
+        "finance",
+        "analysis"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "mark": "EC",
+      "org": "Emerson Collective",
+      "title": "Immigration – Federal Policy Intern",
+      "type": "Internship",
+      "location": "Washington, DC",
+      "pay": "$25/hr",
+      "due": "2027-01-05",
+      "field": "Law & public policy",
+      "details": "Rising juniors or seniors. Policy, economics or international relations studies or equivalent academic experience. Spanish preferred. Required paid online onboarding June 8–10. On site June 14 to August 6, 40 hours weekly. Need-based housing and travel allowances possible. Apply by noon Pacific.",
+      "url": "https://jobs.lever.co/emersoncollective/9f2336bb-b947-4027-a6a6-a30fe53adf27",
+      "skills": [
+        "immigration",
+        "policy research"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "mark": "EC",
+      "org": "Emerson Collective",
+      "title": "Immigration – Hemispheric Migration Intern",
+      "type": "Internship",
+      "location": "Washington, DC",
+      "pay": "$25/hr",
+      "due": "2027-01-05",
+      "field": "Law & public policy",
+      "details": "Rising seniors. Migration research and writing skills. Spanish or Portuguese fluency. Required paid online onboarding June 8–10. On site June 14 to August 6, 40 hours weekly. Need-based housing and travel allowances possible. Apply by noon Pacific.",
+      "url": "https://jobs.lever.co/emersoncollective/8b7dcb7c-103c-4d61-8a48-d1aeaec25d53",
+      "skills": [
+        "migration studies",
+        "research"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "mark": "EC",
+      "org": "Emerson Collective",
+      "title": "Office of the President Intern",
+      "type": "Internship",
+      "location": "Palo Alto, CA",
+      "pay": "$25/hr",
+      "due": "2027-01-05",
+      "field": "Social impact",
+      "details": "Rising juniors or seniors. Extensive research experience and proficiency with AI tools for executive projects. Required paid online onboarding June 8–10. On site June 14 to August 6, 40 hours weekly. Need-based housing and travel allowances possible. Apply by noon Pacific.",
+      "url": "https://jobs.lever.co/emersoncollective/6f483aef-0885-478c-be80-a36fcbd965d2",
+      "skills": [
+        "AI",
+        "research"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "mark": "EC",
+      "org": "Emerson Collective",
+      "title": "People Intern",
+      "type": "Internship",
+      "location": "New York, NY",
+      "pay": "$25/hr",
+      "due": "2027-01-05",
+      "field": "Human resources & education",
+      "details": "Rising juniors or seniors. Analyze workforce data. HR, psychology, business or technology studies preferred. Required paid online onboarding June 8–10. On site June 14 to August 6, 40 hours weekly. Need-based housing and travel allowances possible. Apply by noon Pacific.",
+      "url": "https://jobs.lever.co/emersoncollective/590875a7-c3af-429d-865f-98e0f2845e0d",
+      "skills": [
+        "human resources",
+        "analysis"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "mark": "EC",
+      "org": "Emerson Collective",
+      "title": "Philanthropy – Bookstore & Book Access Intern",
+      "type": "Internship",
+      "location": "San Francisco, CA; Palo Alto, CA",
+      "pay": "$25/hr",
+      "due": "2027-01-05",
+      "field": "Design & arts",
+      "details": "Rising sophomores, juniors or seniors. Research ways to expand book access. Demonstrate a passion for reading and storytelling. Required paid online onboarding June 8–10. On site June 14 to August 6, 40 hours weekly. Need-based housing and travel allowances possible. Apply by noon Pacific.",
+      "url": "https://jobs.lever.co/emersoncollective/1159c957-99bb-4c63-8c29-2d8e9f3c8725",
+      "skills": [
+        "literature",
+        "community engagement"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "mark": "EC",
+      "org": "Emerson Collective",
+      "title": "Philanthropy – Global Health & Opportunity Intern",
+      "type": "Internship",
+      "location": "San Francisco, CA; Palo Alto, CA",
+      "pay": "$25/hr",
+      "due": "2027-01-05",
+      "field": "Health & life sciences",
+      "details": "Rising sophomores, juniors or seniors. Demonstrate global health knowledge and analytical skills. Relevant coursework preferred. Required paid online onboarding June 8–10. On site June 14 to August 6, 40 hours weekly. Need-based housing and travel allowances possible. Apply by noon Pacific.",
+      "url": "https://jobs.lever.co/emersoncollective/d2f7f2b4-6d41-4da0-802a-b823c2f32c1c",
+      "skills": [
+        "global health",
+        "research"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "mark": "EC",
+      "org": "Emerson Collective",
+      "title": "Philanthropy – Social Innovation Intern",
+      "type": "Internship",
+      "location": "San Francisco, CA; Palo Alto, CA",
+      "pay": "$25/hr",
+      "due": "2027-01-05",
+      "field": "Social impact",
+      "details": "Rising sophomores, juniors or seniors. Research social initiatives and write concise summaries. Required paid online onboarding June 8–10. On site June 14 to August 6, 40 hours weekly. Need-based housing and travel allowances possible. Apply by noon Pacific.",
+      "url": "https://jobs.lever.co/emersoncollective/6220d8eb-2b44-4d95-849e-08fd92a273c1",
+      "skills": [
+        "social impact",
+        "research"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "mark": "EC",
+      "org": "Emerson Collective",
+      "title": "Policy & Government Affairs – Climate and Energy Intern",
+      "type": "Internship",
+      "location": "Washington, DC",
+      "pay": "$25/hr",
+      "due": "2027-01-05",
+      "field": "Environment",
+      "details": "Rising juniors or seniors. Study climate, energy or government affairs and show an interest in climate policy. Required paid online onboarding June 8–10. On site June 14 to August 6, 40 hours weekly. Need-based housing and travel allowances possible. Apply by noon Pacific.",
+      "url": "https://jobs.lever.co/emersoncollective/8d604cbf-9a73-42b8-ad5c-d5558809d260",
+      "skills": [
+        "climate policy",
+        "energy"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "mark": "EC",
+      "org": "Emerson Collective",
+      "title": "Policy & Government Affairs – State and Federal Policy Intern",
+      "type": "Internship",
+      "location": "Washington, DC",
+      "pay": "$25/hr",
+      "due": "2027-01-05",
+      "field": "Law & public policy",
+      "details": "Rising juniors or seniors. Strong writing skills and familiarity with AI tools for public policy research. Required paid online onboarding June 8–10. On site June 14 to August 6, 40 hours weekly. Need-based housing and travel allowances possible. Apply by noon Pacific.",
+      "url": "https://jobs.lever.co/emersoncollective/73e59ff3-15bf-4e05-96ca-f94f3b71f347",
+      "skills": [
+        "public policy",
+        "research"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "mark": "EC",
+      "org": "Emerson Collective",
+      "title": "Political Intern",
+      "type": "Internship",
+      "location": "Washington, DC",
+      "pay": "$25/hr",
+      "due": "2027-01-05",
+      "field": "Law & public policy",
+      "details": "Rising juniors or seniors. Follow political developments. Discretion with sensitive information matters. Required paid online onboarding June 8–10. On site June 14 to August 6, 40 hours weekly. Need-based housing and travel allowances possible. Apply by noon Pacific.",
+      "url": "https://jobs.lever.co/emersoncollective/f62b985a-ab6d-47cf-ab6a-5b795181520b",
+      "skills": [
+        "politics",
+        "research"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "mark": "EC",
+      "org": "Emerson Collective",
+      "title": "Sycamore & Oak – Community Engagement Intern",
+      "type": "Internship",
+      "location": "Washington, DC",
+      "pay": "$25/hr",
+      "due": "2027-01-05",
+      "field": "Social impact",
+      "details": "Rising sophomores, juniors or seniors. Social work, communications, nonprofit management, urban studies, policy, public health or related major. Required paid online onboarding June 8–10. On site June 14 to August 6, 40 hours weekly. Need-based housing and travel allowances possible. Apply by noon Pacific.",
+      "url": "https://jobs.lever.co/emersoncollective/73162d3f-5cfa-4b56-970f-13089f6ebad7",
+      "skills": [
+        "social work",
+        "community engagement"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "mark": "EC",
+      "org": "Emerson Collective",
+      "title": "Sycamore & Oak – Strategic Communications Intern",
+      "type": "Internship",
+      "location": "Washington, DC",
+      "pay": "$25/hr",
+      "due": "2027-01-05",
+      "field": "Marketing & communications",
+      "details": "Rising sophomores, juniors or seniors. Marketing, communications or related major. Write for community audiences. Required paid online onboarding June 8–10. On site June 14 to August 6, 40 hours weekly. Need-based housing and travel allowances possible. Apply by noon Pacific.",
+      "url": "https://jobs.lever.co/emersoncollective/00834f7a-2a32-4d28-9bbb-f0778dc95275",
+      "skills": [
+        "communications",
+        "marketing"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "mark": "EC",
+      "org": "Emerson Collective",
+      "title": "Technology – CRM AI Enablement Intern",
+      "type": "Internship",
+      "location": "New York, NY",
+      "pay": "$25/hr",
+      "due": "2027-01-05",
+      "field": "Data & AI",
+      "details": "Rising juniors or seniors. Study technology, analytics, business, communications or similar. Use AI tools to help Salesforce users. Required paid online onboarding June 8–10. On site June 14 to August 6, 40 hours weekly. Need-based housing and travel allowances possible. Apply by noon Pacific.",
+      "url": "https://jobs.lever.co/emersoncollective/1e5ff080-8cf0-44e8-99cc-5beffd70daa9",
+      "skills": [
+        "AI",
+        "Salesforce"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "mark": "EC",
+      "org": "Emerson Collective",
+      "title": "Technology – Cyber Operations Intern",
+      "type": "Internship",
+      "location": "Washington, DC",
+      "pay": "$25/hr",
+      "due": "2027-01-05",
+      "field": "Computer science & IT",
+      "details": "Rising juniors or seniors. Cybersecurity, CS, IT or related major. Applied learning from coursework, labs or clubs and AI experience. Required paid online onboarding June 8–10. On site June 14 to August 6, 40 hours weekly. Need-based housing and travel allowances possible. Apply by noon Pacific.",
+      "url": "https://jobs.lever.co/emersoncollective/05b4d15a-6515-4600-8dbe-c20b4cce8d27",
+      "skills": [
+        "cybersecurity",
+        "IT"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "mark": "EC",
+      "org": "Emerson Collective",
+      "title": "Technology – Enterprise Platforms and Data Intern",
+      "type": "Internship",
+      "location": "New York, NY",
+      "pay": "$25/hr",
+      "due": "2027-01-05",
+      "field": "Computer science & IT",
+      "details": "Rising juniors or seniors. Bachelor's students interested in project management with experience using AI tools. Required paid online onboarding June 8–10. On site June 14 to August 6, 40 hours weekly. Need-based housing and travel allowances possible. Apply by noon Pacific.",
+      "url": "https://jobs.lever.co/emersoncollective/9fec917d-229f-4d2d-9148-3856840da8d2",
+      "skills": [
+        "project management",
+        "AI"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "mark": "EC",
+      "org": "Emerson Collective",
+      "title": "Venture Success – Venture Operations Intern",
+      "type": "Internship",
+      "location": "Palo Alto, CA; San Francisco, CA",
+      "pay": "$25/hr",
+      "due": "2027-01-05",
+      "field": "Business & sales",
+      "details": "Rising juniors or seniors. Maintain accurate venture records and track concurrent projects. Required paid online onboarding June 8–10. On site June 14 to August 6, 40 hours weekly. Need-based housing and travel allowances possible. Apply by noon Pacific.",
+      "url": "https://jobs.lever.co/emersoncollective/4066ec1d-c06d-43d6-8bab-3a314a92c64b",
+      "skills": [
+        "venture capital",
+        "operations"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "mark": "EC",
+      "org": "Emerson Collective",
+      "title": "XQ Institute – Campaigns & Engagement Intern",
+      "type": "Internship",
+      "location": "Oakland, CA",
+      "pay": "$25/hr",
+      "due": "2027-01-05",
+      "field": "Marketing & communications",
+      "details": "Rising juniors or seniors. Combine education outreach with campaign management. Communications studies preferred. Required paid online onboarding June 8–10. On site June 14 to August 6, 40 hours weekly. Need-based housing and travel allowances possible. Apply by noon Pacific.",
+      "url": "https://jobs.lever.co/emersoncollective/de218382-918d-48dc-970e-3c5f59394ec9",
+      "skills": [
+        "campaigns",
+        "education"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "mark": "EC",
+      "org": "Emerson Collective",
+      "title": "XQ Institute – Design Intern",
+      "type": "Internship",
+      "location": "Oakland, CA",
+      "pay": "$25/hr",
+      "due": "2027-01-05",
+      "field": "Design & arts",
+      "details": "Rising juniors or seniors. Show a digital prototype and explain design iterations. Clickable mockups accepted. Required paid online onboarding June 8–10. On site June 14 to August 6, 40 hours weekly. Need-based housing and travel allowances possible. Apply by noon Pacific.",
+      "url": "https://jobs.lever.co/emersoncollective/f5aa3273-1454-4521-a0dc-cede08dabc48",
+      "skills": [
+        "UX",
+        "prototyping"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "mark": "EC",
+      "org": "Emerson Collective",
+      "title": "XQ Institute – Education Programming Intern",
+      "type": "Internship",
+      "location": "Oakland, CA",
+      "pay": "$25/hr",
+      "due": "2027-01-05",
+      "field": "Human resources & education",
+      "details": "Rising sophomores, juniors or seniors. Education innovation and policy interest, writing and Google Workspace skills. Required paid online onboarding June 8–10. On site June 14 to August 6, 40 hours weekly. Need-based housing and travel allowances possible. Apply by noon Pacific.",
+      "url": "https://jobs.lever.co/emersoncollective/0f25cff3-9909-4ed2-a01a-f4b49dd4c56e",
+      "skills": [
+        "education",
+        "policy"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "mark": "EC",
+      "org": "Emerson Collective",
+      "title": "XQ Institute – Social Science Researcher Intern",
+      "type": "Internship",
+      "location": "Oakland, CA",
+      "pay": "$25/hr",
+      "due": "2027-01-05",
+      "field": "Research",
+      "details": "Rising seniors. Research methods coursework or hands-on research and spreadsheet skills. Social sciences preferred. Required paid online onboarding June 8–10. On site June 14 to August 6, 40 hours weekly. Need-based housing and travel allowances possible. Apply by noon Pacific.",
+      "url": "https://jobs.lever.co/emersoncollective/eea9ccd0-cab7-4b92-9c71-e08ca8c020b5",
+      "skills": [
+        "social sciences",
+        "research"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "mark": "UNA",
+      "org": "US National Arboretum",
+      "title": "Archives Intern",
+      "type": "Internship",
+      "location": "Washington, DC",
+      "pay": "$1,600 every two weeks",
+      "due": "2027-01-11",
+      "field": "Design & arts",
+      "details": "Preserve historic materials and digitize images for ten weeks starting in May or June. US citizenship and coursework or experience in archives or similar required. Cover letter, resume, three references and transcripts. No housing.",
+      "url": "https://usna.usda.gov/about/jobs-and-internships/archives-internship/",
+      "skills": [
+        "archives",
+        "history",
+        "digitization"
+      ],
+      "levels": [],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "SME",
+      "org": "Sony Music Entertainment",
+      "title": "Essential Worship Music Publishing Intern – Creative or Administration",
+      "type": "Internship",
+      "location": "Nashville, TN",
+      "pay": "Paid",
+      "due": "2027-01-15",
+      "field": "Media & entertainment",
+      "details": "On site May 25 to August 12. Sophomore standing or higher in an accredited associate, bachelor's or graduate program. Official transcript, local commute and US work authorization. Apply by 5 p.m. Eastern.",
+      "url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8966008002",
+      "skills": [
+        "music publishing",
+        "creative development"
+      ],
+      "levels": [
+        "Sophomore",
+        "Junior",
+        "Senior",
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "AS",
+      "org": "APIA Scholars",
+      "title": "APIA Scholarship",
+      "type": "Scholarship",
+      "location": "Nationwide · US",
+      "pay": "$2,500 one year to $20,000 over multiple years",
+      "due": "2027-01-15",
+      "field": "All majors",
+      "details": "High financial need. Associate or bachelor's students without a prior bachelor's degree at US-accredited schools. All backgrounds welcome. Citizens, nationals or legal permanent residents of the US, Marshall Islands, Micronesia or Palau. First-generation focus. Closes 11:59 p.m. Eastern.",
+      "url": "https://apiascholars.org/scholarships/",
+      "skills": [
+        "financial aid"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "2027–28",
+      "tags": [
+        "First-generation",
+        "Community college"
+      ]
+    },
+    {
+      "mark": "NPS",
+      "org": "National Park Service",
+      "title": "Scientists in Parks",
+      "type": "Program",
+      "location": "Nationwide · US national parks",
+      "pay": "Paid + relocation and housing support",
+      "due": "2027-01-17",
+      "field": "Environment",
+      "details": "Students, recent graduates and early-career professionals. May to September starts across biology, GIS, education and communications. Eligibility and duration vary by project. Free on-site housing if available or a stipend. Each position closes at 60 applicants or 11:59 p.m. Eastern on the deadline.",
+      "url": "https://www.scientistsinparks.org/apply",
+      "skills": [
+        "conservation",
+        "GIS",
+        "education"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Recent graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing",
+        "Relocation"
+      ]
+    },
+    {
+      "mark": "UND",
+      "org": "University of Notre Dame",
+      "title": "PATH Rising Teacher Internship",
+      "type": "Internship",
+      "location": "Tucson, AZ",
+      "pay": "$3,500 + housing if needed",
+      "due": "2027-01-19",
+      "field": "Human resources & education",
+      "details": "All undergraduate majors. May 26 to July 9. Train with educators and teach five weeks of English, literature, math or science in a Catholic school program including community life and ministry.",
+      "url": "https://ace.nd.edu/programs/path/path-summer-experience",
+      "skills": [
+        "teaching",
+        "mentoring"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "mark": "TFA",
+      "org": "The Fund for American Studies",
+      "title": "Joseph Rago Memorial Fellowship – Wall Street Journal Opinion",
+      "type": "Fellowship",
+      "location": "New York, NY",
+      "pay": "About $6,000/month",
+      "due": "2027-01-20",
+      "field": "Media & entertainment",
+      "details": "Nine months on site from September to June. US citizens who are recent college or journalism school graduates or journalists with under five years of professional experience. Writing or editing experience, three clips, essay, cover letter, resume and one direct recommendation. Due 11:59 p.m. Eastern.",
+      "url": "https://tfascej.org/rago",
+      "skills": [
+        "journalism",
+        "editing"
+      ],
+      "levels": [
+        "Recent graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "2027–28",
+      "tags": []
+    },
+    {
+      "mark": "NU",
+      "org": "Northwestern University",
+      "title": "Synthetic Biology REU",
+      "type": "Program",
+      "location": "Evanston, IL",
+      "pay": "$7,000 + housing and meals",
+      "due": "2027-01-25",
+      "field": "Sciences",
+      "details": "All majors with a relevant interest. Complete freshman year before starting and remain an undergraduate through August 20. US citizens, nationals or permanent residents. Attend nine weeks from June 14. No research experience required. Resume, transcript, reference, questionnaire and essays due 11:59 p.m. Eastern. Travel covered outside Chicago area.",
+      "url": "https://syntheticbiology.northwestern.edu/education/undergraduate-education/synbreu/",
+      "skills": [
+        "synthetic biology",
+        "laboratory research"
+      ],
+      "levels": [
+        "Freshman",
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing",
+        "No prior experience"
+      ]
+    },
+    {
+      "mark": "CSM",
+      "org": "Cal State Monterey Bay",
+      "title": "Ocean Sciences REU",
+      "type": "Program",
+      "location": "Seaside, CA · Monterey Bay",
+      "pay": "$6,000 + travel and housing support",
+      "due": "2027-01-27",
+      "field": "Sciences",
+      "details": "Current STEM sophomores or juniors without a bachelor's degree. US citizens or permanent residents. A 2.8 GPA is recommended. May 31 to August 7. Submit transcripts and project preferences by 11:59 p.m. Pacific. Do not contact mentors directly.",
+      "url": "https://csumb.edu/marinescience/research/research-experiences-for-undergraduates/",
+      "skills": [
+        "oceanography",
+        "marine science"
+      ],
+      "levels": [
+        "Sophomore",
+        "Junior",
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "mark": "SNC",
+      "org": "State of North Carolina",
+      "title": "State Government Internship Program",
+      "type": "Program",
+      "location": "Statewide, NC",
+      "pay": "$15/hr",
+      "due": "2027-01-29",
+      "field": "Social impact",
+      "details": "NC residents attending college in or out of state and returning in fall. Age 18 and high school graduate by January 1. Minimum 2.5 GPA. Community college students must finish year one by start. Prior paid participants excluded. May 17 to July 23, 40 hours weekly. Additional law criteria apply.",
+      "url": "https://www.doa.nc.gov/divisions/women-youth/state-internship-program",
+      "skills": [
+        "government",
+        "public service"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [
+        "Community college"
+      ],
+      "minGpa": 2.5
+    },
+    {
+      "mark": "P",
+      "org": "Planet",
+      "title": "Talent Management and Career Growth Intern",
+      "type": "Internship",
+      "location": "Hybrid · San Francisco, CA",
+      "pay": "$35–$40/hr",
+      "due": "2027-01-31",
+      "field": "Human resources & education",
+      "details": "Bachelor's or master's in HR, organizational psychology, business or similar. Ten weeks starting June 7 or 21, three office days a week. Export access without new licensing required. Rolling review ends by 11:45 p.m. Pacific.",
+      "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8460869",
+      "skills": [
+        "human resources",
+        "employee development"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "UL5",
+      "org": "UA Local 525 and Las Vegas Pipe Trades JATC",
+      "title": "Plumbing, Pipefitting and HVAC Apprenticeship",
+      "type": "Apprenticeship",
+      "location": "Las Vegas, NV",
+      "pay": "Pay unspecified",
+      "due": "2027-01-31",
+      "field": "Construction & architecture",
+      "details": "September 2027 start. At least five years of training, employment not guaranteed. Age 18+, legal US residence, high school diploma or equivalent and physical ability required. Apply online once with documentation. Math test, interview, background, drug and agility checks. Driver's license at indenture.",
+      "url": "https://www.labor.nv.gov/siteassets/apprenticeship-council/announcements/Advertisement_for_2027_school_year.pdf",
+      "skills": [
+        "plumbing",
+        "pipefitting",
+        "HVAC"
+      ],
+      "levels": [],
+      "added": "2026-12-31",
+      "term": "Multi-year",
+      "tags": []
+    },
+    {
+      "mark": "UM",
+      "org": "University of Minnesota",
+      "title": "M-ASCEND Undergraduate Summer Internship",
+      "type": "Internship",
+      "location": "Minnesota (MN)",
+      "pay": "Paid",
+      "due": "2027-01-31",
+      "field": "Health & life sciences",
+      "details": "Cancer and community health research June 7 to August 6, 40 hours weekly. Junior or senior in fall 2027. Attend a Minnesota college or have graduated from a Minnesota high school. US citizens, nationals or permanent residents. First-generation priority. Essays and two recommendations.",
+      "url": "https://med.umn.edu/healthdisparities/education/mascend-internship",
+      "skills": [
+        "cancer research",
+        "public health"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [
+        "First-generation"
+      ]
+    },
+    {
+      "mark": "UP",
+      "org": "University of Pittsburgh",
+      "title": "Public Health Undergraduate Scholars Program",
+      "type": "Program",
+      "location": "Pittsburgh, PA",
+      "pay": "$3,400 + travel, meals and housing",
+      "due": "2027-01-31",
+      "field": "Health & life sciences",
+      "details": "June 7 to August 1. US citizens or permanent residents with 2.7 GPA. Two years completed at a four-year school or qualifying two- or four-year graduation from summer 2025 to spring 2026. Pitt BSPH students excluded. Two letters due 11:59 p.m. Eastern.",
+      "url": "https://www.publichealth.pitt.edu/academics/other-undergraduate-opportunities/pitt-public-health-undergraduate-scholars-program",
+      "skills": [
+        "public health",
+        "research"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Recent graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [
+        "Community college",
+        "Housing"
+      ],
+      "minGpa": 2.7
+    },
+    {
+      "mark": "P",
+      "org": "Planet",
+      "title": "Communications Intern",
+      "type": "Internship",
+      "location": "Hybrid · San Francisco, CA",
+      "pay": "$35–$40/hr",
+      "due": "2027-02-01",
+      "field": "Marketing & communications",
+      "details": "Bachelor's or master's in communications, English, journalism, marketing or similar. Ten weeks starting June 7 or 21, three office days a week. Export access without new licensing required. Rolling review ends by 11:45 p.m. Pacific.",
+      "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458370",
+      "skills": [
+        "public relations",
+        "writing"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "P",
+      "org": "Planet",
+      "title": "Content Marketing Intern – Customer Storytelling",
+      "type": "Internship",
+      "location": "Hybrid · San Francisco, CA",
+      "pay": "$35/hr",
+      "due": "2027-02-01",
+      "field": "Marketing & communications",
+      "details": "Bachelor's students with writing samples or a portfolio. Ten weeks starting June 7 or 21, three office days a week. Export access without new licensing required. Rolling review ends by 11:45 p.m. Pacific.",
+      "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8460727",
+      "skills": [
+        "content marketing",
+        "writing"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "UMC",
+      "org": "University of Maryland Center for Environmental Science",
+      "title": "IMET Marine and Environmental Sciences Intern",
+      "type": "Internship",
+      "location": "Baltimore, MD",
+      "pay": "$16/hr",
+      "due": "2027-02-01",
+      "field": "Environment",
+      "details": "Nine full-time weeks for biology, marine or environmental science and related undergraduates. Rising juniors and seniors preferred. Upload form in Workday with resume, transcripts and statement. Transit passes and planned housing for nonlocal interns.",
+      "url": "https://www.umces.edu/imet-undergraduate-summer-internship/",
+      "skills": [
+        "marine science",
+        "biology"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "mark": "NAU",
+      "org": "Northern Arizona University",
+      "title": "Astronomy and Planetary Science REU",
+      "type": "Program",
+      "location": "Flagstaff, AZ",
+      "pay": "$7,000 + housing and up to $1,000 travel",
+      "due": "2027-02-01",
+      "field": "Sciences",
+      "details": "June 1 to August 3. Enrolled undergraduates who will not graduate before the start. US citizens or permanent residents, including US possessions. One credit with tuition and fees covered. Statement, CV, transcript and two references through NSF ETAP.",
+      "url": "https://in.nau.edu/astro-reu/",
+      "skills": [
+        "astronomy",
+        "planetary science"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "mark": "P",
+      "org": "Planet",
+      "title": "GTM Business Systems and Automation Intern",
+      "type": "Internship",
+      "location": "Hybrid · San Francisco, CA",
+      "pay": "$40–$50/hr",
+      "due": "2027-02-01",
+      "field": "Computer science & IT",
+      "details": "Technical or business BS/MS students familiar with relational data, APIs and cloud systems. Ten weeks starting June 7 or 21, three office days a week. Export access without new licensing required. Rolling review ends by 11:45 p.m. Pacific.",
+      "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8448331",
+      "skills": [
+        "automation",
+        "APIs",
+        "analytics"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "RIT",
+      "org": "Rochester Institute of Technology",
+      "title": "Advanced Manufacturing for Biomedical Applications REU",
+      "type": "Program",
+      "location": "Rochester, NY",
+      "pay": "$7,000 + housing and $1,000 meals",
+      "due": "2027-02-05",
+      "field": "Engineering",
+      "details": "May 30 to August 7. Engineering, materials or related STEM undergraduates continuing in fall, spring graduates considered individually. US citizens, nationals or permanent residents. No research background needed. Travel up to $500. Submit statement, resume, transcript, supplement and two letters.",
+      "url": "https://www.rit.edu/engineeringtechnology/nsf-reu-advanced-manufacturing-biomedical-applications",
+      "skills": [
+        "biomedical engineering",
+        "manufacturing",
+        "materials"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing",
+        "Community college",
+        "No prior experience"
+      ]
+    },
+    {
+      "mark": "CW",
+      "org": "College of Wooster",
+      "title": "Physics and Chemical Physics REU",
+      "type": "Program",
+      "location": "Wooster, OH",
+      "pay": "$6,800 + housing and relocation travel",
+      "due": "2027-02-12",
+      "field": "Sciences",
+      "details": "May 24 to July 23. One year of calculus-based physics. No GPA cutoff. Two-year graduates transferring in fall welcome. NSF funding for US citizens, nationals and permanent residents. International Wooster students may seek internal funding. Letters due February 19.",
+      "url": "https://physics.wooster.edu/REU/",
+      "skills": [
+        "physics",
+        "chemistry",
+        "research"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing",
+        "Relocation",
+        "Community college"
+      ]
+    },
+    {
+      "mark": "O",
+      "org": "OpenSesame",
+      "title": "People Team Internship",
+      "type": "Internship",
+      "location": "Remote · US",
+      "pay": "$20/hr",
+      "due": "2027-02-14",
+      "field": "Human resources & education",
+      "details": "Enrolled college students or graduates within 12 months, including associate and postgraduate programs. Creative project required. Bring a computer and high-speed internet. Expected June 17 to August 28, 40 hours weekly.",
+      "url": "https://job-boards.greenhouse.io/opensesame/jobs/8418231",
+      "skills": [
+        "human resources",
+        "employee engagement"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate",
+        "Recent graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "O",
+      "org": "OpenSesame",
+      "title": "Partnerships Internship",
+      "type": "Internship",
+      "location": "Remote · US",
+      "pay": "$20/hr",
+      "due": "2027-02-14",
+      "field": "Business & sales",
+      "details": "Enrolled college students or graduates within 12 months, including associate and postgraduate programs. Creative project required. Bring a computer and high-speed internet. Expected June 17 to August 28, 40 hours weekly.",
+      "url": "https://job-boards.greenhouse.io/opensesame/jobs/8418225",
+      "skills": [
+        "partnerships",
+        "reporting"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate",
+        "Recent graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "O",
+      "org": "OpenSesame",
+      "title": "Customer Success Internship",
+      "type": "Internship",
+      "location": "Remote · US",
+      "pay": "$20/hr",
+      "due": "2027-02-14",
+      "field": "Business & sales",
+      "details": "Enrolled college students or graduates within 12 months, including associate and postgraduate programs. Creative project required. Bring a computer and high-speed internet. Expected June 17 to August 28, 40 hours weekly.",
+      "url": "https://job-boards.greenhouse.io/opensesame/jobs/8418220",
+      "skills": [
+        "customer success",
+        "AI"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate",
+        "Recent graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "O",
+      "org": "OpenSesame",
+      "title": "Software Engineering Internship",
+      "type": "Internship",
+      "location": "Remote · US",
+      "pay": "$25/hr",
+      "due": "2027-02-14",
+      "field": "Computer science & IT",
+      "details": "Enrolled college students or graduates within 12 months, including associate and postgraduate programs. Creative project required. Bring a computer and high-speed internet. Expected June 17 to August 28, 40 hours weekly.",
+      "url": "https://job-boards.greenhouse.io/opensesame/jobs/8418272",
+      "skills": [
+        "software engineering",
+        "automation"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate",
+        "Recent graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "O",
+      "org": "OpenSesame",
+      "title": "Accounting and Finance Internship",
+      "type": "Internship",
+      "location": "Remote · US",
+      "pay": "$20/hr",
+      "due": "2027-02-14",
+      "field": "Finance & accounting",
+      "details": "Enrolled college students or graduates within 12 months, including associate and postgraduate programs. Creative project required. Bring a computer and high-speed internet. Expected June 17 to August 28, 40 hours weekly.",
+      "url": "https://job-boards.greenhouse.io/opensesame/jobs/8418223",
+      "skills": [
+        "forecasting",
+        "accounting"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate",
+        "Recent graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "SPA",
+      "org": "Saratoga Performing Arts Center",
+      "title": "Artistic Programming Intern",
+      "type": "Internship",
+      "location": "Saratoga Springs, NY",
+      "pay": "$16/hr",
+      "due": "2027-02-14",
+      "field": "Design & arts",
+      "details": "On site by May 24 through mid to late August. High school diploma or equivalent and reliable transportation. No housing. Driver's license to transport artists and support backstage logistics.",
+      "url": "https://spac.org/saratoga-performing-arts-center/about/work-with-us/artistic-programming-intern/",
+      "skills": [
+        "artist services",
+        "logistics"
+      ],
+      "levels": [],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "SPA",
+      "org": "Saratoga Performing Arts Center",
+      "title": "Arts Education Intern",
+      "type": "Internship",
+      "location": "Saratoga Springs, NY",
+      "pay": "$16/hr",
+      "due": "2027-02-14",
+      "field": "Human resources & education",
+      "details": "On site by May 24 through mid to late August. High school diploma or equivalent and reliable transportation. No housing. Driver's license and personal vehicle for arts camp and education programs. Early mornings.",
+      "url": "https://spac.org/saratoga-performing-arts-center/about/work-with-us/arts-education-intern/",
+      "skills": [
+        "education",
+        "arts"
+      ],
+      "levels": [],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "SPA",
+      "org": "Saratoga Performing Arts Center",
+      "title": "Communications Intern",
+      "type": "Internship",
+      "location": "Saratoga Springs, NY",
+      "pay": "$16/hr",
+      "due": "2027-02-14",
+      "field": "Marketing & communications",
+      "details": "On site by May 24 through mid to late August. High school diploma or equivalent and reliable transportation. No housing. Assist with press coverage and media relations. Evening and weekend events.",
+      "url": "https://spac.org/saratoga-performing-arts-center/about/work-with-us/communications-intern/",
+      "skills": [
+        "writing",
+        "public relations"
+      ],
+      "levels": [],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "SPA",
+      "org": "Saratoga Performing Arts Center",
+      "title": "Development Intern",
+      "type": "Internship",
+      "location": "Saratoga Springs, NY",
+      "pay": "$16/hr",
+      "due": "2027-02-14",
+      "field": "Social impact",
+      "details": "On site by May 24 through mid to late August. High school diploma or equivalent and reliable transportation. No housing. Support fundraising and donor events, including evenings and weekends.",
+      "url": "https://spac.org/saratoga-performing-arts-center/about/work-with-us/development-intern/",
+      "skills": [
+        "fundraising",
+        "donor relations"
+      ],
+      "levels": [],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "SPA",
+      "org": "Saratoga Performing Arts Center",
+      "title": "Marketing Intern",
+      "type": "Internship",
+      "location": "Saratoga Springs, NY",
+      "pay": "$16/hr",
+      "due": "2027-02-14",
+      "field": "Marketing & communications",
+      "details": "On site by May 24 through mid to late August. High school diploma or equivalent and reliable transportation. No housing. Create campaign content for performances, including evenings and weekends.",
+      "url": "https://spac.org/saratoga-performing-arts-center/about/work-with-us/marketing-intern/",
+      "skills": [
+        "digital media",
+        "marketing"
+      ],
+      "levels": [],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "DIS",
+      "org": "Dauphin Island Sea Lab",
+      "title": "Discovery Hall Marine Education Intern",
+      "type": "Internship",
+      "location": "Dauphin Island, AL",
+      "pay": "$4,000 + $500 travel and room and board",
+      "due": "2027-02-15",
+      "field": "Human resources & education",
+      "details": "Teach marine science in K–12 camps and outreach programs. Juniors, seniors and recent graduates interested in environmental education. May 28 through July 30. Background check and drug test required.",
+      "url": "https://www.disl.edu/about/internships/",
+      "skills": [
+        "marine science",
+        "teaching",
+        "outreach"
+      ],
+      "levels": [
+        "Junior",
+        "Senior",
+        "Undergraduate",
+        "Recent graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "mark": "UP",
+      "org": "University of Pennsylvania",
+      "title": "Summer Humanities Internship Program",
+      "type": "Internship",
+      "location": "Philadelphia, PA",
+      "pay": "$5,500",
+      "due": "2027-02-21",
+      "field": "Design & arts",
+      "details": "Ten weeks full time in archives, cultural institutions or media. Penn College of Arts and Sciences undergraduates in good standing with 3.0 GPA. Spring graduates and previous recipients excluded. No concurrent paid Penn job. Essay and transcript for up to three placements.",
+      "url": "https://curf.upenn.edu/content/summer-humanities-internship-program-ship",
+      "skills": [
+        "humanities",
+        "archives",
+        "research"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [],
+      "minGpa": 3
+    },
+    {
+      "mark": "NYS",
+      "org": "New York State Attorney General",
+      "title": "Watertown Regional Office Undergraduate Intern",
+      "type": "Internship",
+      "location": "Remote or hybrid · Watertown, NY",
+      "pay": "$17.13/hr",
+      "due": "2027-02-26",
+      "field": "Law & public policy",
+      "details": "Full-time undergraduates in good standing with US work authorization. May 17 to July 9, 37.5 hours weekly. Even remote hires must complete payroll setup in person in New York. Rolling offers. Apply to at most three offices.",
+      "url": "https://lgr.ag.ny.gov/ords/LGR.download_job_description?p_file=62000265495616910",
+      "skills": [
+        "public service",
+        "writing"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "NYS",
+      "org": "New York State Attorney General",
+      "title": "Press Office Undergraduate Intern",
+      "type": "Internship",
+      "location": "Remote or hybrid · New York, NY",
+      "pay": "$18.55/hr",
+      "due": "2027-02-26",
+      "field": "Marketing & communications",
+      "details": "Full-time undergraduates in good standing with US work authorization. May 17 to July 9, 37.5 hours weekly. Even remote hires must complete payroll setup in person in New York. Rolling offers. Apply to at most three offices.",
+      "url": "https://lgr.ag.ny.gov/ords/LGR.download_job_description?p_file=62099753426856614",
+      "skills": [
+        "media relations",
+        "writing"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "IF",
+      "org": "INTMA Foundation",
+      "title": "Precision Machining Scholarship",
+      "type": "Scholarship",
+      "location": "Statewide, IN",
+      "pay": "Up to $10,000",
+      "due": "2027-03-01",
+      "field": "Engineering",
+      "details": "Current or prospective Indiana trade school or technical college students preparing for tooling and machining careers. Minimum 2.5 GPA at last school. Covers two semesters of tuition, books and tools. Apply through INTMA.",
+      "url": "https://intma.org/images/downloads/intma_scholarship_2027.pdf",
+      "skills": [
+        "machining",
+        "tooling"
+      ],
+      "levels": [],
+      "added": "2026-12-31",
+      "term": "2027",
+      "tags": [],
+      "minGpa": 2.5
+    },
+    {
+      "mark": "ODG",
+      "org": "OneFourTwo Design Group",
+      "title": "Architectural Intern",
+      "type": "Internship",
+      "location": "New York or White Plains, NY",
+      "pay": "Paid hourly",
+      "due": "",
+      "field": "Construction & architecture",
+      "details": "Architecture students with working knowledge of Revit. Prepare drawings and presentation materials.",
+      "url": "https://job-boards.greenhouse.io/onefourtwo/jobs/4544480009",
+      "skills": [
+        "Revit",
+        "architecture",
+        "rendering"
+      ],
+      "levels": [],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "ODG",
+      "org": "OneFourTwo Design Group",
+      "title": "Architectural Intern",
+      "type": "Internship",
+      "location": "Raleigh, NC",
+      "pay": "Paid hourly",
+      "due": "",
+      "field": "Construction & architecture",
+      "details": "Architecture students with working knowledge of Revit. Prepare drawings and presentation materials.",
+      "url": "https://job-boards.greenhouse.io/onefourtwo/jobs/4544338009",
+      "skills": [
+        "Revit",
+        "architecture",
+        "rendering"
+      ],
+      "levels": [],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "LEE",
+      "org": "Langan Engineering & Environmental Services",
+      "title": "Landscape Architecture and Planning Intern/Co-op",
+      "type": "Internship",
+      "location": "Bellevue, WA",
+      "pay": "$25–$32",
+      "due": "",
+      "field": "Construction & architecture",
+      "details": "Landscape architecture bachelor's or master's students. Junior, senior or MS standing and a 3.0 GPA preferred. Submit a resume with cover letter and unofficial transcripts. No housing or relocation assistance.",
+      "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4386081009",
+      "skills": [
+        "AutoCAD",
+        "landscape design",
+        "SketchUp"
+      ],
+      "levels": [
+        "Junior",
+        "Senior",
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "ODG",
+      "org": "OneFourTwo Design Group",
+      "title": "Architectural Intern",
+      "type": "Internship",
+      "location": "Richmond, VA",
+      "pay": "Paid hourly",
+      "due": "",
+      "field": "Construction & architecture",
+      "details": "Architecture students with working knowledge of Revit. Prepare drawings and presentation materials. Summer housing or stipend based on need.",
+      "url": "https://job-boards.greenhouse.io/onefourtwo/jobs/4544350009",
+      "skills": [
+        "Revit",
+        "architecture",
+        "rendering"
+      ],
+      "levels": [],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "mark": "LEE",
+      "org": "Langan Engineering & Environmental Services",
+      "title": "Landscape Architecture and Planning Intern/Co-op",
+      "type": "Internship",
+      "location": "Dallas, TX",
+      "pay": "Pay unspecified",
+      "due": "",
+      "field": "Construction & architecture",
+      "details": "Landscape architecture bachelor's or master's students. Junior, senior or MS standing and a 3.0 GPA preferred. Submit a resume with cover letter and unofficial transcripts. No housing or relocation assistance.",
+      "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4405896009",
+      "skills": [
+        "AutoCAD",
+        "landscape design",
+        "SketchUp"
+      ],
+      "levels": [
+        "Junior",
+        "Senior",
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "LEE",
+      "org": "Langan Engineering & Environmental Services",
+      "title": "Landscape Architecture and Planning Intern/Co-op",
+      "type": "Internship",
+      "location": "Boston, MA",
+      "pay": "$24–$31",
+      "due": "",
+      "field": "Construction & architecture",
+      "details": "Landscape architecture bachelor's or master's students. Junior, senior or MS standing and a 3.0 GPA preferred. Submit a resume and a work sample or portfolio. No housing or relocation assistance.",
+      "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4451484009",
+      "skills": [
+        "AutoCAD",
+        "landscape design",
+        "SketchUp"
+      ],
+      "levels": [
+        "Junior",
+        "Senior",
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "W",
+      "org": "Woolpert",
+      "title": "Survey Intern",
+      "type": "Internship",
+      "location": "Boston, MA",
+      "pay": "$23–$27",
+      "due": "",
+      "field": "Construction & architecture",
+      "details": "Full-time field and office work with travel. Pursuing an associate or bachelor's in surveying or similar. US work authorization required. No sponsorship or relocation.",
+      "url": "https://job-boards.greenhouse.io/woolpert/jobs/4426161009",
+      "skills": [
+        "surveying",
+        "GPS"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "AS",
+      "org": "Attain Sports",
+      "title": "Stadium Operations Intern - Frederick Keys",
+      "type": "Internship",
+      "location": "Frederick, MD",
+      "pay": "Unpaid · academic credit required",
+      "due": "",
+      "field": "Operations & logistics",
+      "details": "Part-time April or May through September, subject to school schedule. Sophomore through senior or graduate students earning credit in sports or facility management. Lift 50 lb and climb ladders.",
+      "url": "https://job-boards.greenhouse.io/attainsports/jobs/5519817008",
+      "skills": [
+        "facility management",
+        "sports"
+      ],
+      "levels": [
+        "Sophomore",
+        "Junior",
+        "Senior",
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "AS",
+      "org": "Attain Sports",
+      "title": "Gameday and Promotions Intern - Frederick Keys",
+      "type": "Internship",
+      "location": "Frederick, MD",
+      "pay": "Unpaid · academic credit required",
+      "due": "",
+      "field": "Marketing & communications",
+      "details": "Part-time April or May through September, subject to school schedule. Sophomore through senior or graduate students earning credit in sports, marketing, communications or business. Work games and weekends.",
+      "url": "https://job-boards.greenhouse.io/attainsports/jobs/5519757008",
+      "skills": [
+        "promotions",
+        "marketing"
+      ],
+      "levels": [
+        "Sophomore",
+        "Junior",
+        "Senior",
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "AS",
+      "org": "Attain Sports",
+      "title": "Groundskeeper Intern - Frederick Keys",
+      "type": "Internship",
+      "location": "Frederick, MD",
+      "pay": "Unpaid · academic credit required",
+      "due": "",
+      "field": "Environment",
+      "details": "Part-time April or May through September, subject to school schedule. Sophomore through senior or graduate students earning credit in turf science or facility management. Lift 50 lb and work variable shifts.",
+      "url": "https://job-boards.greenhouse.io/attainsports/jobs/5519805008",
+      "skills": [
+        "turf management",
+        "groundskeeping"
+      ],
+      "levels": [
+        "Sophomore",
+        "Junior",
+        "Senior",
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "AS",
+      "org": "Attain Sports",
+      "title": "Box Office Intern - Frederick Keys",
+      "type": "Internship",
+      "location": "Frederick, MD",
+      "pay": "Unpaid · academic credit required",
+      "due": "",
+      "field": "Business & sales",
+      "details": "Part-time April or May through September, subject to school schedule. Sophomore through senior or graduate students earning credit in sports or business management or sales. Evening and weekend shifts.",
+      "url": "https://job-boards.greenhouse.io/attainsports/jobs/5519252008",
+      "skills": [
+        "ticket sales",
+        "customer service"
+      ],
+      "levels": [
+        "Sophomore",
+        "Junior",
+        "Senior",
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "JM",
+      "org": "Jomboy Media",
+      "title": "Content Research Intern",
+      "type": "Internship",
+      "location": "New York, NY",
+      "pay": "Unpaid · academic credit required",
+      "due": "",
+      "field": "Media & entertainment",
+      "details": "Research digital sports shows. Dates listed are May 24 to August 20 despite a fall reference in the description. Work 20–30 hours weekly for school credit.",
+      "url": "https://job-boards.greenhouse.io/jomboymedia/jobs/4478121009",
+      "skills": [
+        "sports",
+        "research",
+        "digital media"
+      ],
+      "levels": [],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "AS",
+      "org": "Attain Sports",
+      "title": "Partnership Activations Intern - Frederick Keys",
+      "type": "Internship",
+      "location": "Frederick, MD",
+      "pay": "Unpaid · academic credit required",
+      "due": "",
+      "field": "Marketing & communications",
+      "details": "Part-time May through September, subject to school schedule. Sophomore through senior or graduate students earning credit in sports or business management or similar. Document sponsor activities.",
+      "url": "https://job-boards.greenhouse.io/attainsports/jobs/5519801008",
+      "skills": [
+        "partnerships",
+        "marketing"
+      ],
+      "levels": [
+        "Sophomore",
+        "Junior",
+        "Senior",
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "LEE",
+      "org": "Langan Engineering & Environmental Services",
+      "title": "Environmental Permitting and Compliance Intern/Co-op",
+      "type": "Internship",
+      "location": "Houston, TX",
+      "pay": "Pay unspecified",
+      "due": "",
+      "field": "Environment",
+      "details": "Environmental or chemical engineering bachelor's or advanced degree with 3.0 cumulative GPA. Driver's license and reliable transport. Junior, senior or MS preferred. No housing or relocation.",
+      "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4393453009",
+      "skills": [
+        "environmental engineering",
+        "permitting"
+      ],
+      "levels": [
+        "Junior",
+        "Senior",
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [],
+      "minGpa": 3
+    },
+    {
+      "mark": "H",
+      "org": "Hydrite",
+      "title": "Technical Sales Intern",
+      "type": "Internship",
+      "location": "Cleveland, OH",
+      "pay": "Paid",
+      "due": "",
+      "field": "Business & sales",
+      "details": "Accredited bachelor's students in chemistry, chemical engineering, food science, biology, environmental science or similar. Microsoft Office proficiency.",
+      "url": "https://job-boards.greenhouse.io/hydritechemicalco/jobs/8517533",
+      "skills": [
+        "chemistry",
+        "technical sales",
+        "Excel"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "LEE",
+      "org": "Langan Engineering & Environmental Services",
+      "title": "GIS Intern/Co-op",
+      "type": "Internship",
+      "location": "Denver, CO",
+      "pay": "$23–$30",
+      "due": "",
+      "field": "Environment",
+      "details": "GIS, geography, CS, environmental science or related students. Esri ArcGIS skills. Junior, senior or MS standing and 3.0 GPA preferred. Submit resume. No relocation or housing.",
+      "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519576009",
+      "skills": [
+        "ArcGIS",
+        "geography",
+        "mapping"
+      ],
+      "levels": [
+        "Junior",
+        "Senior",
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "NLI",
+      "org": "National Life Insurance Company",
+      "title": "Insurance Systems Intern",
+      "type": "Internship",
+      "location": "Addison, TX; Montpelier, VT",
+      "pay": "$19–$28/hr",
+      "due": "",
+      "field": "Computer science & IT",
+      "details": "Bachelor's in progress or completed. Strong Excel and Office skills. June 1 to August 6. No visa sponsorship. Four office days weekly.",
+      "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4556489009",
+      "skills": [
+        "Excel",
+        "insurance systems"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Recent graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "FRP",
+      "org": "Foundation Risk Partners",
+      "title": "Commercial Insurance Intern",
+      "type": "Internship",
+      "location": "Orange, CA",
+      "pay": "$19–$20",
+      "due": "",
+      "field": "Business & sales",
+      "details": "Eight weeks beginning in June. Enrolled students entering junior or senior year with Microsoft Office skills. Explore commercial insurance.",
+      "url": "https://job-boards.greenhouse.io/foundationriskpartners/jobs/5218562007",
+      "skills": [
+        "insurance",
+        "Microsoft Office"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "FRP",
+      "org": "Foundation Risk Partners",
+      "title": "Business Insurance Intern",
+      "type": "Internship",
+      "location": "Louisville, KY",
+      "pay": "Pay unspecified",
+      "due": "",
+      "field": "Business & sales",
+      "details": "Eight weeks beginning in June. Enrolled students entering junior or senior year with Microsoft Office skills. Explore business insurance.",
+      "url": "https://job-boards.greenhouse.io/foundationriskpartners/jobs/5218452007",
+      "skills": [
+        "insurance",
+        "Microsoft Office"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "NLI",
+      "org": "National Life Insurance Company",
+      "title": "People Center Intern",
+      "type": "Internship",
+      "location": "Addison, TX; Montpelier, VT",
+      "pay": "$19–$28/hr",
+      "due": "",
+      "field": "Human resources & education",
+      "details": "Human resources management degree in progress. Minimum GPA 3.0. Rising senior preferred. June 1 to August 6. No visa sponsorship.",
+      "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4410926009",
+      "skills": [
+        "human resources",
+        "Microsoft Office"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [],
+      "minGpa": 3
+    },
+    {
+      "mark": "NLI",
+      "org": "National Life Insurance Company",
+      "title": "Market Research Intern",
+      "type": "Internship",
+      "location": "Addison, TX; Montpelier, VT",
+      "pay": "$19–$28/hr",
+      "due": "",
+      "field": "Marketing & communications",
+      "details": "Undergraduates. Marketing, business, economics, statistics or analytics preferred. Explain market data. June 1 to August 6. No visa sponsorship. Four office days weekly.",
+      "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4403863009",
+      "skills": [
+        "market research",
+        "statistics"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "NLI",
+      "org": "National Life Insurance Company",
+      "title": "Capital Management Intern",
+      "type": "Internship",
+      "location": "Addison, TX; Montpelier, VT",
+      "pay": "$19–$28/hr",
+      "due": "",
+      "field": "Finance & accounting",
+      "details": "Finance, actuarial studies, math or similar quantitative degree. Experience organizing data in Excel. June 1 to August 6. No visa sponsorship. Four office days weekly.",
+      "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4403719009",
+      "skills": [
+        "actuarial science",
+        "finance",
+        "Excel"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "i",
+      "org": "iCapital",
+      "title": "Risk Services Intern",
+      "type": "Internship",
+      "location": "New York, NY",
+      "pay": "$43.50/hr + relocation and transportation stipends",
+      "due": "",
+      "field": "Finance & accounting",
+      "details": "US bachelor's programs. Rising juniors graduating in 2029 or rising seniors graduating in 2028. Five office days weekly June 9 to August 6. No visa sponsorship.",
+      "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8938447002",
+      "skills": [
+        "risk analysis",
+        "finance"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [
+        "Relocation"
+      ],
+      "gradYears": [
+        2028,
+        2029
+      ]
+    },
+    {
+      "mark": "MMN",
+      "org": "Mitsubishi Motors North America",
+      "title": "Human Resources Intern",
+      "type": "Internship",
+      "location": "Hybrid · Franklin, TN",
+      "pay": "$15/hr",
+      "due": "",
+      "field": "Human resources & education",
+      "details": "May to August. Rising juniors, seniors or graduate students in HR, organizational psychology or business with an HR concentration. Excel and Copilot. About three office days weekly.",
+      "url": "https://job-boards.greenhouse.io/mitsubishimotorsna/jobs/5517721008",
+      "skills": [
+        "human resources",
+        "Excel",
+        "recruiting"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "R",
+      "org": "Robinhood",
+      "title": "People Partner Intern",
+      "type": "Internship",
+      "location": "New York, NY",
+      "pay": "$38/hr",
+      "due": "",
+      "field": "Human resources & education",
+      "details": "Full-time graduate students, ideally in business, HR or organizational behavior. At least three office days weekly. Prior HR experience preferred.",
+      "url": "https://job-boards.greenhouse.io/robinhood/jobs/8197614",
+      "skills": [
+        "human resources",
+        "project coordination"
+      ],
+      "levels": [
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "EB",
+      "org": "Element Biosciences",
+      "title": "AI Intern",
+      "type": "Internship",
+      "location": "San Diego, CA",
+      "pay": "$25–$40/hr",
+      "due": "",
+      "field": "Data & AI",
+      "details": "Master's or PhD level in data science, bioinformatics, computational biology or related studies. Python, cloud experience and bioinformatics databases.",
+      "url": "https://job-boards.greenhouse.io/elementbiosciences/jobs/6293625004",
+      "skills": [
+        "Python",
+        "bioinformatics",
+        "machine learning"
+      ],
+      "levels": [
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "EB",
+      "org": "Element Biosciences",
+      "title": "Inside Sales Intern",
+      "type": "Internship",
+      "location": "San Diego, CA",
+      "pay": "$25–$40/hr",
+      "due": "",
+      "field": "Business & sales",
+      "details": "Junior or senior in biology, molecular biology, genetics or similar. Posting lists bachelor's and master's programs. Manage leads in Salesforce.",
+      "url": "https://job-boards.greenhouse.io/elementbiosciences/jobs/6293630004",
+      "skills": [
+        "biology",
+        "sales",
+        "Salesforce"
+      ],
+      "levels": [
+        "Junior",
+        "Senior",
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "DG",
+      "org": "DLR Group",
+      "title": "Acoustic Design Intern",
+      "type": "Internship",
+      "location": "Cleveland, OH; Lincoln or Omaha, NE",
+      "pay": "$20–$26/hr",
+      "due": "",
+      "field": "Construction & architecture",
+      "details": "Third year or later in accredited acoustical engineering or related studies. Building design knowledge preferred. May 18 to August 6 with US work authorization without sponsorship.",
+      "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441203008",
+      "skills": [
+        "acoustics",
+        "building design"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "RR",
+      "org": "Rendezvous Robotics",
+      "title": "Mechanical Engineering Intern",
+      "type": "Internship",
+      "location": "Golden, CO",
+      "pay": "Pay unspecified",
+      "due": "",
+      "field": "Engineering",
+      "details": "Full time for 12–15 weeks. Mechanical, aerospace or related engineering students with CAD, structural and thermal analysis. US person or eligible for required State Department authorizations.",
+      "url": "https://job-boards.greenhouse.io/rendezvousrobotics/jobs/4408601009",
+      "skills": [
+        "CAD",
+        "thermal analysis",
+        "spacecraft"
+      ],
+      "levels": [],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "MI",
+      "org": "MetOx International",
+      "title": "Mechanical Engineering Co-op / Intern",
+      "type": "Internship",
+      "location": "Houston, TX",
+      "pay": "Pay unspecified",
+      "due": "",
+      "field": "Engineering",
+      "details": "Mechanical, electrical or related engineering bachelor's students with sophomore standing or above. Full-time summer plus part-time fall or full-time June–December co-op. Nonlocal co-ops may get a monthly living stipend.",
+      "url": "https://job-boards.greenhouse.io/metoxinternationalinc/jobs/5508849008",
+      "skills": [
+        "machine design",
+        "FEA"
+      ],
+      "levels": [
+        "Sophomore",
+        "Junior",
+        "Senior",
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "2027",
+      "tags": []
+    },
+    {
+      "mark": "PF",
+      "org": "Pacific Fusion",
+      "title": "Mechanical Engineering Intern – Precision Positioning and Alignment",
+      "type": "Internship",
+      "location": "San Leandro, CA",
+      "pay": "$30–$48",
+      "due": "",
+      "field": "Engineering",
+      "details": "Junior or senior in a four-year mechanical engineering program. CAD, stress analysis and GD&T. A 3.5 GPA is a bonus. At least 12 full-time weeks on site starting mid-May to mid-June. Export controls may apply.",
+      "url": "https://job-boards.greenhouse.io/pacificfusion/jobs/4515017009",
+      "skills": [
+        "CAD",
+        "mechanical design",
+        "FEA"
+      ],
+      "levels": [
+        "Junior",
+        "Senior",
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "PE",
+      "org": "Peak Energy",
+      "title": "Systems Integration and Test Engineer Intern",
+      "type": "Internship",
+      "location": "Burlingame, CA",
+      "pay": "$35/hr",
+      "due": "",
+      "field": "Engineering",
+      "details": "Electrical or computer engineering or related bachelor's or master's students. Microcontrollers, test setups and Python or similar scripting. US work eligibility required.",
+      "url": "https://job-boards.greenhouse.io/peakenergy/jobs/5272567007",
+      "skills": [
+        "microcontrollers",
+        "Python",
+        "testing"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "AI",
+      "org": "Anduril Industries",
+      "title": "Software Engineer Intern",
+      "type": "Internship",
+      "location": "Atlanta, GA; Boston, MA; Broomfield, Colorado Springs or Fort Collins, CO; Costa Mesa or Irvine, CA; Reston, VA; Seattle, WA",
+      "pay": "$40–$55",
+      "due": "",
+      "field": "Computer science & IT",
+      "details": "Twelve weeks in person. Bachelor's or master's in computing, engineering, math, physics or similar. Return to school for at least one term. US person required. Some teams require clearance eligibility.",
+      "url": "https://job-boards.greenhouse.io/andurilindustries/jobs/5148079007",
+      "skills": [
+        "software engineering",
+        "C++",
+        "Python"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "A",
+      "org": "Affirm",
+      "title": "Software Engineer Intern – Early Career",
+      "type": "Internship",
+      "location": "Hybrid · San Francisco, CA or New York, NY",
+      "pay": "$60.58/hr",
+      "due": "",
+      "field": "Computer science & IT",
+      "details": "CS or related students entering their last year before graduation. Build and test software and collaborate in person three days a week.",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8011590003",
+      "skills": [
+        "software engineering",
+        "testing"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "G",
+      "org": "GoFundMe",
+      "title": "Software Engineer Intern",
+      "type": "Internship",
+      "location": "Hybrid · San Francisco, CA",
+      "pay": "$35/hr",
+      "due": "",
+      "field": "Computer science & IT",
+      "details": "Enrolled in or recently completed a four-year CS degree. Front end, back end, mobile or full stack coding skills. Ten weeks starting early June, up to 40 hours weekly.",
+      "url": "https://job-boards.greenhouse.io/gofundme/jobs/8380406",
+      "skills": [
+        "software engineering",
+        "React",
+        "Python"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Recent graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "DU",
+      "org": "DoorDash USA",
+      "title": "Software Engineer Intern – Labs",
+      "type": "Internship",
+      "location": "San Francisco or Sunnyvale, CA",
+      "pay": "$107,400–$158,000 listed base range",
+      "due": "",
+      "field": "Computer science & IT",
+      "details": "In person starting May or June. CS or equivalent BS/MS graduating fall 2027 through summer 2028. At most two years of full-time experience. Databases, algorithms and object-oriented programming. F-1 CPT accepted, J-1 unsupported. Confirm the internship rate.",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8263774",
+      "skills": [
+        "SQL",
+        "algorithms",
+        "software engineering"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [
+        "CPT"
+      ],
+      "gradYears": [
+        2027,
+        2028
+      ]
+    },
+    {
+      "mark": "MS",
+      "org": "Muon Space",
+      "title": "Software Engineering Intern – Information Systems",
+      "type": "Internship",
+      "location": "San Jose, CA",
+      "pay": "$40/hr bachelor's, $45/hr master's",
+      "due": "",
+      "field": "Computer science & IT",
+      "details": "Full time on site. US citizenship required. BS or MS students in CS, information systems or related studies. Programming, algorithms, databases and web fundamentals. Coursework or practical experience accepted.",
+      "url": "https://job-boards.greenhouse.io/muonspace/jobs/5293973007",
+      "skills": [
+        "Python",
+        "TypeScript",
+        "databases"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "D",
+      "org": "Dataiku",
+      "title": "Finance Intern – Tax, Treasury and Accounts Payable",
+      "type": "Internship",
+      "location": "Hybrid · New York, NY",
+      "pay": "$24/hr",
+      "due": "",
+      "field": "Finance & accounting",
+      "details": "January 18 to May 21. Juniors, seniors or graduate students in finance, accounting, economics or similar. At least 20 hours weekly with one or two days in Chelsea. Excel and work authorization without sponsorship required.",
+      "url": "https://job-boards.greenhouse.io/dataiku/jobs/6304228004",
+      "skills": [
+        "Excel",
+        "accounting",
+        "tax"
+      ],
+      "levels": [
+        "Junior",
+        "Senior",
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Spring 2027",
+      "tags": []
+    },
+    {
+      "mark": "E",
+      "org": "Endeavour",
+      "title": "Global Controllership Intern",
+      "type": "Internship",
+      "location": "Remote · US",
+      "pay": "Pay unspecified",
+      "due": "",
+      "field": "Finance & accounting",
+      "details": "Full-time internship for accounting, finance or related bachelor's students graduating spring 2028. Financial and intermediate accounting coursework. CPA interest and previous projects are advantages.",
+      "url": "https://job-boards.greenhouse.io/summer_intern_program/jobs/4533310009",
+      "skills": [
+        "accounting",
+        "financial reporting"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [],
+      "gradYears": [
+        2028
+      ]
+    },
+    {
+      "mark": "Z",
+      "org": "Zoox",
+      "title": "Data Science Intern",
+      "type": "Internship",
+      "location": "Boston, MA or Foster City, CA",
+      "pay": "$6,500–$9,500/month",
+      "due": "",
+      "field": "Data & AI",
+      "details": "Data science, statistics or related major with Python and SQL. Stay enrolled through the full 12 weeks starting May or June. Graduate fall 2027 through summer 2028. Relocation stipend may be available.",
+      "url": "https://jobs.lever.co/zoox/85c6aec7-8da2-445d-9c4d-812365dbce97",
+      "skills": [
+        "Python",
+        "SQL",
+        "statistics"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [
+        "Relocation"
+      ],
+      "gradYears": [
+        2027,
+        2028
+      ]
+    },
+    {
+      "mark": "Z",
+      "org": "Zoox",
+      "title": "Software Engineer Intern – Software Systems",
+      "type": "Internship",
+      "location": "Foster City, CA",
+      "pay": "$6,500–$9,500/month",
+      "due": "",
+      "field": "Computer science & IT",
+      "details": "CS or engineering with C++ or Python. Stay enrolled through the full 12 weeks starting May or June. Graduate fall 2027 through summer 2028. Relocation stipend may be available.",
+      "url": "https://jobs.lever.co/zoox/8b32157b-ab44-4078-85ea-1d8d7b747a20",
+      "skills": [
+        "C++",
+        "Python",
+        "systems"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [
+        "Relocation"
+      ],
+      "gradYears": [
+        2027,
+        2028
+      ]
+    },
+    {
+      "mark": "S",
+      "org": "Syntax",
+      "title": "Index Analyst Intern",
+      "type": "Internship",
+      "location": "New York, NY",
+      "pay": "$25/hr",
+      "due": "",
+      "field": "Finance & accounting",
+      "details": "Study finance, economics or math. Use advanced Excel, financial statistics and programming to analyze data. US work authorization without sponsorship.",
+      "url": "https://jobs.lever.co/syntax/75c16db8-4cfd-4d7c-98b0-c9153e2034fe",
+      "skills": [
+        "Excel",
+        "Python",
+        "VBA"
+      ],
+      "levels": [],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "D",
+      "org": "Duetti",
+      "title": "Frontline Marketing Intern",
+      "type": "Internship",
+      "location": "Hybrid · New York, NY",
+      "pay": "$48,000–$57,600 annual rate, prorated",
+      "due": "",
+      "field": "Marketing & communications",
+      "details": "Undergraduate graduating in 2028. Support brand campaigns and music events. Full time June 7 to August 13, in the office Monday, Tuesday and Thursday.",
+      "url": "https://jobs.lever.co/duetti/aa8990f5-37e5-4ccf-bbfa-e18427c881b8",
+      "skills": [
+        "music marketing",
+        "events"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [],
+      "gradYears": [
+        2028
+      ]
+    },
+    {
+      "mark": "Z",
+      "org": "Zoox",
+      "title": "Information Technology and Applications Intern",
+      "type": "Internship",
+      "location": "Foster City, CA",
+      "pay": "$5,500–$7,500/month",
+      "due": "",
+      "field": "Computer science & IT",
+      "details": "CS, information systems, analytics or similar degree. Stay enrolled through the full 12 weeks starting May or June. Graduate fall 2027 through summer 2028. Relocation stipend may be available.",
+      "url": "https://jobs.lever.co/zoox/f35b2447-360f-4945-8ae8-16870e8d7558",
+      "skills": [
+        "information systems",
+        "analytics"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [
+        "Relocation"
+      ],
+      "gradYears": [
+        2027,
+        2028
+      ]
+    },
+    {
+      "mark": "SR",
+      "org": "Simbe Robotics",
+      "title": "Robot Software Engineer Intern",
+      "type": "Internship",
+      "location": "San Francisco Bay Area, CA",
+      "pay": "$48/hr",
+      "due": "",
+      "field": "Computer science & IT",
+      "details": "Computing or related BS, MS or PhD. Targets juniors, seniors and master's students. C++ or Python, Linux, ROS and version control. Up to 12 weeks.",
+      "url": "https://jobs.lever.co/SimbeRobotics/d91f42b9-50b8-4b5f-8daf-00281d7dd61c",
+      "skills": [
+        "C++",
+        "Python",
+        "ROS",
+        "Linux"
+      ],
+      "levels": [
+        "Junior",
+        "Senior",
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "SR",
+      "org": "Simbe Robotics",
+      "title": "Hardware / Mechanical Engineering Intern",
+      "type": "Internship",
+      "location": "San Francisco Bay Area, CA",
+      "pay": "$35–$40/hr",
+      "due": "",
+      "field": "Engineering",
+      "details": "Mechanical engineering, robotics, product design or related BS, MS or PhD. Final-year students preferred, strong juniors considered. CAD, drawings and hands-on prototyping required.",
+      "url": "https://jobs.lever.co/SimbeRobotics/715377a7-1dc0-41b9-8146-ac2d2d752ca3",
+      "skills": [
+        "CAD",
+        "robotics",
+        "prototyping"
+      ],
+      "levels": [
+        "Junior",
+        "Senior",
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "Z",
+      "org": "Zoox",
+      "title": "Hardware Engineer Intern – Manufacturing Operations",
+      "type": "Internship",
+      "location": "Foster City, CA",
+      "pay": "$6,500–$8,500/month",
+      "due": "",
+      "field": "Engineering",
+      "details": "Engineering students interested in manufacturing and automation. Stay enrolled through the full 12 weeks starting May or June. Graduate fall 2027 through summer 2028. Relocation stipend may be available.",
+      "url": "https://jobs.lever.co/zoox/53f5297a-fe30-4e1e-ab1c-96db5b23eded",
+      "skills": [
+        "manufacturing",
+        "automation"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [
+        "Relocation"
+      ],
+      "gradYears": [
+        2027,
+        2028
+      ]
+    },
+    {
+      "mark": "3",
+      "org": "3M",
+      "title": "Undergraduate Marketing Intern – Consumer Business Group",
+      "type": "Internship",
+      "location": "St. Paul, MN or Remote · US",
+      "pay": "Pay unspecified",
+      "due": "",
+      "field": "Marketing & communications",
+      "details": "Pursuing an accredited bachelor's or higher. Six completed semesters and 3.0 GPA preferred. Work authorization without sponsorship required. Eligible interns may receive a housing and transportation stipend. Workday also lists Maplewood, MN.",
+      "url": "https://3m.wd1.myworkdayjobs.com/en-US/Search/job/Internship---2027-Undergraduate-Marketing-Intern---Consumer-Business-Group--CBG-_R01171051",
+      "skills": [
+        "consumer marketing",
+        "brand strategy"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "mark": "O",
+      "org": "OXO",
+      "title": "Consumer Marketing Intern",
+      "type": "Internship",
+      "location": "Hybrid · New York, NY",
+      "pay": "$23–$25/hr",
+      "due": "",
+      "field": "Marketing & communications",
+      "details": "Full-time undergraduate in marketing, communications, business or related studies with junior or senior standing by summer. US work authorization for 40 hours a week, June 7 to August 13.",
+      "url": "https://helenoftroy.wd503.myworkdayjobs.com/en-US/Main_HoT/job/USA---New-York-New-York/Consumer-Marketing-Intern---OXO_R0006328",
+      "skills": [
+        "consumer marketing",
+        "advertising"
+      ],
+      "levels": [
+        "Junior",
+        "Senior",
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "3",
+      "org": "3M",
+      "title": "Undergraduate Marketing Intern – Safety and Industrial Business Group",
+      "type": "Internship",
+      "location": "Maplewood, MN or Austin, TX",
+      "pay": "Pay unspecified",
+      "due": "",
+      "field": "Marketing & communications",
+      "details": "Accredited bachelor's or higher degree in progress. At least four days in office each week and up to 10% domestic travel. Work authorization without sponsorship required. Eligible interns receive a housing and transportation stipend.",
+      "url": "https://3m.wd1.myworkdayjobs.com/en-US/search/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-3M-SIBG-Undergraduate-Marketing-Intern---Safety---Industrial-Business-Group--SIBG-_R01171042",
+      "skills": [
+        "marketing",
+        "industrial products"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "mark": "CRC",
+      "org": "Civil Rights Corps",
+      "title": "Litigation Intern – 1L",
+      "type": "Internship",
+      "location": "Remote or Washington, DC",
+      "pay": "Conditional $20/hr",
+      "due": "",
+      "field": "Law & public policy",
+      "details": "First-year law students. Apply for school funding first. Employer may pay $20/hr if unavailable. Expected June 1 to August 6, 40 hours weekly. Rolling review, priority before January 29. Cover letter, resume, transcript, writing sample and two references.",
+      "url": "https://civilrightscorps.org/summer-2027-litigation-interns-1l/",
+      "skills": [
+        "litigation",
+        "legal research"
+      ],
+      "levels": [
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "TA",
+      "org": "Together AI",
+      "title": "Software Engineer – New Grad",
+      "type": "New grad",
+      "location": "San Francisco, CA",
+      "pay": "$150,000–$160,000 + equity",
+      "due": "",
+      "field": "Computer science & IT",
+      "details": "On site. CS, software engineering or related degree by summer 2027. Hands-on development from personal projects, internships or jobs and version control skills.",
+      "url": "https://job-boards.greenhouse.io/togetherai/jobs/5211582007",
+      "skills": [
+        "software engineering",
+        "Git"
+      ],
+      "levels": [
+        "Recent graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "2027",
+      "tags": [
+        "No prior internship"
+      ]
+    },
+    {
+      "mark": "Z",
+      "org": "ZipRecruiter",
+      "title": "Software Engineer – New Grad",
+      "type": "New grad",
+      "location": "Hybrid · Santa Monica, CA",
+      "pay": "$130,000–$150,000",
+      "due": "",
+      "field": "Computer science & IT",
+      "details": "Full-time CS or related students graduating in 2027, or recent graduates from spring 2025 through fall 2026. Internship or equivalent experience and proficiency in a general-purpose programming language.",
+      "url": "https://job-boards.greenhouse.io/ziprecruiter/jobs/8127108",
+      "skills": [
+        "software engineering",
+        "programming"
+      ],
+      "levels": [
+        "Recent graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "2027",
+      "tags": [],
+      "gradYears": [
+        2025,
+        2026,
+        2027
+      ]
+    },
+    {
+      "mark": "F",
+      "org": "Freeform",
+      "title": "Software Engineer – New Grad",
+      "type": "New grad",
+      "location": "Los Angeles, CA",
+      "pay": "$125,000–$150,000",
+      "due": "",
+      "field": "Computer science & IT",
+      "details": "On site. ABET-accredited bachelor's in CS or computer engineering. C/C++ or Rust experience through internships or engineering clubs such as FSAE or rocketry. Must qualify as a US person under ITAR.",
+      "url": "https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7895902003",
+      "skills": [
+        "C++",
+        "Rust",
+        "manufacturing"
+      ],
+      "levels": [
+        "Recent graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [
+        "No prior internship"
+      ]
+    },
+    {
+      "mark": "P",
+      "org": "Perpay",
+      "title": "Software Engineer – New Grad",
+      "type": "New grad",
+      "location": "Philadelphia, PA",
+      "pay": "Pay unspecified",
+      "due": "",
+      "field": "Computer science & IT",
+      "details": "In person. CS, math or related bachelor's or higher, recent graduates or equivalent experience. One to two full-stack internships, front-end and back-end frameworks and Python or similar required.",
+      "url": "https://job-boards.greenhouse.io/perpay/jobs/4034578007",
+      "skills": [
+        "full-stack development",
+        "Python",
+        "web development"
+      ],
+      "levels": [
+        "Recent graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "2027",
+      "tags": []
+    },
+    {
+      "mark": "D",
+      "org": "Duetti",
+      "title": "Finance Intern",
+      "type": "Internship",
+      "location": "Hybrid · New York, NY",
+      "pay": "$48,000–$57,600 annual rate, prorated",
+      "due": "",
+      "field": "Finance & accounting",
+      "details": "Undergraduate junior graduating in 2028. Strong Excel skills for dashboards and analysis. Full time June 7 to August 13, in the office Monday, Tuesday and Thursday.",
+      "url": "https://jobs.lever.co/duetti/aee1e9fa-c54c-4d49-8da2-1c522ca7e7ba",
+      "skills": [
+        "Excel",
+        "finance"
+      ],
+      "levels": [
+        "Junior",
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [],
+      "gradYears": [
+        2028
+      ]
+    },
+    {
+      "mark": "C",
+      "org": "Cologix",
+      "title": "Billing Financial Systems Intern",
+      "type": "Internship",
+      "location": "Columbus, OH; Dallas, TX; Denver, CO",
+      "pay": "$23/hr",
+      "due": "",
+      "field": "Finance & accounting",
+      "details": "Rising juniors or seniors in an accredited undergraduate program. Process mapping and ERP basics. Up to 10 weeks June 7 to August 13. US authorization required. Employer excludes CPT/OPT and visa sponsorship.",
+      "url": "https://jobs.lever.co/cologix/696d61e4-09d0-4d9b-9c95-61728d477b50",
+      "skills": [
+        "process mapping",
+        "ERP",
+        "billing"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "V",
+      "org": "Viget",
+      "title": "Product and Web Designer Intern",
+      "type": "Internship",
+      "location": "Boulder, CO",
+      "pay": "$6,000 stipend",
+      "due": "",
+      "field": "Design & arts",
+      "details": "All undergraduate years and first-year graduate students considered. Juniors and seniors preferred. Strong design portfolio and permanent US work authorization required. June 7 to August 13, 40 hours per week.",
+      "url": "https://jobs.lever.co/viget/938c3301-b358-42e3-afff-123b97b6d290",
+      "skills": [
+        "web design",
+        "typography",
+        "product design"
+      ],
+      "levels": [
+        "Freshman",
+        "Sophomore",
+        "Junior",
+        "Senior",
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "HS",
+      "org": "Harrison Street",
+      "title": "Accounting Intern",
+      "type": "Internship",
+      "location": "Chicago, IL",
+      "pay": "$1,000/week",
+      "due": "",
+      "field": "Finance & accounting",
+      "details": "Current juniors pursuing a bachelor's with an accounting or finance concentration. Ten weeks beginning in early June.",
+      "url": "https://jobs.lever.co/harrisonst/270f8c23-2116-4be7-87d2-1c5d16be42e7",
+      "skills": [
+        "accounting",
+        "finance"
+      ],
+      "levels": [
+        "Junior",
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "N",
+      "org": "Neighbor",
+      "title": "Financial Planning and Analysis Intern",
+      "type": "Internship",
+      "location": "Lehi, UT",
+      "pay": "Pay unspecified",
+      "due": "",
+      "field": "Finance & accounting",
+      "details": "On site for 12 weeks starting April to June. Bachelor's students in accounting, economics, finance, business or similar graduating by May 2028.",
+      "url": "https://jobs.lever.co/neighbor/7ed377a8-69c3-4882-8b91-10ff6c891c50",
+      "skills": [
+        "financial planning",
+        "analysis"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "C",
+      "org": "Cologix",
+      "title": "IT Project Management / Analyst Intern",
+      "type": "Internship",
+      "location": "Columbus, OH; Denver, CO",
+      "pay": "$23/hr",
+      "due": "",
+      "field": "Computer science & IT",
+      "details": "Rising juniors or seniors in an accredited undergraduate program. Enterprise technology basics and ChatGPT experience. Up to 10 weeks June 7 to August 13. US authorization required. Employer excludes CPT/OPT and visa sponsorship.",
+      "url": "https://jobs.lever.co/cologix/c94dd807-4b22-47bc-af89-5c1403ff4fb5",
+      "skills": [
+        "IT",
+        "project management"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "DD",
+      "org": "Delaware DNREC",
+      "title": "Natural Resources and Environmental Control Internship Program",
+      "type": "Program",
+      "location": "Statewide, DE",
+      "pay": "$18.50/hr",
+      "due": "",
+      "field": "Environment",
+      "details": "College students and recent graduates interested in environmental science and public service. Most assignments run 12 weeks from May or June to August, up to 37.5 hours per week. Some hybrid placements. Use the department's Handshake link.",
+      "url": "https://dnrec.delaware.gov/internships/",
+      "skills": [
+        "environmental science",
+        "public service"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Recent graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "LEE",
+      "org": "Langan Engineering & Environmental Services",
+      "title": "Landscape Architecture and Planning Intern/Co-op",
+      "type": "Internship",
+      "location": "New Haven, CT",
+      "pay": "$23–$30",
+      "due": "",
+      "field": "Construction & architecture",
+      "details": "Landscape architecture bachelor's or master's students. Junior, senior or MS standing and a 3.0 GPA preferred. Submit a resume and a work sample or portfolio. No housing or relocation assistance.",
+      "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4451447009",
+      "skills": [
+        "AutoCAD",
+        "landscape design",
+        "SketchUp"
+      ],
+      "levels": [
+        "Junior",
+        "Senior",
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "ODG",
+      "org": "OneFourTwo Design Group",
+      "title": "Architectural Intern",
+      "type": "Internship",
+      "location": "King of Prussia, PA",
+      "pay": "Paid hourly",
+      "due": "",
+      "field": "Construction & architecture",
+      "details": "Architecture students with working knowledge of Revit. Prepare drawings and presentation materials. Summer housing or stipend based on need.",
+      "url": "https://job-boards.greenhouse.io/onefourtwo/jobs/4544357009",
+      "skills": [
+        "Revit",
+        "architecture",
+        "rendering"
+      ],
+      "levels": [],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "mark": "ODG",
+      "org": "OneFourTwo Design Group",
+      "title": "Architectural Intern",
+      "type": "Internship",
+      "location": "Houston, TX",
+      "pay": "Paid hourly",
+      "due": "",
+      "field": "Construction & architecture",
+      "details": "Architecture students with working knowledge of Revit. Prepare drawings and presentation materials. Need-based housing stipend.",
+      "url": "https://job-boards.greenhouse.io/onefourtwo/jobs/4540502009",
+      "skills": [
+        "Revit",
+        "architecture",
+        "rendering"
+      ],
+      "levels": [],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "mark": "LEE",
+      "org": "Langan Engineering & Environmental Services",
+      "title": "Landscape Architecture and Planning Intern/Co-op",
+      "type": "Internship",
+      "location": "San Jose, CA",
+      "pay": "$25–$32",
+      "due": "",
+      "field": "Construction & architecture",
+      "details": "Landscape architecture bachelor's or master's students. Junior, senior or MS standing and a 3.0 GPA preferred. Submit a resume with cover letter and unofficial transcripts. No housing or relocation assistance.",
+      "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4402948009",
+      "skills": [
+        "AutoCAD",
+        "landscape design",
+        "SketchUp"
+      ],
+      "levels": [
+        "Junior",
+        "Senior",
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "RR",
+      "org": "Rendezvous Robotics",
+      "title": "Guidance, Navigation and Control Intern",
+      "type": "Internship",
+      "location": "Golden, CO",
+      "pay": "Pay unspecified",
+      "due": "",
+      "field": "Engineering",
+      "details": "Full time for 12–15 weeks. Engineering, physics or math students with dynamics and controls coursework, basic electromagnetics and Python, C++ or MATLAB. US person or eligible for required State Department authorizations.",
+      "url": "https://job-boards.greenhouse.io/rendezvousrobotics/jobs/4408587009",
+      "skills": [
+        "controls",
+        "simulation",
+        "Python"
+      ],
+      "levels": [],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "NLI",
+      "org": "National Life Insurance Company",
+      "title": "Web Production Intern",
+      "type": "Internship",
+      "location": "Addison, TX; Montpelier, VT",
+      "pay": "$19–$28/hr",
+      "due": "",
+      "field": "Computer science & IT",
+      "details": "Web design, computing, information systems, digital media or related students. June 1 to August 6. No visa sponsorship. Four office days weekly.",
+      "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4403671009",
+      "skills": [
+        "web design",
+        "digital media"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-31",
+      "term": "Summer 2027",
+      "tags": []
+    },
     {
       "mark": "GT",
       "org": "Generation Teach",
@@ -91,7 +3340,7 @@
       "title": "Privacy Launch Intern",
       "type": "Internship",
       "location": "Sunnyvale, CA",
-      "pay": "Pay unspecified",
+      "pay": "$22–$30/hr",
       "due": "",
       "field": "Law & public policy",
       "details": "Current freshmen or sophomores at accredited four-year universities. AI, pre-law or computer science students. Bring examples of using AI tools on real tasks. May 2029 through December 2030 graduation.",
@@ -327,16 +3576,26 @@
       "title": "Science Undergraduate Laboratory Internships",
       "type": "Program",
       "location": "Nationwide",
-      "pay": "Paid",
+      "pay": "$650/week + eligible housing support",
       "due": "2027-01-06",
       "field": "Research",
-      "details": "Spend ten weeks at a national lab. Full-time undergraduates should check GPA and credit minimums. First-year applicants need 12 college credits including six in STEM. Recommendations are due by 5 p.m. ET with the application.",
+      "details": "Full-time undergraduates with a 3.0 GPA or qualifying graduates within two years. Students need one college semester and 12 credits, six in STEM, by the deadline. US citizen or permanent resident, age 18 by start. Ten weeks. Housing varies by lab. References due by 5 p.m. Eastern.",
       "url": "https://science.osti.gov/wdts/suli/",
       "added": "2026-12-30",
       "term": "Summer 2027",
       "levels": [
         "Freshman",
-        "Undergraduate"
+        "Undergraduate",
+        "Recent graduate"
+      ],
+      "skills": [
+        "laboratory research",
+        "STEM"
+      ],
+      "minGpa": 3,
+      "tags": [
+        "Community college",
+        "Housing"
       ]
     },
     {
@@ -354,7 +3613,12 @@
       "term": "Summer 2027",
       "levels": [
         "Undergraduate"
-      ]
+      ],
+      "skills": [
+        "aircraft design",
+        "CAD"
+      ],
+      "tags": []
     },
     {
       "mark": "NASA",
@@ -372,7 +3636,13 @@
       "levels": [
         "Undergraduate",
         "Graduate"
-      ]
+      ],
+      "skills": [
+        "STEM",
+        "research"
+      ],
+      "minGpa": 3,
+      "tags": []
     },
     {
       "mark": "AF",
@@ -389,7 +3659,12 @@
       "term": "Summer 2027",
       "levels": [
         "Undergraduate"
-      ]
+      ],
+      "skills": [
+        "research",
+        "STEM"
+      ],
+      "tags": []
     },
     {
       "mark": "RL",
@@ -405,8 +3680,15 @@
       "added": "2026-12-30",
       "term": "Summer 2027",
       "levels": [
-        "Undergraduate"
-      ]
+        "Undergraduate",
+        "Graduate"
+      ],
+      "skills": [
+        "turbomachinery",
+        "test data"
+      ],
+      "minGpa": 3,
+      "tags": []
     },
     {
       "mark": "HSF",
@@ -417,14 +3699,19 @@
       "pay": "$500–5,000",
       "due": "2027-02-15",
       "field": "All majors",
-      "details": "Show leadership and commitment to the Hispanic community. College applicants need a 2.5 GPA, eligible immigration status, full-time enrollment in 2027–28 and FAFSA. Awards depend on funding and need.",
+      "details": "All backgrounds welcome. Show leadership and commitment to the Hispanic community. Minimum GPA 2.5 for college and graduate applicants or 3.0 for high school applicants. US citizens, permanent residents or DACA recipients. Full-time 2027–28 enrollment at an eligible four-year or graduate school and FAFSA required.",
       "opens": "2027-01-05",
       "url": "https://www.hsf.net/scholarship/",
       "added": "2026-12-30",
       "term": "2027–28",
       "levels": [
-        "Undergraduate"
-      ]
+        "Undergraduate",
+        "Graduate"
+      ],
+      "skills": [
+        "leadership"
+      ],
+      "tags": []
     },
     {
       "mark": "FF",
@@ -441,7 +3728,12 @@
       "term": "Summer 2027",
       "levels": [
         "Undergraduate"
-      ]
+      ],
+      "skills": [
+        "launch operations",
+        "engineering"
+      ],
+      "tags": []
     },
     {
       "mark": "ME",
@@ -458,7 +3750,11 @@
       "term": "2027–28",
       "levels": [
         "Undergraduate"
-      ]
+      ],
+      "skills": [
+        "mechanical engineering"
+      ],
+      "tags": []
     },
     {
       "mark": "V",
@@ -478,6 +3774,11 @@
       ],
       "tags": [
         "Housing"
+      ],
+      "skills": [
+        "CFD",
+        "Python",
+        "MATLAB"
       ]
     },
     {
@@ -495,7 +3796,12 @@
       "term": "Summer 2027",
       "levels": [
         "Undergraduate"
-      ]
+      ],
+      "skills": [
+        "aerospace engineering",
+        "aircraft design"
+      ],
+      "tags": []
     },
     {
       "mark": "UA",
@@ -510,7 +3816,11 @@
       "url": "https://careers.united.com/us/en/calibrate",
       "added": "2026-12-30",
       "term": "Multi-year",
-      "levels": []
+      "levels": [],
+      "skills": [
+        "aircraft maintenance"
+      ],
+      "tags": []
     },
     {
       "mark": "CC",
@@ -699,7 +4009,7 @@
       "title": "Marketing and Analytics Launch Intern",
       "type": "Internship",
       "location": "Hybrid · Sunnyvale, CA; Redmond, WA",
-      "pay": "Pay unspecified",
+      "pay": "$22–$30/hr",
       "due": "",
       "field": "Marketing & communications",
       "details": "Current freshmen or sophomores at accredited four-year universities. Analyze marketing data and business decisions. Three in-person days per week. Class of 2029 or 2030.",
@@ -913,7 +4223,7 @@
       "title": "Customer Success Launch Intern – Technical Account Management",
       "type": "Internship",
       "location": "Arlington, VA",
-      "pay": "Pay unspecified",
+      "pay": "$22–$30/hr",
       "due": "",
       "field": "Business & sales",
       "details": "Freshmen and sophomores at accredited four-year schools graduating in 2029 or 2030. Full-time role involving technical customer support and communication.",
@@ -1075,7 +4385,7 @@
       "title": "IT Launch Intern",
       "type": "Internship",
       "location": "Sunnyvale, CA",
-      "pay": "Pay unspecified",
+      "pay": "$22–$30/hr",
       "due": "",
       "field": "Computer science & IT",
       "details": "Current freshmen or sophomores at accredited four-year universities. Help improve internal technology, processes and reporting. Graduation in 2029 or 2030.",
@@ -1103,7 +4413,7 @@
       "title": "Customer Success Operations Launch Intern",
       "type": "Internship",
       "location": "Sunnyvale, CA",
-      "pay": "Pay unspecified",
+      "pay": "$22–$30/hr",
       "due": "",
       "field": "Business & sales",
       "details": "Current freshmen or sophomores at accredited four-year universities. Work on customer success processes. Interest in cybersecurity and technical writing helps. Class of 2029 or 2030.",
@@ -1131,7 +4441,7 @@
       "title": "Revenue Operations Launch Intern",
       "type": "Internship",
       "location": "Sunnyvale, CA",
-      "pay": "Pay unspecified",
+      "pay": "$22–$30/hr",
       "due": "",
       "field": "Operations & logistics",
       "details": "Current freshmen or sophomores at accredited four-year universities. Show how you have used AI to streamline work or make decisions. Graduation May 2029 through December 2030.",
@@ -1159,7 +4469,7 @@
       "title": "HR Learning & Development Launch Intern",
       "type": "Internship",
       "location": "Sunnyvale, CA",
-      "pay": "Pay unspecified",
+      "pay": "$22–$30/hr",
       "due": "",
       "field": "Human resources & education",
       "details": "Current freshmen or sophomores at accredited four-year universities. For HR, psychology, communications, education, business or related majors. Full-time weekday commitment.",
@@ -1210,10 +4520,10 @@
       "title": "Community College Internships (CCI)",
       "type": "Internship",
       "location": "Nationwide",
-      "pay": "Paid",
+      "pay": "$650/week + eligible housing support",
       "due": "2027-01-06",
       "field": "Research",
-      "details": "Community college students work with national laboratory staff on technical projects. Check DOE credit and citizenship rules. Complete the application and references by 5 p.m. Eastern.",
+      "details": "Full- or part-time two-year college students with a 2.7 GPA. Students need one college semester and 12 credits, six in STEM, by the deadline. US citizen or permanent resident, age 18 by start. Ten weeks. Housing varies by lab. References due by 5 p.m. Eastern.",
       "url": "https://science.osti.gov/wdts/cci",
       "skills": [
         "STEM",
@@ -1225,8 +4535,10 @@
       "added": "2026-12-30",
       "term": "Summer 2027",
       "tags": [
-        "Community college"
-      ]
+        "Community college",
+        "Housing"
+      ],
+      "minGpa": 2.7
     },
     {
       "mark": "C",
@@ -1234,7 +4546,7 @@
       "title": "AI Research Launch Intern",
       "type": "Internship",
       "location": "Hybrid · Sunnyvale, CA; Redmond, WA; Austin, TX",
-      "pay": "Pay unspecified",
+      "pay": "$22–$30/hr",
       "due": "",
       "field": "Data & AI",
       "details": "Current freshmen or sophomores at accredited four-year universities. Research AI and machine learning problems. Graduation May 2029 through December 2030.",
@@ -2943,9 +6255,9 @@
       "type": "Internship",
       "location": "Menlo Park, CA",
       "pay": "$29/hr",
-      "due": "",
+      "due": "2027-01-01",
       "field": "Finance & accounting",
-      "details": "Study level mentioned by the employer: Undergraduate. Graduation date in winter 2027 or spring 2028.",
+      "details": "Full-time bachelor's students in a related field graduating winter 2027 or spring 2028. Help prepare GAAP and SEC disclosures. At least three office days weekly.",
       "url": "https://job-boards.greenhouse.io/robinhood/jobs/8475675",
       "skills": [
         "Excel",
@@ -2958,7 +6270,12 @@
         "Undergraduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "gradYears": [
+        2027,
+        2028
+      ],
+      "tags": []
     },
     {
       "mark": "FC",
@@ -2980,7 +6297,8 @@
         "Undergraduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "R",
@@ -2989,9 +6307,9 @@
       "type": "Internship",
       "location": "Chicago, IL; Menlo Park, CA",
       "pay": "$29–33/hr",
-      "due": "",
+      "due": "2027-01-01",
       "field": "Finance & accounting",
-      "details": "Study level mentioned by the employer: Undergraduate, Graduate. Graduation date in winter 2027 or summer 2028.",
+      "details": "Bachelor's or master's in information systems, analytics, finance or related studies. Graduate winter 2027 or summer 2028. At least three office days weekly.",
       "url": "https://job-boards.greenhouse.io/robinhood/jobs/8412547",
       "skills": [
         "Python",
@@ -3004,7 +6322,12 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "gradYears": [
+        2027,
+        2028
+      ],
+      "tags": []
     },
     {
       "mark": "AI",
@@ -3056,7 +6379,8 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "SM",
@@ -3080,7 +6404,8 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "NL",
@@ -3102,7 +6427,8 @@
       ],
       "levels": [],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "G",
@@ -3122,7 +6448,8 @@
         "Undergraduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "G",
@@ -3144,7 +6471,8 @@
         "Undergraduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "RL",
@@ -3166,7 +6494,9 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "minGpa": 3,
+      "tags": []
     },
     {
       "mark": "RL",
@@ -3188,7 +6518,9 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "minGpa": 3,
+      "tags": []
     },
     {
       "mark": "FC",
@@ -3241,7 +6573,8 @@
         "Undergraduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "R",
@@ -3265,7 +6598,8 @@
         "Senior"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "E",
@@ -3288,7 +6622,8 @@
         "Senior"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "R",
@@ -3297,9 +6632,9 @@
       "type": "Internship",
       "location": "New York, NY",
       "pay": "$29/hr",
-      "due": "",
+      "due": "2027-01-01",
       "field": "Finance & accounting",
-      "details": "Study level mentioned by the employer: Undergraduate. Graduation date of winter 2027 or spring 2028.",
+      "details": "Accounting or finance undergraduates graduating winter 2027 or spring 2028. Help with reconciliations and month-end close. At least three office days weekly.",
       "url": "https://job-boards.greenhouse.io/robinhood/jobs/8430220",
       "skills": [
         "Excel",
@@ -3311,7 +6646,12 @@
         "Undergraduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "gradYears": [
+        2027,
+        2028
+      ],
+      "tags": []
     },
     {
       "mark": "F",
@@ -3329,7 +6669,8 @@
         "Undergraduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "RL",
@@ -3350,7 +6691,9 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "minGpa": 3,
+      "tags": []
     },
     {
       "mark": "DU",
@@ -3372,7 +6715,8 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "RL",
@@ -3394,7 +6738,9 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "minGpa": 3,
+      "tags": []
     },
     {
       "mark": "AI",
@@ -3416,7 +6762,8 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "KP",
@@ -3441,7 +6788,8 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "F",
@@ -3462,7 +6810,8 @@
         "Undergraduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "MI",
@@ -3482,7 +6831,8 @@
       ],
       "levels": [],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "D",
@@ -3509,7 +6859,8 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "DU",
@@ -3534,7 +6885,8 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "F",
@@ -3555,7 +6907,8 @@
         "Undergraduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "F",
@@ -3575,7 +6928,8 @@
         "Undergraduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "AI",
@@ -3623,7 +6977,8 @@
       ],
       "levels": [],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "GM",
@@ -3704,7 +7059,8 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "LE",
@@ -3722,7 +7078,8 @@
         "Undergraduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "GM",
@@ -3768,7 +7125,8 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "A",
@@ -3789,7 +7147,8 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "R",
@@ -3798,9 +7157,9 @@
       "type": "Internship",
       "location": "Washington, DC",
       "pay": "$29/hr",
-      "due": "",
+      "due": "2027-01-01",
       "field": "Law & public policy",
-      "details": "Study level mentioned by the employer: Undergraduate, Graduate.",
+      "details": "Undergraduate or graduate studies in government, policy, international relations, economics, history, law or similar. Five office days a week.",
       "url": "https://job-boards.greenhouse.io/robinhood/jobs/8415762",
       "skills": [
         "political science",
@@ -3813,7 +7172,8 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "S",
@@ -3840,7 +7200,8 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "D",
@@ -3862,7 +7223,8 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "MS",
@@ -3884,7 +7246,8 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "G",
@@ -3904,7 +7267,8 @@
       ],
       "levels": [],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "SM",
@@ -3934,7 +7298,8 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "JM",
@@ -3954,7 +7319,8 @@
       ],
       "levels": [],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "HI",
@@ -3973,7 +7339,8 @@
       ],
       "levels": [],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "PC",
@@ -3997,7 +7364,8 @@
       ],
       "levels": [],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "I",
@@ -4024,7 +7392,8 @@
         "Senior"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "PF",
@@ -4053,7 +7422,8 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "PA",
@@ -4077,7 +7447,8 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "G",
@@ -4093,7 +7464,8 @@
       "skills": [],
       "levels": [],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "H",
@@ -4116,7 +7488,8 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "GM",
@@ -4158,7 +7531,8 @@
         "Senior"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "SP",
@@ -4181,7 +7555,8 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "SP",
@@ -4207,7 +7582,8 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "D",
@@ -4227,7 +7603,8 @@
       ],
       "levels": [],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "FC",
@@ -4252,7 +7629,8 @@
         "Undergraduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "AS",
@@ -4274,7 +7652,8 @@
       ],
       "levels": [],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "AS",
@@ -4297,7 +7676,8 @@
       ],
       "levels": [],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "FC",
@@ -4318,7 +7698,8 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "AS",
@@ -4340,7 +7721,8 @@
       ],
       "levels": [],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "AS",
@@ -4362,7 +7744,8 @@
       ],
       "levels": [],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "D",
@@ -4412,7 +7795,9 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "minGpa": 3,
+      "tags": []
     },
     {
       "mark": "RL",
@@ -4435,7 +7820,9 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "minGpa": 3,
+      "tags": []
     },
     {
       "mark": "L",
@@ -4559,7 +7946,8 @@
       ],
       "levels": [],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "CA",
@@ -4583,7 +7971,8 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "AI",
@@ -4610,7 +7999,8 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "G",
@@ -4636,7 +8026,8 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "S",
@@ -4663,7 +8054,8 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "FC",
@@ -4710,7 +8102,9 @@
         "Undergraduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "minGpa": 3,
+      "tags": []
     },
     {
       "mark": "LE",
@@ -4728,7 +8122,9 @@
         "Undergraduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "minGpa": 3,
+      "tags": []
     },
     {
       "mark": "LE",
@@ -4746,7 +8142,9 @@
         "Undergraduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "minGpa": 3,
+      "tags": []
     },
     {
       "mark": "LE",
@@ -4764,7 +8162,9 @@
         "Undergraduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "minGpa": 3,
+      "tags": []
     },
     {
       "mark": "O",
@@ -4786,7 +8186,8 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "GM",
@@ -4834,7 +8235,8 @@
       ],
       "levels": [],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "O",
@@ -4857,7 +8259,8 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "F",
@@ -4878,7 +8281,8 @@
         "Undergraduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "DU",
@@ -4904,7 +8308,8 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "F",
@@ -4978,7 +8383,8 @@
       ],
       "levels": [],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "CA",
@@ -5000,7 +8406,8 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "DG",
@@ -5023,7 +8430,8 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "L",
@@ -5070,7 +8478,8 @@
         "Undergraduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "FC",
@@ -5092,7 +8501,8 @@
         "Undergraduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "FC",
@@ -5117,7 +8527,8 @@
         "Undergraduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "FC",
@@ -5140,7 +8551,8 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "KP",
@@ -5166,7 +8578,8 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "F",
@@ -5188,7 +8601,8 @@
       ],
       "levels": [],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "RL",
@@ -5210,7 +8624,9 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "minGpa": 3,
+      "tags": []
     },
     {
       "mark": "F",
@@ -5232,7 +8648,8 @@
         "Undergraduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "NL",
@@ -5256,7 +8673,9 @@
         "Undergraduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "minGpa": 3,
+      "tags": []
     },
     {
       "mark": "O",
@@ -5278,7 +8697,8 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "F",
@@ -5300,7 +8720,9 @@
         "Undergraduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "minGpa": 3,
+      "tags": []
     },
     {
       "mark": "JC",
@@ -5327,7 +8749,8 @@
         "Senior"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "S",
@@ -5353,7 +8776,9 @@
         "Undergraduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "minGpa": 3.5,
+      "tags": []
     },
     {
       "mark": "R",
@@ -5379,7 +8804,8 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "TB",
@@ -5405,7 +8831,8 @@
         "Undergraduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "SM",
@@ -5435,7 +8862,8 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "VS",
@@ -5497,9 +8925,9 @@
       "type": "Internship",
       "location": "Menlo Park, CA",
       "pay": "$45/hr",
-      "due": "",
+      "due": "2027-01-01",
       "field": "Computer science & IT",
-      "details": "Study level mentioned by the employer: Graduate. Graduation date in spring 2027. Coursework or personal projects can demonstrate the skills.",
+      "details": "Graduate students in computer science, information security or related fields graduating spring 2027 or later. Coursework or personal projects can demonstrate skills. At least three office days weekly.",
       "url": "https://job-boards.greenhouse.io/robinhood/jobs/8383312",
       "skills": [
         "Python",
@@ -5531,7 +8959,8 @@
       ],
       "levels": [],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "R",
@@ -5540,9 +8969,9 @@
       "type": "Internship",
       "location": "Menlo Park, CA",
       "pay": "$42/hr",
-      "due": "",
+      "due": "2027-01-01",
       "field": "Computer science & IT",
-      "details": "Study level mentioned by the employer: Undergraduate, Graduate. Graduation date of winter 2027 or spring 2028.",
+      "details": "Bachelor's or master's students in CS, cybersecurity or business information systems graduating winter 2027 or spring 2028. Rising juniors or seniors preferred. At least three office days weekly.",
       "url": "https://job-boards.greenhouse.io/robinhood/jobs/8207970",
       "skills": [
         "finance",
@@ -5553,7 +8982,12 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "gradYears": [
+        2027,
+        2028
+      ],
+      "tags": []
     },
     {
       "mark": "IU",
@@ -5574,7 +9008,8 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "FC",
@@ -5592,7 +9027,8 @@
       ],
       "levels": [],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "N",
@@ -5614,7 +9050,8 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "N",
@@ -5636,7 +9073,8 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "O",
@@ -5660,7 +9098,8 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "SS",
@@ -5686,7 +9125,8 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "MS",
@@ -5740,7 +9180,8 @@
       ],
       "levels": [],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "S",
@@ -5792,7 +9233,8 @@
       ],
       "levels": [],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "H",
@@ -5813,7 +9255,8 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "SP",
@@ -5835,7 +9278,8 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "SP",
@@ -5857,7 +9301,8 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "A",
@@ -5881,7 +9326,8 @@
         "Undergraduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "SP",
@@ -5901,7 +9347,8 @@
         "Undergraduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "R",
@@ -5912,7 +9359,7 @@
       "pay": "$33/hr",
       "due": "2027-01-01",
       "field": "Marketing & communications",
-      "details": "Check the employer’s posting for student eligibility and application materials.",
+      "details": "Communications, public relations, marketing, graphic design or a related degree in progress. Work on internal company communications. At least three office days weekly.",
       "url": "https://job-boards.greenhouse.io/robinhood/jobs/8412429",
       "skills": [
         "public relations",
@@ -5923,7 +9370,8 @@
       ],
       "levels": [],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "SP",
@@ -5946,7 +9394,8 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "RL",
@@ -5965,7 +9414,9 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "minGpa": 3,
+      "tags": []
     },
     {
       "mark": "R",
@@ -5974,9 +9425,9 @@
       "type": "Internship",
       "location": "New York, NY",
       "pay": "$29/hr",
-      "due": "",
+      "due": "2027-01-01",
       "field": "Finance & accounting",
-      "details": "Check the employer’s posting for student eligibility and application materials.",
+      "details": "Full-time degree students in finance, economics, business, law, political science, international relations, public policy or a related field. At least three office days weekly.",
       "url": "https://job-boards.greenhouse.io/robinhood/jobs/8421058",
       "skills": [
         "political science",
@@ -5985,7 +9436,8 @@
       ],
       "levels": [],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "H",
@@ -6003,7 +9455,8 @@
       ],
       "levels": [],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "F",
@@ -6021,7 +9474,8 @@
       ],
       "levels": [],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "CH",
@@ -6042,7 +9496,8 @@
         "Senior"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "M",
@@ -6061,7 +9516,8 @@
       ],
       "levels": [],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "PF",
@@ -6083,7 +9539,8 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "SM",
@@ -6091,10 +9548,10 @@
       "title": "Sony Music Nashville Marketing & Digital Internship, Nashville, TN - Onsite",
       "type": "Internship",
       "location": "Nashville, Tennessee",
-      "pay": "See posting",
-      "due": "",
+      "pay": "Paid",
+      "due": "2027-01-15",
       "field": "Marketing & communications",
-      "details": "Sophomore standing or higher. Enrolled associate, bachelor’s and graduate students can apply.",
+      "details": "Sophomore standing or higher. Enrolled associate, bachelor’s and graduate students can apply. Official transcript, US work authorization and Nashville commute required. Apply by 5 p.m. Eastern.",
       "url": "https://job-boards.greenhouse.io/sonymusicinternshipsus/jobs/8966955002",
       "skills": [
         "social media",
@@ -6108,7 +9565,8 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "R",
@@ -6119,7 +9577,7 @@
       "pay": "$29/hr",
       "due": "",
       "field": "Marketing & communications",
-      "details": "Check the employer’s posting for student eligibility and application materials. Graduation date in winter 2027 or spring 2028.",
+      "details": "Full-time degree in communications, education, business, marketing, law or a related subject. Graduate winter 2027 or spring 2028.",
       "url": "https://job-boards.greenhouse.io/robinhood/jobs/8430292",
       "skills": [
         "communications",
@@ -6129,7 +9587,12 @@
       ],
       "levels": [],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "gradYears": [
+        2027,
+        2028
+      ],
+      "tags": []
     }
   ]
 }
