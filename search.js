@@ -45,7 +45,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&active){buttons[act
 window.addEventListener('resize',hide)
 function timing(x){return x.opens>today?'Opens '+date(x.opens):x.due?'Due '+date(x.due):x.type==='Apprenticeship'?'Check availability':'No deadline listed'}
 function show(x){
- $('section').innerHTML='<span class="tag">'+esc(x.type)+'</span><h2>'+esc(x.title)+'</h2><b>'+esc(x.org)+'</b><p>'+esc(x.location)+' · '+esc(x.pay)+'</p><p>'+esc(x.term)+' · '+esc(timing(x))+(x.opens>today&&x.due?' · Due '+date(x.due):'')+'</p><p>'+esc(x.details)+'</p><div class="chips">'+[x.field,...(x.skills||[])].map(s=>'<span>'+esc(s)+'</span>').join('')+'</div><p class="sub">Added to LaunchPath '+date(x.added)+'</p><a class="solid" target="_blank" rel="noopener noreferrer" href="'+esc(x.url)+'">View official listing ↗</a>'
+ $('section').innerHTML='<span class="tag">'+esc(x.type)+'</span><h2>'+esc(x.title)+'</h2><b>'+esc(x.org)+'</b><p>'+esc(x.location)+' · '+esc(x.pay)+'</p><p>'+esc(x.term)+' · '+esc(timing(x))+(x.opens>today&&x.due?' · Due '+date(x.due):'')+'</p><p>'+esc(x.details)+'</p><div class="chips">'+[x.field,...(x.skills||[])].map(s=>'<span>'+esc(s)+'</span>').join('')+'</div><p class="sub">Added to Kiveliq '+date(x.added)+'</p><a class="solid" target="_blank" rel="noopener noreferrer" href="'+esc(x.url)+'">View official listing ↗</a>'
  modal.showModal()
 }
 $('#close').onclick=()=>modal.close()
