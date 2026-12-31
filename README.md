@@ -1,4 +1,4 @@
-# LaunchPath
+# Kiveliq
 
 [Open the free student opportunity board](https://jesusestrada0216.github.io/LaunchPath/)
 
