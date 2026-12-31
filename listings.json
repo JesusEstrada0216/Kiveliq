@@ -2,6 +2,326 @@
   "checked": "2026-12-30",
   "items": [
     {
+      "mark": "GT",
+      "org": "Generation Teach",
+      "title": "Summer Teaching Fellowship",
+      "type": "Fellowship",
+      "location": "Denver, CO; Howard County, MD; MA; RI",
+      "pay": "$4,000 + $1,565 education award",
+      "due": "2027-04-15",
+      "field": "Human resources & education",
+      "details": "No teaching experience needed. All college years and graduates within 18 months. Age 17 by April 15. U.S. citizen, national or permanent resident. One application across cities. Monthly reviews on the 15th. Education award requires completion.",
+      "url": "https://www.generationteach.org/teach",
+      "skills": [
+        "teaching",
+        "education",
+        "STEAM"
+      ],
+      "levels": [
+        "Freshman",
+        "Sophomore",
+        "Junior",
+        "Senior",
+        "Undergraduate",
+        "Recent graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [
+        "No prior experience",
+        "No prior internship"
+      ]
+    },
+    {
+      "mark": "CAo",
+      "org": "California Academy of Sciences",
+      "title": "Summer Systematics Institute",
+      "type": "Internship",
+      "location": "San Francisco, CA",
+      "pay": "$7,000 + housing",
+      "due": "2027-02-05",
+      "field": "Sciences",
+      "details": "No previous lab work, fieldwork or specific classes required. U.S. citizens, nationals and permanent residents who will continue undergraduate study this fall. Community college transfers may need admission proof. Travel included. Apply via NSF ETAP by 5 p.m. Pacific.",
+      "url": "https://blog.calacademy.org/summer-systematics-institute",
+      "skills": [
+        "biology",
+        "biodiversity",
+        "field research"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [
+        "No prior experience",
+        "No prior internship",
+        "Community college",
+        "Housing"
+      ]
+    },
+    {
+      "mark": "HO",
+      "org": "Harris | Oakmark",
+      "title": "Fixed Income Research Intern",
+      "type": "Internship",
+      "location": "Chicago, IL",
+      "pay": "Paid · confirm summer rate",
+      "due": "",
+      "field": "All majors",
+      "details": "All majors and ages welcome. No background in finance or economics required. Submit a résumé and one file with two 250-word responses on fit and lending decisions. Confirm the pay period before budgeting. Employer lists $100,000 without a clear summer total.",
+      "url": "https://job-boards.greenhouse.io/harrisprivatejobboard/jobs/4737230006",
+      "skills": [
+        "finance",
+        "investment research"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [
+        "No prior experience",
+        "No prior internship"
+      ]
+    },
+    {
+      "mark": "C",
+      "org": "CrowdStrike",
+      "title": "Privacy Launch Intern",
+      "type": "Internship",
+      "location": "Sunnyvale, CA",
+      "pay": "Pay unspecified",
+      "due": "",
+      "field": "Law & public policy",
+      "details": "Current freshmen or sophomores at accredited four-year universities. AI, pre-law or computer science students. Bring examples of using AI tools on real tasks. May 2029 through December 2030 graduation.",
+      "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Privacy-Launch-Intern--Summer-2027-_R30580",
+      "skills": [
+        "AI",
+        "privacy"
+      ],
+      "levels": [
+        "Freshman",
+        "Sophomore",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [],
+      "gradYears": [
+        2029,
+        2030
+      ]
+    },
+    {
+      "mark": "M",
+      "org": "Margaux",
+      "title": "Product Development Intern",
+      "type": "Internship",
+      "location": "New York, NY",
+      "pay": "$18–20/hr",
+      "due": "",
+      "field": "Design & arts",
+      "details": "No prior experience required. Students and recent graduates can help manage footwear samples on site two or three days a week from early February through April.",
+      "url": "https://job-boards.greenhouse.io/margaux/jobs/5519013008",
+      "skills": [
+        "fashion",
+        "product development"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Recent graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Spring 2027",
+      "tags": [
+        "No prior experience",
+        "No prior internship"
+      ]
+    },
+    {
+      "mark": "CC",
+      "org": "Cleveland Clinic",
+      "title": "CARE Oncology Summer Program",
+      "type": "Program",
+      "location": "Cleveland, OH",
+      "pay": "$3,000",
+      "due": "2027-01-29",
+      "field": "Health & life sciences",
+      "details": "College students from first year through graduation. No minimum GPA. Submit a résumé and character reference by 4 p.m. Eastern. Check clinical clearance and health insurance rules. Stipend paid at completion.",
+      "url": "https://my.clevelandclinic.org/departments/cancer/medical-professionals/care-program",
+      "skills": [
+        "oncology",
+        "medicine"
+      ],
+      "levels": [
+        "Freshman",
+        "Sophomore",
+        "Junior",
+        "Senior",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "ON",
+      "org": "OCA National",
+      "title": "Pei-Tei and Chih-Wu Chang IDEA Scholarship",
+      "type": "Scholarship",
+      "location": "Nationwide",
+      "pay": "$2,000",
+      "due": "2027-01-31",
+      "field": "All majors",
+      "details": "Incoming or current college freshmen with a 3.0 GPA. U.S. citizens or permanent residents. Use your college GPA if already enrolled. Apply by 11:59 p.m. Pacific.",
+      "url": "https://www.ocanational.org/idea-scholarship",
+      "skills": [],
+      "levels": [
+        "Freshman",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "2027–28",
+      "tags": [],
+      "minGpa": 3
+    },
+    {
+      "mark": "RI",
+      "org": "Roosevelt Institute",
+      "title": "Forge Fellowship",
+      "type": "Fellowship",
+      "location": "Nationwide · confirm meeting format",
+      "pay": "$1,000",
+      "due": "2027-01-18",
+      "field": "Law & public policy",
+      "details": "An introduction to policy analysis and leadership for current first- and second-year students. Rolling review. Submit before 11:59 p.m. local time on January 18.",
+      "url": "https://rooseveltinstitute.org/roosevelt-network/undergraduate-fellowships/forge-fellowship/",
+      "skills": [
+        "policy",
+        "leadership"
+      ],
+      "levels": [
+        "Freshman",
+        "Sophomore",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "2027",
+      "tags": []
+    },
+    {
+      "mark": "TM",
+      "org": "Tactile Medical",
+      "title": "Data Analytics & Enablement Intern",
+      "type": "Internship",
+      "location": "Minneapolis, MN",
+      "pay": "$24/hr",
+      "due": "",
+      "field": "Data & AI",
+      "details": "For rising sophomores, juniors or seniors in a bachelor’s program. Relevant areas include data analytics, statistics, business. Minimum GPA 3.0. Must be able to work in the U.S. without current or future sponsorship.",
+      "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4531456009",
+      "skills": [
+        "data analytics",
+        "statistics",
+        "business"
+      ],
+      "levels": [
+        "Freshman",
+        "Sophomore",
+        "Junior",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [],
+      "minGpa": 3
+    },
+    {
+      "mark": "UoM",
+      "org": "University of Minnesota",
+      "title": "MIDB Undergraduate Summer Internship",
+      "type": "Internship",
+      "location": "Minneapolis, MN",
+      "pay": "Up to $6,000 + housing",
+      "due": "2027-02-01",
+      "field": "Health & life sciences",
+      "details": "All undergraduate years welcome, with preference for later years. No prior research required. Study neuroscience or psychology full time. Travel and housing covered. U.S. citizens, nationals or permanent residents.",
+      "url": "https://midb.umn.edu/training-education/midb-undergraduate-summer-internship-program",
+      "skills": [
+        "neuroscience",
+        "psychology"
+      ],
+      "levels": [
+        "Freshman",
+        "Sophomore",
+        "Junior",
+        "Senior",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [
+        "No prior experience",
+        "No prior internship",
+        "Housing"
+      ]
+    },
+    {
+      "mark": "WM",
+      "org": "William & Mary",
+      "title": "Charles Center Summer Research Grant",
+      "type": "Program",
+      "location": "Williamsburg, VA",
+      "pay": "$4,000 typical",
+      "due": "2027-02-15",
+      "field": "All majors",
+      "details": "William & Mary students in any major, freshman through junior year. Plan seven full-time weeks with a research mentor. Faculty recommendation due February 18.",
+      "url": "https://www.wm.edu/as/charlescenter/student-research/project-funding/summer/",
+      "skills": [
+        "research"
+      ],
+      "levels": [
+        "Freshman",
+        "Sophomore",
+        "Junior",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "UoA",
+      "org": "University of Alabama",
+      "title": "Biology and Ecology REU",
+      "type": "Program",
+      "location": "Tuscaloosa, AL",
+      "pay": "$7,000 + housing and meal allowance",
+      "due": "2027-02-10",
+      "field": "Sciences",
+      "details": "No research experience needed. Biology coursework preferred. Two- and four-year students enrolled next fall, U.S. citizens or permanent residents, age 18 by May 17. Two letters due with application. Includes housing, weekly meal allowance and up to $700 for relocation.",
+      "url": "https://bsc.ua.edu/undergraduate/reu-program/",
+      "skills": [
+        "biology",
+        "ecology"
+      ],
+      "levels": [
+        "Freshman",
+        "Sophomore",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [
+        "No prior experience",
+        "No prior internship",
+        "Housing",
+        "Community college",
+        "Relocation"
+      ]
+    },
+    {
       "mark": "DOE",
       "org": "U.S. Department of Energy",
       "title": "Science Undergraduate Laboratory Internships",
@@ -149,12 +469,15 @@
       "pay": "$33/hr",
       "due": "",
       "field": "Engineering",
-      "details": "On-site summer work for enrolled students. Review the fluid mechanics, thermodynamics and numerical methods prerequisites. CFD, Linux and Python or MATLAB experience required.",
+      "details": "On-site summer work for enrolled students. Review the fluid mechanics, thermodynamics and numerical methods prerequisites. CFD, Linux and Python or MATLAB experience required. Housing stipend available to relocating interns.",
       "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010632003",
       "added": "2026-12-30",
       "term": "Summer 2027",
       "levels": [
         "Undergraduate"
+      ],
+      "tags": [
+        "Housing"
       ]
     },
     {
@@ -190,6 +513,2402 @@
       "levels": []
     },
     {
+      "mark": "CC",
+      "org": "Cleveland Clinic",
+      "title": "Undergraduate Administrative Internship",
+      "type": "Internship",
+      "location": "Cleveland, OH",
+      "pay": "Pay unspecified",
+      "due": "2026-12-31",
+      "field": "All majors",
+      "details": "Rising juniors and seniors interested in healthcare administration and leadership. Upload PDF materials by 11:59 p.m. Eastern on December 31, 2026. All majors welcome.",
+      "url": "https://my.clevelandclinic.org/departments/education/health-management-education/undergraduate-internship",
+      "skills": [
+        "healthcare administration",
+        "leadership"
+      ],
+      "levels": [
+        "Sophomore",
+        "Junior",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "SM",
+      "org": "Stanford Medicine",
+      "title": "STaRS Reconstructive Surgery Summer Program",
+      "type": "Program",
+      "location": "Stanford, CA",
+      "pay": "Fully funded",
+      "due": "2027-01-01",
+      "field": "Health & life sciences",
+      "details": "Eight-week introduction to clinical and biomedical research for community college and high school students. First-generation students encouraged. Application and recommendation both due January 1.",
+      "url": "https://med.stanford.edu/plasticsurgery/research/stars.html",
+      "skills": [
+        "medicine",
+        "research"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [
+        "Community college",
+        "First-generation"
+      ]
+    },
+    {
+      "mark": "ILF",
+      "org": "International Leadership Foundation",
+      "title": "Civic Fellowship",
+      "type": "Fellowship",
+      "location": "Washington, DC",
+      "pay": "Up to $2,500",
+      "due": "2027-01-04",
+      "field": "Law & public policy",
+      "details": "Full-time undergraduates across majors with U.S. citizenship, community service and a 3.0 GPA. Stipend depends on completion and other funding. Apply by 5 p.m. Eastern.",
+      "url": "https://www.ilfnational.org/civic-fellowship-application/",
+      "skills": [
+        "public service",
+        "leadership"
+      ],
+      "levels": [
+        "Freshman",
+        "Sophomore",
+        "Junior",
+        "Senior",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [],
+      "minGpa": 3
+    },
+    {
+      "mark": "UoC",
+      "org": "University of Chicago",
+      "title": "Data Science Institute Summer Lab",
+      "type": "Program",
+      "location": "Chicago, IL",
+      "pay": "$5,600 + housing",
+      "due": "2027-01-11",
+      "field": "Data & AI",
+      "details": "Eight weeks working with a research mentor. No earlier research needed. College students can use free dorms. Additional travel and meal support applies only to qualifying NSF projects. Apply by 11:59 p.m. Central.",
+      "url": "https://datascience.uchicago.edu/education/summerlab/program-details/",
+      "skills": [
+        "data science",
+        "research"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [
+        "No prior experience",
+        "No prior internship",
+        "Housing"
+      ]
+    },
+    {
+      "mark": "CS",
+      "org": "CYLNDR Studios",
+      "title": "Junior Designer Intern",
+      "type": "Internship",
+      "location": "Hybrid · Durham, NC; New York, NY",
+      "pay": "$18/hr",
+      "due": "2027-01-31",
+      "field": "Design & arts",
+      "details": "College or portfolio school students and recent graduates. Class projects and student work accepted as samples. Submit a résumé and relevant design work. In office Tuesday through Thursday.",
+      "url": "https://job-boards.greenhouse.io/cylndrstudios/jobs/8510099",
+      "skills": [
+        "design"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Recent graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [
+        "No prior internship"
+      ]
+    },
+    {
+      "mark": "AE",
+      "org": "Alignment Engine Inc.",
+      "title": "Critical Facilities Apprentice",
+      "type": "Apprenticeship",
+      "location": "Chillicothe, OH",
+      "pay": "$40,000–52,000/year",
+      "due": "",
+      "field": "Engineering",
+      "details": "Train in data center cooling, power and controls. No industry experience required. High school diploma or GED, mechanical or electrical aptitude and hands-on work required. Confirm cohort start with employer.",
+      "url": "https://job-boards.greenhouse.io/alignmentengineinc/jobs/4439019009",
+      "skills": [
+        "mechanical",
+        "electrical",
+        "controls"
+      ],
+      "levels": [],
+      "added": "2026-12-30",
+      "term": "Start date unspecified",
+      "tags": [
+        "No prior experience",
+        "No prior internship"
+      ]
+    },
+    {
+      "mark": "UoV",
+      "org": "University of Virginia",
+      "title": "Cancer Research Summer Internship",
+      "type": "Internship",
+      "location": "Charlottesville, VA",
+      "pay": "Stipend + housing",
+      "due": "2027-02-01",
+      "field": "Health & life sciences",
+      "details": "Ten weeks of mentored cancer research. Open to first-, second- and third-year undergraduates with a 3.0 GPA. No research experience needed. First-generation students encouraged.",
+      "url": "https://med.virginia.edu/research/comprehensive-cancer-center/training-and-education/educational-initiatives-and-opportunities/summer-research-programs/cr-sip",
+      "skills": [
+        "cancer research",
+        "biology"
+      ],
+      "levels": [
+        "Freshman",
+        "Sophomore",
+        "Junior",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [
+        "No prior experience",
+        "No prior internship",
+        "Housing",
+        "First-generation"
+      ],
+      "minGpa": 3
+    },
+    {
+      "mark": "C",
+      "org": "CrowdStrike",
+      "title": "Marketing and Analytics Launch Intern",
+      "type": "Internship",
+      "location": "Hybrid · Sunnyvale, CA; Redmond, WA",
+      "pay": "Pay unspecified",
+      "due": "",
+      "field": "Marketing & communications",
+      "details": "Current freshmen or sophomores at accredited four-year universities. Analyze marketing data and business decisions. Three in-person days per week. Class of 2029 or 2030.",
+      "url": "https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/Marketing-and-Analytics-Launch-Intern_R30600",
+      "skills": [
+        "marketing",
+        "data analysis"
+      ],
+      "levels": [
+        "Freshman",
+        "Sophomore",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [],
+      "gradYears": [
+        2029,
+        2030
+      ]
+    },
+    {
+      "mark": "GU",
+      "org": "Georgetown University",
+      "title": "CURE-M Cancer Research Program",
+      "type": "Program",
+      "location": "Washington, DC",
+      "pay": "$5,000",
+      "due": "2027-02-05",
+      "field": "Health & life sciences",
+      "details": "One year of college by summer, including community college. For rising sophomores through seniors interested in cancer or biomedical science. Ten weeks. Closes at 500 eligible submissions or 5 p.m. Eastern on February 5, whichever comes first. Minimum 3.0 GPA. Campus housing offered for in-person interns. Graduation May 2028 or later.",
+      "url": "https://lombardi.georgetown.edu/education/cancer_undergraduate_research_experience_and_mentorship_program/",
+      "skills": [
+        "cancer research"
+      ],
+      "levels": [
+        "Freshman",
+        "Sophomore",
+        "Junior",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [
+        "Community college",
+        "Housing"
+      ],
+      "minGpa": 3
+    },
+    {
+      "mark": "PP",
+      "org": "PDT Partners",
+      "title": "Software Engineering Intern",
+      "type": "Internship",
+      "location": "New York, NY",
+      "pay": "Paid · $225,000 salary basis",
+      "due": "",
+      "field": "Computer science & IT",
+      "details": "Technical degree students graduating fall 2027 or later and available for full-time work in 2028 or 2029. Authorized CPT or OPT applicants welcome. Confirm prorated internship pay.",
+      "url": "https://job-boards.greenhouse.io/pdtpartners/jobs/8077685",
+      "skills": [
+        "software engineering",
+        "computer science"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [
+        "CPT",
+        "OPT"
+      ]
+    },
+    {
+      "mark": "UA",
+      "org": "UCSB ACTION",
+      "title": "Cybersecurity Research Internship",
+      "type": "Internship",
+      "location": "Multiple sites · CA, GA, IL, IN, NJ, VA, WA",
+      "pay": "$5,000 + housing",
+      "due": "2027-02-19",
+      "field": "Computer science & IT",
+      "details": "CS, data science or related majors at two- or four-year schools. No research background needed. Non-graduating students only, 18 by June 20. U.S. citizens, nationals or permanent residents. Dorm or rental support. Submit CV, transcripts and responses.",
+      "url": "https://portals.csep.ucsb.edu/apply/training/application.php?Program=ACTION_UG&Term=M27",
+      "skills": [
+        "cybersecurity",
+        "data science"
+      ],
+      "levels": [
+        "Sophomore",
+        "Junior",
+        "Senior",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [
+        "No prior experience",
+        "No prior internship",
+        "Community college",
+        "Housing"
+      ],
+      "minGpa": 3
+    },
+    {
+      "mark": "FC",
+      "org": "Fanatics Collectibles",
+      "title": "User Acquisition Intern",
+      "type": "Internship",
+      "location": "New York, NY",
+      "pay": "$27/hr",
+      "due": "",
+      "field": "Marketing & communications",
+      "details": "Rising sophomores and above studying marketing, business, analytics or economics. On site Monday through Friday, June 7 to August 13.",
+      "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4515611009",
+      "skills": [
+        "marketing",
+        "analytics"
+      ],
+      "levels": [
+        "Freshman",
+        "Sophomore",
+        "Junior",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "P",
+      "org": "PATHS-UP",
+      "title": "Health Technology Research Experience",
+      "type": "Program",
+      "location": "College Station, TX; Houston, TX; Los Angeles, CA; Miami, FL",
+      "pay": "Stipend",
+      "due": "",
+      "field": "Engineering",
+      "details": "Rolling admissions. First-year STEM students at partner schools encouraged. Complete a year of engineering, math or physical science before starting. Age 18+, U.S. citizen or permanent resident, graduation December 2027 or later. Send transcripts and research statements.",
+      "url": "https://pathsup.org/workforce-development/undergraduates/reu/summer-research-experience/",
+      "skills": [
+        "engineering",
+        "medical devices"
+      ],
+      "levels": [
+        "Freshman",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "RUF",
+      "org": "RSM US Foundation",
+      "title": "First Generation Scholarship",
+      "type": "Scholarship",
+      "location": "Nationwide",
+      "pay": "Up to $30,000 over 3 years",
+      "due": "2027-02-28",
+      "field": "Business & sales",
+      "details": "Full-time business or technology students in years one through three. Age 18+, GPA 3.3 or higher. Check residency rules. Prepare a transcript and original 30–60 second video about one RSM value. First-generation applicants opt in through the shared application.",
+      "url": "https://www.rsmus.com/careers/starting-your-career/scholarships/first-generation-scholarship",
+      "skills": [
+        "business",
+        "technology"
+      ],
+      "levels": [
+        "Freshman",
+        "Sophomore",
+        "Junior",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "2027–28",
+      "tags": [
+        "First-generation"
+      ],
+      "minGpa": 3.3
+    },
+    {
+      "mark": "SU",
+      "org": "Stanford University",
+      "title": "Stanford Summer Fellows Program",
+      "type": "Fellowship",
+      "location": "Stanford, CA",
+      "pay": "Pay unspecified",
+      "due": "2027-02-11",
+      "field": "Research",
+      "details": "Stanford freshmen and first-year transfers completing three quarters before summer. Beginners encouraged. Full-time research without other work or courses during the program.",
+      "url": "https://summerfellows.stanford.edu/how-apply-and-timeline",
+      "skills": [
+        "research"
+      ],
+      "levels": [
+        "Freshman",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [
+        "No prior experience",
+        "No prior internship"
+      ]
+    },
+    {
+      "mark": "C",
+      "org": "CrowdStrike",
+      "title": "Customer Success Launch Intern – Technical Account Management",
+      "type": "Internship",
+      "location": "Arlington, VA",
+      "pay": "Pay unspecified",
+      "due": "",
+      "field": "Business & sales",
+      "details": "Freshmen and sophomores at accredited four-year schools graduating in 2029 or 2030. Full-time role involving technical customer support and communication.",
+      "url": "https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Arlington-VA/Customer-Success-Launch-Intern---TAM--Summer-2027-_R31041",
+      "skills": [
+        "customer success",
+        "communication"
+      ],
+      "levels": [
+        "Freshman",
+        "Sophomore",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [],
+      "gradYears": [
+        2029,
+        2030
+      ]
+    },
+    {
+      "mark": "UoU",
+      "org": "University of Utah",
+      "title": "Electrical and Computer Engineering REU",
+      "type": "Program",
+      "location": "Salt Lake City, UT",
+      "pay": "$7,000 + housing",
+      "due": "2027-02-03",
+      "field": "Engineering",
+      "details": "Associate and bachelor’s students may start without research experience. U.S. citizens, nationals or permanent residents. Most stipends go to external participants. Submit research interests and arrange references by February 5. Free housing for nonlocal students only.",
+      "url": "https://www.ece.utah.edu/reu-site-program/",
+      "skills": [
+        "electrical engineering",
+        "computer engineering"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [
+        "No prior experience",
+        "No prior internship",
+        "Community college",
+        "Housing"
+      ]
+    },
+    {
+      "mark": "O",
+      "org": "OceanX",
+      "title": "Media Asset Operations Intern",
+      "type": "Internship",
+      "location": "New York, NY",
+      "pay": "$20/hr",
+      "due": "2027-02-01",
+      "field": "Media & entertainment",
+      "details": "Undergraduate and graduate students in fields such as film, archives, library science. Check team-specific skills and availability. Employer does not sponsor this position.",
+      "url": "https://job-boards.greenhouse.io/oceanx/jobs/6301915004",
+      "skills": [
+        "film",
+        "archives",
+        "library science"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "SM",
+      "org": "Stanford Medicine",
+      "title": "DRIVE in Research Pathway Award",
+      "type": "Program",
+      "location": "Stanford, CA",
+      "pay": "$9,000–10,500",
+      "due": "2027-01-19",
+      "field": "Health & life sciences",
+      "details": "Stanford sophomores who are first-generation or low-income can pursue biomedical research with a faculty mentor. Ten full-time weeks. Additional $1,500 depends on need.",
+      "url": "https://med.stanford.edu/mchri/programs/drive-overview/drive-apply.html",
+      "skills": [
+        "biomedical research"
+      ],
+      "levels": [
+        "Sophomore",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [
+        "First-generation"
+      ]
+    },
+    {
+      "mark": "S",
+      "org": "SpaceX",
+      "title": "Silicon Engineering Internship/Co-op",
+      "type": "Internship",
+      "location": "Multiple SpaceX sites",
+      "pay": "$30–40/hr",
+      "due": "",
+      "field": "Engineering",
+      "details": "Enrolled bachelor’s or graduate students with at least three months in software, hardware or chip development. Restricted to U.S. citizens, nationals, permanent residents, refugees or asylees. Relocation stipend may apply.",
+      "url": "https://job-boards.greenhouse.io/spacex/jobs/8621763002",
+      "skills": [
+        "hardware",
+        "Verilog",
+        "Python"
+      ],
+      "levels": [
+        "Freshman",
+        "Sophomore",
+        "Junior",
+        "Senior",
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [
+        "Relocation"
+      ]
+    },
+    {
+      "mark": "S",
+      "org": "SpaceX",
+      "title": "Engineering Internship/Co-op",
+      "type": "Internship",
+      "location": "Multiple SpaceX sites",
+      "pay": "$28–30/hr",
+      "due": "",
+      "field": "Engineering",
+      "details": "Enrolled in engineering, physics or math by the start. Three months of applied engineering required. Personal projects, lab and team work count instead of a prior internship. Check export rules. Possible relocation stipend.",
+      "url": "https://job-boards.greenhouse.io/spacex/jobs/8621740002",
+      "skills": [
+        "engineering",
+        "physics"
+      ],
+      "levels": [
+        "Freshman",
+        "Sophomore",
+        "Junior",
+        "Senior",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [
+        "No prior internship",
+        "Relocation"
+      ]
+    },
+    {
+      "mark": "C",
+      "org": "CrowdStrike",
+      "title": "IT Launch Intern",
+      "type": "Internship",
+      "location": "Sunnyvale, CA",
+      "pay": "Pay unspecified",
+      "due": "",
+      "field": "Computer science & IT",
+      "details": "Current freshmen or sophomores at accredited four-year universities. Help improve internal technology, processes and reporting. Graduation in 2029 or 2030.",
+      "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/IT-Launch-Intern--Summer-2027-_R31046",
+      "skills": [
+        "IT",
+        "reporting"
+      ],
+      "levels": [
+        "Freshman",
+        "Sophomore",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [],
+      "gradYears": [
+        2029,
+        2030
+      ]
+    },
+    {
+      "mark": "C",
+      "org": "CrowdStrike",
+      "title": "Customer Success Operations Launch Intern",
+      "type": "Internship",
+      "location": "Sunnyvale, CA",
+      "pay": "Pay unspecified",
+      "due": "",
+      "field": "Business & sales",
+      "details": "Current freshmen or sophomores at accredited four-year universities. Work on customer success processes. Interest in cybersecurity and technical writing helps. Class of 2029 or 2030.",
+      "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Customer-Success-Launch-Intern---Ops--Summer-2027-_R31038",
+      "skills": [
+        "customer success",
+        "technical writing"
+      ],
+      "levels": [
+        "Freshman",
+        "Sophomore",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [],
+      "gradYears": [
+        2029,
+        2030
+      ]
+    },
+    {
+      "mark": "C",
+      "org": "CrowdStrike",
+      "title": "Revenue Operations Launch Intern",
+      "type": "Internship",
+      "location": "Sunnyvale, CA",
+      "pay": "Pay unspecified",
+      "due": "",
+      "field": "Operations & logistics",
+      "details": "Current freshmen or sophomores at accredited four-year universities. Show how you have used AI to streamline work or make decisions. Graduation May 2029 through December 2030.",
+      "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/usa---sunnyvale-ca/rev-ops-launch-intern--summer-2027-_r30625",
+      "skills": [
+        "revenue operations",
+        "AI"
+      ],
+      "levels": [
+        "Freshman",
+        "Sophomore",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [],
+      "gradYears": [
+        2029,
+        2030
+      ]
+    },
+    {
+      "mark": "C",
+      "org": "CrowdStrike",
+      "title": "HR Learning & Development Launch Intern",
+      "type": "Internship",
+      "location": "Sunnyvale, CA",
+      "pay": "Pay unspecified",
+      "due": "",
+      "field": "Human resources & education",
+      "details": "Current freshmen or sophomores at accredited four-year universities. For HR, psychology, communications, education, business or related majors. Full-time weekday commitment.",
+      "url": "https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Sunnyvale-CA/HR-Learning---Development-Launch-Intern--Summer-2027-_R30620",
+      "skills": [
+        "psychology",
+        "education",
+        "human resources"
+      ],
+      "levels": [
+        "Freshman",
+        "Sophomore",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "WMo",
+      "org": "Whitney Museum of American Art",
+      "title": "Summer Museum Internship",
+      "type": "Internship",
+      "location": "New York, NY",
+      "pay": "$6,500",
+      "due": "2027-02-01",
+      "field": "Design & arts",
+      "details": "Nine weeks on site, full time from June 1. Complete at least two years of college before starting. Check department-specific requirements. Recent graduating seniors can apply.",
+      "url": "https://whitney.org/about/careers/internships",
+      "skills": [
+        "museum studies",
+        "art"
+      ],
+      "levels": [
+        "Sophomore",
+        "Junior",
+        "Senior",
+        "Undergraduate",
+        "Recent graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "UDo",
+      "org": "U.S. Department of Energy",
+      "title": "Community College Internships (CCI)",
+      "type": "Internship",
+      "location": "Nationwide",
+      "pay": "Paid",
+      "due": "2027-01-06",
+      "field": "Research",
+      "details": "Community college students work with national laboratory staff on technical projects. Check DOE credit and citizenship rules. Complete the application and references by 5 p.m. Eastern.",
+      "url": "https://science.osti.gov/wdts/cci",
+      "skills": [
+        "STEM",
+        "laboratory"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [
+        "Community college"
+      ]
+    },
+    {
+      "mark": "C",
+      "org": "CrowdStrike",
+      "title": "AI Research Launch Intern",
+      "type": "Internship",
+      "location": "Hybrid · Sunnyvale, CA; Redmond, WA; Austin, TX",
+      "pay": "Pay unspecified",
+      "due": "",
+      "field": "Data & AI",
+      "details": "Current freshmen or sophomores at accredited four-year universities. Research AI and machine learning problems. Graduation May 2029 through December 2030.",
+      "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/AI-Research-Launch-Intern_R30599",
+      "skills": [
+        "machine learning",
+        "AI"
+      ],
+      "levels": [
+        "Freshman",
+        "Sophomore",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [],
+      "gradYears": [
+        2029,
+        2030
+      ]
+    },
+    {
+      "mark": "PP",
+      "org": "PDT Partners",
+      "title": "Systems Engineering Intern",
+      "type": "Internship",
+      "location": "New York, NY",
+      "pay": "Paid · $225,000 salary basis",
+      "due": "",
+      "field": "Computer science & IT",
+      "details": "Technical degree students graduating fall 2027 or later and available for full-time work in 2028. Authorized CPT or OPT applicants welcome. Confirm prorated internship pay.",
+      "url": "https://job-boards.greenhouse.io/pdtpartners/jobs/8083292",
+      "skills": [
+        "systems engineering",
+        "computer engineering"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [
+        "CPT",
+        "OPT"
+      ]
+    },
+    {
+      "mark": "VSI",
+      "org": "Varda Space Industries",
+      "title": "Manufacturing Engineering Intern",
+      "type": "Internship",
+      "location": "El Segundo, CA",
+      "pay": "$33/hr",
+      "due": "",
+      "field": "Engineering",
+      "details": "Engineering or physics bachelor’s students. Review technical and export requirements. Housing stipend for relocating interns and up to $4,000 in eligible relocation support.",
+      "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010166003",
+      "skills": [
+        "manufacturing",
+        "engineering"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing",
+        "Relocation"
+      ]
+    },
+    {
+      "mark": "SK",
+      "org": "Space Kinetic",
+      "title": "Firmware Engineering Development Program",
+      "type": "Program",
+      "location": "El Segundo, CA",
+      "pay": "$30–42/hr",
+      "due": "",
+      "field": "Computer science & IT",
+      "details": "Three-month program for graduates or final-term students in computing, electrical engineering or robotics. Check export eligibility. Possible housing stipend for participants who move.",
+      "url": "https://job-boards.greenhouse.io/spacekinetic/jobs/5482826008",
+      "skills": [
+        "firmware",
+        "robotics"
+      ],
+      "levels": [
+        "Senior",
+        "Recent graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "mark": "VSI",
+      "org": "Varda Space Industries",
+      "title": "Avionics Engineering Intern",
+      "type": "Internship",
+      "location": "El Segundo, CA",
+      "pay": "$33/hr",
+      "due": "",
+      "field": "Engineering",
+      "details": "Electrical engineering or related studies. Check export restrictions. Relocating interns can get housing assistance and eligible relocation support up to $4,000.",
+      "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010158003",
+      "skills": [
+        "avionics",
+        "electrical engineering"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing",
+        "Relocation"
+      ]
+    },
+    {
+      "mark": "O",
+      "org": "OceanX",
+      "title": "Ocean Data Applications Intern",
+      "type": "Internship",
+      "location": "New York, NY",
+      "pay": "$20/hr",
+      "due": "2027-02-01",
+      "field": "Data & AI",
+      "details": "Undergraduates in fields such as computer science, engineering, data science. Check team-specific skills and availability. Employer does not sponsor this position.",
+      "url": "https://job-boards.greenhouse.io/oceanx/jobs/6301906004",
+      "skills": [
+        "computer science",
+        "engineering",
+        "data science"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "O",
+      "org": "OceanX",
+      "title": "Data & AI Intern",
+      "type": "Internship",
+      "location": "New York, NY",
+      "pay": "$20/hr",
+      "due": "2027-02-01",
+      "field": "Data & AI",
+      "details": "Undergraduates in fields such as Python, data science, computer science. Check team-specific skills and availability. Employer does not sponsor this position.",
+      "url": "https://job-boards.greenhouse.io/oceanx/jobs/6301295004",
+      "skills": [
+        "Python",
+        "data science",
+        "computer science"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "O",
+      "org": "OceanX",
+      "title": "Marine Operations Intern",
+      "type": "Internship",
+      "location": "New York, NY",
+      "pay": "$20/hr",
+      "due": "2027-02-01",
+      "field": "Operations & logistics",
+      "details": "Undergraduates in fields such as marine technology, vessel operations. Check team-specific skills and availability. Employer does not sponsor this position.",
+      "url": "https://job-boards.greenhouse.io/oceanx/jobs/6301896004",
+      "skills": [
+        "marine technology",
+        "vessel operations"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "O",
+      "org": "OceanX",
+      "title": "Business Operations Intern",
+      "type": "Internship",
+      "location": "New York, NY",
+      "pay": "$20/hr",
+      "due": "2027-02-01",
+      "field": "Business & sales",
+      "details": "Undergraduates in fields such as finance, management, technology. Check team-specific skills and availability. Employer does not sponsor this position.",
+      "url": "https://job-boards.greenhouse.io/oceanx/jobs/6301919004",
+      "skills": [
+        "finance",
+        "management",
+        "technology"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "CMU",
+      "org": "Carnegie Mellon University",
+      "title": "Human-Computer Interaction REU",
+      "type": "Program",
+      "location": "Pittsburgh, PA",
+      "pay": "Pay unspecified",
+      "due": "2027-01-20",
+      "field": "All majors",
+      "details": "All undergraduate majors and countries welcome. U.S. citizens and residents receive priority. Research beginners can explain what they want to explore. Apply through NSF ETAP by 11:59 p.m. Eastern.",
+      "url": "https://hcii.cmu.edu/summer-research-program/application",
+      "skills": [
+        "design",
+        "human-computer interaction",
+        "research"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [
+        "No prior experience",
+        "No prior internship"
+      ]
+    },
+    {
+      "mark": "UB",
+      "org": "UC Berkeley",
+      "title": "Breakthrough Listen Undergraduate Internship",
+      "type": "Internship",
+      "location": "Berkeley, CA",
+      "pay": "$13,309 + travel",
+      "due": "2027-02-01",
+      "field": "Sciences",
+      "details": "No prior astronomy research needed. Current sophomores through seniors. U.S. citizens, permanent residents and noncitizens already studying at U.S. degree-granting institutions may apply. One PDF with CV, transcript and cover letter, plus a separate academic reference. No visa sponsorship.",
+      "url": "https://seti.berkeley.edu/Internship.html",
+      "skills": [
+        "astronomy",
+        "programming"
+      ],
+      "levels": [
+        "Sophomore",
+        "Junior",
+        "Senior",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [
+        "No prior experience",
+        "No prior internship"
+      ]
+    },
+    {
+      "mark": "GA",
+      "org": "GLC Advisors",
+      "title": "Restructuring Analyst – Class of 2027",
+      "type": "New grad",
+      "location": "Los Angeles, CA",
+      "pay": "Pay unspecified",
+      "due": "",
+      "field": "Finance & accounting",
+      "details": "Undergraduate degree and strong financial modeling skills. Accounting majors welcome. Investment banking experience preferred. Summer start.",
+      "url": "https://job-boards.greenhouse.io/glcadvisors/jobs/5314911007",
+      "skills": [
+        "financial modeling",
+        "accounting"
+      ],
+      "levels": [
+        "Senior",
+        "Recent graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [],
+      "gradYears": [
+        2027
+      ]
+    },
+    {
+      "mark": "FP",
+      "org": "FT Partners",
+      "title": "Strategic Insights Analyst",
+      "type": "New grad",
+      "location": "San Francisco, CA",
+      "pay": "$100,000/year",
+      "due": "",
+      "field": "Finance & accounting",
+      "details": "All degree subjects considered. Bachelor’s or master’s by June 2027, minimum 3.4 GPA and permanent U.S. work authorization. July start.",
+      "url": "https://job-boards.greenhouse.io/financialtechnologypartners/jobs/8687854002",
+      "skills": [
+        "finance",
+        "valuation"
+      ],
+      "levels": [
+        "Senior",
+        "Graduate",
+        "Recent graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [],
+      "minGpa": 3.4
+    },
+    {
+      "mark": "M",
+      "org": "Momentum",
+      "title": "Strategy and Operations Analyst",
+      "type": "New grad",
+      "location": "Dallas, TX",
+      "pay": "Pay unspecified",
+      "due": "",
+      "field": "Business & sales",
+      "details": "Launch graduate program for fall 2026 or spring 2027 bachelor’s or master’s graduates. Business background helpful for project coordination and strategic planning.",
+      "url": "https://job-boards.greenhouse.io/momentumcompany3/jobs/8607054002",
+      "skills": [
+        "strategy",
+        "project management"
+      ],
+      "levels": [
+        "Senior",
+        "Graduate",
+        "Recent graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "2027",
+      "tags": [],
+      "gradYears": [
+        2026,
+        2027
+      ]
+    },
+    {
+      "mark": "M",
+      "org": "Momentum",
+      "title": "Procurement Analyst",
+      "type": "New grad",
+      "location": "Dallas, TX",
+      "pay": "Pay unspecified",
+      "due": "",
+      "field": "Operations & logistics",
+      "details": "Fall 2026 or spring 2027 bachelor’s or master’s graduates in business, finance, economics or related areas. Compare supplier costs and sourcing options.",
+      "url": "https://job-boards.greenhouse.io/momentumcompany3/jobs/8608934002",
+      "skills": [
+        "procurement",
+        "finance"
+      ],
+      "levels": [
+        "Senior",
+        "Graduate",
+        "Recent graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "2027",
+      "tags": [],
+      "gradYears": [
+        2026,
+        2027
+      ]
+    },
+    {
+      "mark": "AIf",
+      "org": "Allen Institute for AI",
+      "title": "Open Ecosystem Research Intern",
+      "type": "Internship",
+      "location": "Seattle, WA",
+      "pay": "$140,000 annualized (PhD)",
+      "due": "2027-01-08",
+      "field": "Data & AI",
+      "details": "Doctoral students in computing or similar fields with machine learning research experience. Visa sponsorship available. Priority application time 11 p.m. Pacific.",
+      "url": "https://job-boards.greenhouse.io/thealleninstitute/jobs/8319350",
+      "skills": [
+        "AI",
+        "machine learning"
+      ],
+      "levels": [
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "2027",
+      "tags": [
+        "Sponsorship"
+      ]
+    },
+    {
+      "mark": "AIf",
+      "org": "Allen Institute for AI",
+      "title": "Robotics Research Intern",
+      "type": "Internship",
+      "location": "Seattle, WA",
+      "pay": "$140,000 annualized (PhD)",
+      "due": "2027-01-08",
+      "field": "Data & AI",
+      "details": "PhD researchers in robotics, machine learning or related areas. International applicants welcome, visa sponsorship available. Apply by 11 p.m. Pacific.",
+      "url": "https://job-boards.greenhouse.io/thealleninstitute/jobs/8293641",
+      "skills": [
+        "AI",
+        "robotics"
+      ],
+      "levels": [
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Spring / Summer 2027",
+      "tags": [
+        "Sponsorship"
+      ]
+    },
+    {
+      "mark": "MS",
+      "org": "Maven Securities",
+      "title": "Graduate Floor Trader",
+      "type": "New grad",
+      "location": "Chicago, IL",
+      "pay": "$150k–190k total compensation",
+      "due": "",
+      "field": "Finance & accounting",
+      "details": "September start in Chicago with an initial five-week training period in London. Review trading and quantitative selection criteria. Confirm immigration support for this specific role.",
+      "url": "https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/8352763",
+      "skills": [
+        "trading",
+        "mathematics"
+      ],
+      "levels": [
+        "Senior",
+        "Recent graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Fall 2027",
+      "tags": []
+    },
+    {
+      "mark": "RUF",
+      "org": "RSM US Foundation",
+      "title": "Power Your Education Scholarship",
+      "type": "Scholarship",
+      "location": "Nationwide",
+      "pay": "$10,000",
+      "due": "2027-02-28",
+      "field": "Business & sales",
+      "details": "Full-time business or technology students in years one through three. Age 18+, GPA 3.3 or higher. Check residency rules. Prepare a transcript and original 30–60 second video about one RSM value. One application can also cover the first-generation award.",
+      "url": "https://www.rsmus.com/careers/starting-your-career/scholarships/power-your-education-scholarship",
+      "skills": [
+        "business",
+        "technology"
+      ],
+      "levels": [
+        "Freshman",
+        "Sophomore",
+        "Junior",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "2027–28",
+      "tags": [],
+      "minGpa": 3.3
+    },
+    {
+      "mark": "ON",
+      "org": "OCA National",
+      "title": "UPS Gold Mountain – Rising Seniors",
+      "type": "Scholarship",
+      "location": "Nationwide",
+      "pay": "$2,500",
+      "due": "2027-01-31",
+      "field": "All majors",
+      "details": "Current first-generation undergraduates entering their final year in fall 2027. Previous Gold Mountain recipients should check exclusions. Apply by 11:59 p.m. Pacific.",
+      "url": "https://www.ocanational.org/gold-mountain-scholarship-for-rising-college-seniors",
+      "skills": [],
+      "levels": [
+        "Junior",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "2027–28",
+      "tags": [
+        "First-generation"
+      ]
+    },
+    {
+      "mark": "ON",
+      "org": "OCA National",
+      "title": "UPS Gold Mountain – High School Seniors",
+      "type": "Scholarship",
+      "location": "Nationwide",
+      "pay": "$2,000",
+      "due": "2027-01-31",
+      "field": "All majors",
+      "details": "First-generation high school seniors entering college in fall 2027. Check identification and tax documentation requirements. Apply by 11:59 p.m. Pacific.",
+      "url": "https://www.ocanational.org/gold-mountain-scholarship-high-school",
+      "skills": [],
+      "levels": [],
+      "added": "2026-12-30",
+      "term": "2027–28",
+      "tags": [
+        "First-generation"
+      ]
+    },
+    {
+      "mark": "ON",
+      "org": "OCA National",
+      "title": "Joe & Loanne Chiu Scholarship",
+      "type": "Scholarship",
+      "location": "Nationwide",
+      "pay": "$5,000",
+      "due": "2027-01-31",
+      "field": "All majors",
+      "details": "First-generation high school seniors beginning undergraduate study in fall 2027. U.S. citizens or permanent residents with 3.8 GPA or above. Apply by 11:59 p.m. Pacific.",
+      "url": "https://www.ocanational.org/joe-and-loanne-chiu-scholastic-scholarship",
+      "skills": [],
+      "levels": [],
+      "added": "2026-12-30",
+      "term": "2027–28",
+      "tags": [
+        "First-generation"
+      ],
+      "minGpa": 3.8
+    },
+    {
+      "mark": "ON",
+      "org": "OCA National",
+      "title": "Joe & Loanne Chiu Vocational Scholarship",
+      "type": "Scholarship",
+      "location": "Nationwide",
+      "pay": "$2,500",
+      "due": "2027-01-31",
+      "field": "All majors",
+      "details": "First-generation students starting a vocational certificate or degree in 2027. U.S. citizen or permanent resident. High school GPA of 2.5 or qualifying alternative documentation. Apply by 11:59 p.m. Pacific.",
+      "url": "https://www.ocanational.org/joe-and-loanne-chiu-vocational-scholarship",
+      "skills": [],
+      "levels": [],
+      "added": "2026-12-30",
+      "term": "2027–28",
+      "tags": [
+        "First-generation"
+      ]
+    },
+    {
+      "mark": "U",
+      "org": "UCLA",
+      "title": "Public Health Scholars Training Program",
+      "type": "Program",
+      "location": "Los Angeles, CA",
+      "pay": "$4,000 + housing",
+      "due": "2027-01-31",
+      "field": "Health & life sciences",
+      "details": "All majors. No previous public health experience required. Includes eligible community college transfers or recent graduates, students with two years at a four-year school and certain recent graduates. Check citizenship or DACA criteria. Includes housing and some meals.",
+      "url": "https://www.uclaphscholars.org/application-details",
+      "skills": [
+        "public health"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Recent graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [
+        "No prior experience",
+        "No prior internship",
+        "Community college",
+        "Housing"
+      ]
+    },
+    {
+      "mark": "CU",
+      "org": "Cornell University",
+      "title": "Nexus Scholars",
+      "type": "Program",
+      "location": "Ithaca, NY",
+      "pay": "Paid",
+      "due": "2027-01-11",
+      "field": "Research",
+      "details": "Cornell Arts and Sciences first-years through juniors in good academic and judicial standing. Work full time in Ithaca. Complete the application by 11:59 p.m. Eastern. Applicants new to research get priority.",
+      "url": "https://as.cornell.edu/research/nexus-scholars",
+      "skills": [
+        "research",
+        "humanities"
+      ],
+      "levels": [
+        "Freshman",
+        "Sophomore",
+        "Junior",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [
+        "No prior internship"
+      ]
+    },
+    {
+      "mark": "UoN",
+      "org": "University of New Hampshire",
+      "title": "Research Experience and Apprenticeship Program",
+      "type": "Program",
+      "location": "Durham / Manchester, NH",
+      "pay": "$4,000 + expenses",
+      "due": "2027-03-03",
+      "field": "Research",
+      "details": "First-year UNH or UNH Manchester bachelor’s students returning full time in fall. Requires a completed fall semester and 3.5 institutional GPA. Project budget up to $600.",
+      "url": "https://www.unh.edu/undergrad-research/programs/research-experience-apprenticeship-program-reap",
+      "skills": [
+        "research"
+      ],
+      "levels": [
+        "Freshman",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [],
+      "minGpa": 3.5
+    },
+    {
+      "mark": "SU",
+      "org": "Stanford University",
+      "title": "Public Service Projects Fellowships",
+      "type": "Fellowship",
+      "location": "Stanford, CA / partner sites",
+      "pay": "$7,500 base",
+      "due": "2027-02-02",
+      "field": "Social impact",
+      "details": "Stanford undergraduates propose a project with a community organization. Confirm a placement with the partner and arrange their questionnaire for the application.",
+      "url": "https://solo.stanford.edu/opportunities/public-service-projects-fellowships-including-donald-kennedy-ahonen-jover-alex-tung-1",
+      "skills": [
+        "public service",
+        "project management"
+      ],
+      "levels": [
+        "Freshman",
+        "Sophomore",
+        "Junior",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "SU",
+      "org": "Stanford University",
+      "title": "Chicanx/Latinx Communities Fellowships",
+      "type": "Fellowship",
+      "location": "Stanford, CA / partner sites",
+      "pay": "$7,500 base",
+      "due": "2027-02-02",
+      "field": "Social impact",
+      "details": "Stanford students arrange service work with a host serving Chicanx or Latinx communities. Secure an offer and request the required partner questionnaire.",
+      "url": "https://solo.stanford.edu/opportunities/chicanxlatinx-communities-fellowships-summer-2027",
+      "skills": [
+        "community outreach"
+      ],
+      "levels": [
+        "Freshman",
+        "Sophomore",
+        "Junior",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "FHC",
+      "org": "Fred Hutch Cancer Center",
+      "title": "Pathways Undergraduate Researchers",
+      "type": "Internship",
+      "location": "Seattle, WA",
+      "pay": "Funding amount pending",
+      "due": "2027-02-08",
+      "field": "Health & life sciences",
+      "details": "High school graduates before their third college year, including two-year students. No research experience required. Science background, age 16 by June 14 and nine weeks in Seattle required. Limited housing help. International students excluded.",
+      "url": "https://www.fredhutch.org/en/education-training/undergraduate-students/pathways-undergraduate-researchers.html",
+      "skills": [
+        "biomedical research"
+      ],
+      "levels": [
+        "Freshman",
+        "Sophomore",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [
+        "No prior experience",
+        "No prior internship",
+        "Community college",
+        "Housing"
+      ]
+    },
+    {
+      "mark": "D",
+      "org": "Datacor",
+      "title": "Technical Internship Program",
+      "type": "Internship",
+      "location": "Remote · US",
+      "pay": "Pay unspecified",
+      "due": "",
+      "field": "Computer science & IT",
+      "details": "Sophomores or juniors now, entering junior or senior year in summer. Minimum 3.0 GPA. Previous internship experience preferred, not mandatory. See the posting for technical tracks.",
+      "url": "https://job-boards.greenhouse.io/datacor/jobs/5242359007",
+      "skills": [
+        "software development"
+      ],
+      "levels": [
+        "Sophomore",
+        "Junior",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [
+        "No prior internship"
+      ],
+      "minGpa": 3
+    },
+    {
+      "mark": "TM",
+      "org": "Tactile Medical",
+      "title": "Integration Engineer Intern",
+      "type": "Internship",
+      "location": "Minneapolis, MN",
+      "pay": "$24/hr",
+      "due": "",
+      "field": "Computer science & IT",
+      "details": "For rising sophomores, juniors or seniors in a bachelor’s program. Relevant areas include computer science, software engineering, information systems. Minimum GPA 3.0. Must be able to work in the U.S. without current or future sponsorship.",
+      "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4547461009",
+      "skills": [
+        "computer science",
+        "software engineering",
+        "information systems"
+      ],
+      "levels": [
+        "Freshman",
+        "Sophomore",
+        "Junior",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [],
+      "minGpa": 3
+    },
+    {
+      "mark": "TM",
+      "org": "Tactile Medical",
+      "title": "Quality Systems Intern",
+      "type": "Internship",
+      "location": "New Brighton, MN",
+      "pay": "$24/hr",
+      "due": "",
+      "field": "Engineering",
+      "details": "For rising sophomores, juniors or seniors in a bachelor’s program. Relevant areas include quality management, supply chain, engineering. Minimum GPA 3.0. Must be able to work in the U.S. without current or future sponsorship.",
+      "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4520756009",
+      "skills": [
+        "quality management",
+        "supply chain",
+        "engineering"
+      ],
+      "levels": [
+        "Freshman",
+        "Sophomore",
+        "Junior",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [],
+      "minGpa": 3
+    },
+    {
+      "mark": "TM",
+      "org": "Tactile Medical",
+      "title": "Digital Firmware Engineer Intern",
+      "type": "Internship",
+      "location": "Minneapolis, MN",
+      "pay": "$24/hr",
+      "due": "",
+      "field": "Engineering",
+      "details": "For rising sophomores, juniors or seniors in a bachelor’s program. Relevant areas include electrical engineering, computer science, firmware. Minimum GPA 3.0. Must be able to work in the U.S. without current or future sponsorship.",
+      "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4533268009",
+      "skills": [
+        "electrical engineering",
+        "computer science",
+        "firmware"
+      ],
+      "levels": [
+        "Freshman",
+        "Sophomore",
+        "Junior",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [],
+      "minGpa": 3
+    },
+    {
+      "mark": "TM",
+      "org": "Tactile Medical",
+      "title": "Business Process Analyst Intern",
+      "type": "Internship",
+      "location": "Minneapolis, MN",
+      "pay": "$24/hr",
+      "due": "",
+      "field": "Business & sales",
+      "details": "For rising sophomores, juniors or seniors in a bachelor’s program. Relevant areas include healthcare management, business, information systems. Minimum GPA 3.0. Must be able to work in the U.S. without current or future sponsorship.",
+      "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4532425009",
+      "skills": [
+        "healthcare management",
+        "business",
+        "information systems"
+      ],
+      "levels": [
+        "Freshman",
+        "Sophomore",
+        "Junior",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [],
+      "minGpa": 3
+    },
+    {
+      "mark": "TM",
+      "org": "Tactile Medical",
+      "title": "Quality Engineer Intern",
+      "type": "Internship",
+      "location": "New Brighton, MN",
+      "pay": "$24/hr",
+      "due": "",
+      "field": "Engineering",
+      "details": "For rising sophomores, juniors or seniors in a bachelor’s program. Relevant areas include engineering, quality assurance. Minimum GPA 3.0. Must be able to work in the U.S. without current or future sponsorship.",
+      "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4522789009",
+      "skills": [
+        "engineering",
+        "quality assurance"
+      ],
+      "levels": [
+        "Freshman",
+        "Sophomore",
+        "Junior",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [],
+      "minGpa": 3
+    },
+    {
+      "mark": "TM",
+      "org": "Tactile Medical",
+      "title": "Supply Chain Intern",
+      "type": "Internship",
+      "location": "New Brighton, MN",
+      "pay": "$24/hr",
+      "due": "",
+      "field": "Operations & logistics",
+      "details": "For rising sophomores, juniors or seniors in a bachelor’s program. Relevant areas include supply chain, logistics. Minimum GPA 3.0. Must be able to work in the U.S. without current or future sponsorship.",
+      "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4523825009",
+      "skills": [
+        "supply chain",
+        "logistics"
+      ],
+      "levels": [
+        "Freshman",
+        "Sophomore",
+        "Junior",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [],
+      "minGpa": 3
+    },
+    {
+      "mark": "TM",
+      "org": "Tactile Medical",
+      "title": "Market Access Intern",
+      "type": "Internship",
+      "location": "Minneapolis, MN",
+      "pay": "$24/hr",
+      "due": "",
+      "field": "Business & sales",
+      "details": "For rising sophomores, juniors or seniors in a bachelor’s program. Relevant areas include marketing, economics, business. Minimum GPA 3.0. Must be able to work in the U.S. without current or future sponsorship.",
+      "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4532968009",
+      "skills": [
+        "marketing",
+        "economics",
+        "business"
+      ],
+      "levels": [
+        "Freshman",
+        "Sophomore",
+        "Junior",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [],
+      "minGpa": 3
+    },
+    {
+      "mark": "DU",
+      "org": "Duke University",
+      "title": "TRI-PATH Research Fellowship",
+      "type": "Fellowship",
+      "location": "Durham, NC",
+      "pay": "$6,200",
+      "due": "",
+      "field": "Research",
+      "details": "Duke rising sophomores and juniors in natural, quantitative or quantitative social sciences returning in fall. Designed for students with under six months of research. Rolling review, apply early. Tuition and fees apply for a required course. Housing is not included.",
+      "url": "https://undergraduateresearch.duke.edu/TRI-Path",
+      "skills": [
+        "research",
+        "social science"
+      ],
+      "levels": [
+        "Freshman",
+        "Sophomore",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [
+        "No prior internship"
+      ]
+    },
+    {
+      "mark": "TM",
+      "org": "Tactile Medical",
+      "title": "Talent Acquisition Intern",
+      "type": "Internship",
+      "location": "Minneapolis, MN",
+      "pay": "$24/hr",
+      "due": "",
+      "field": "Human resources & education",
+      "details": "For rising sophomores, juniors or seniors in a bachelor’s program. Relevant areas include recruiting, psychology, communications. Minimum GPA 3.0. Must be able to work in the U.S. without current or future sponsorship.",
+      "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4526128009",
+      "skills": [
+        "recruiting",
+        "psychology",
+        "communications"
+      ],
+      "levels": [
+        "Freshman",
+        "Sophomore",
+        "Junior",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [],
+      "minGpa": 3
+    },
+    {
+      "mark": "TM",
+      "org": "Tactile Medical",
+      "title": "Product Marketing Intern",
+      "type": "Internship",
+      "location": "Minneapolis, MN",
+      "pay": "$24/hr",
+      "due": "",
+      "field": "Marketing & communications",
+      "details": "For rising sophomores, juniors or seniors in a bachelor’s program. Relevant areas include marketing, entrepreneurship, business. Minimum GPA 3.0. Must be able to work in the U.S. without current or future sponsorship.",
+      "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4539604009",
+      "skills": [
+        "marketing",
+        "entrepreneurship",
+        "business"
+      ],
+      "levels": [
+        "Freshman",
+        "Sophomore",
+        "Junior",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [],
+      "minGpa": 3
+    },
+    {
+      "mark": "TM",
+      "org": "Tactile Medical",
+      "title": "Human Resources Business Partner Intern",
+      "type": "Internship",
+      "location": "Minneapolis, MN",
+      "pay": "$24/hr",
+      "due": "",
+      "field": "Human resources & education",
+      "details": "For rising sophomores, juniors or seniors in a bachelor’s program. Relevant areas include human resources, psychology, communications. Minimum GPA 3.0. Must be able to work in the U.S. without current or future sponsorship.",
+      "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4532981009",
+      "skills": [
+        "human resources",
+        "psychology",
+        "communications"
+      ],
+      "levels": [
+        "Freshman",
+        "Sophomore",
+        "Junior",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [],
+      "minGpa": 3
+    },
+    {
+      "mark": "U",
+      "org": "Unanet",
+      "title": "Talent Development Intern",
+      "type": "Internship",
+      "location": "Remote · US",
+      "pay": "$20/hr",
+      "due": "",
+      "field": "Human resources & education",
+      "details": "Rising juniors and seniors in human resources, talent development or related programs. Confirm full availability from June 7 to August 13.",
+      "url": "https://job-boards.greenhouse.io/unanet/jobs/8236373003",
+      "skills": [
+        "human resources",
+        "training"
+      ],
+      "levels": [
+        "Sophomore",
+        "Junior",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "TM",
+      "org": "Tactile Medical",
+      "title": "Finance Intern",
+      "type": "Internship",
+      "location": "Minneapolis, MN",
+      "pay": "$24/hr",
+      "due": "",
+      "field": "Finance & accounting",
+      "details": "For rising sophomores, juniors or seniors in a bachelor’s program. Relevant areas include finance, accounting. Minimum GPA 3.0. Must be able to work in the U.S. without current or future sponsorship.",
+      "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4526676009",
+      "skills": [
+        "finance",
+        "accounting"
+      ],
+      "levels": [
+        "Freshman",
+        "Sophomore",
+        "Junior",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [],
+      "minGpa": 3
+    },
+    {
+      "mark": "TM",
+      "org": "Tactile Medical",
+      "title": "Accounting Intern",
+      "type": "Internship",
+      "location": "Minneapolis, MN",
+      "pay": "$24/hr",
+      "due": "",
+      "field": "Finance & accounting",
+      "details": "For rising sophomores, juniors or seniors in a bachelor’s program. Relevant areas include accounting, finance. Minimum GPA 3.0. Must be able to work in the U.S. without current or future sponsorship.",
+      "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4528752009",
+      "skills": [
+        "accounting",
+        "finance"
+      ],
+      "levels": [
+        "Freshman",
+        "Sophomore",
+        "Junior",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [],
+      "minGpa": 3
+    },
+    {
+      "mark": "TM",
+      "org": "Tactile Medical",
+      "title": "Payer Relations Intern",
+      "type": "Internship",
+      "location": "Minneapolis, MN",
+      "pay": "$24/hr",
+      "due": "",
+      "field": "Business & sales",
+      "details": "For rising sophomores, juniors or seniors in a bachelor’s program. Relevant areas include economics, marketing, business. Minimum GPA 3.0. Must be able to work in the U.S. without current or future sponsorship.",
+      "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4533061009",
+      "skills": [
+        "economics",
+        "marketing",
+        "business"
+      ],
+      "levels": [
+        "Freshman",
+        "Sophomore",
+        "Junior",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [],
+      "minGpa": 3
+    },
+    {
+      "mark": "TM",
+      "org": "Tactile Medical",
+      "title": "Industrial Engineer Intern",
+      "type": "Internship",
+      "location": "New Brighton, MN",
+      "pay": "$24/hr",
+      "due": "",
+      "field": "Engineering",
+      "details": "For rising sophomores, juniors or seniors in a bachelor’s program. Relevant areas include industrial engineering, manufacturing. Minimum GPA 3.0. Must be able to work in the U.S. without current or future sponsorship.",
+      "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4523831009",
+      "skills": [
+        "industrial engineering",
+        "manufacturing"
+      ],
+      "levels": [
+        "Freshman",
+        "Sophomore",
+        "Junior",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [],
+      "minGpa": 3
+    },
+    {
+      "mark": "TM",
+      "org": "Tactile Medical",
+      "title": "Salesforce Software Engineer Intern",
+      "type": "Internship",
+      "location": "Minneapolis, MN",
+      "pay": "$24/hr",
+      "due": "",
+      "field": "Computer science & IT",
+      "details": "For rising sophomores, juniors or seniors in a bachelor’s program. Relevant areas include computer science, engineering, Salesforce. Minimum GPA 3.0. Must be able to work in the U.S. without current or future sponsorship.",
+      "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4530529009",
+      "skills": [
+        "computer science",
+        "engineering",
+        "Salesforce"
+      ],
+      "levels": [
+        "Freshman",
+        "Sophomore",
+        "Junior",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [],
+      "minGpa": 3
+    },
+    {
+      "mark": "O",
+      "org": "OceanX",
+      "title": "Office of the CEO Intern",
+      "type": "Internship",
+      "location": "New York, NY",
+      "pay": "$20/hr",
+      "due": "2027-02-01",
+      "field": "Law & public policy",
+      "details": "Current students and recent graduates in fields such as public policy, communications, business. Check team-specific skills and availability. Employer does not sponsor this position.",
+      "url": "https://job-boards.greenhouse.io/oceanx/jobs/6301924004",
+      "skills": [
+        "public policy",
+        "communications",
+        "business"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate",
+        "Recent graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "VS",
+      "org": "Veeam Software",
+      "title": "Professional Services Intern",
+      "type": "Internship",
+      "location": "Alpharetta, GA",
+      "pay": "$20–25/hr",
+      "due": "",
+      "field": "Computer science & IT",
+      "details": "For students entering their final year. Help technical services teams work with customers over ten weeks. No prior Veeam product experience required.",
+      "url": "https://job-boards.greenhouse.io/veeamsoftware/jobs/4987734101",
+      "skills": [
+        "technical services",
+        "customer support"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "I",
+      "org": "IMC",
+      "title": "Deep Learning Research Intern",
+      "type": "Internship",
+      "location": "New York, NY",
+      "pay": "Paid · confirm summer rate",
+      "due": "",
+      "field": "Data & AI",
+      "details": "Bachelor’s, master’s or doctoral students in technical fields graduating September 2027 to July 2028. Applied deep learning experience required. Finance experience unnecessary. In-person June 7 start. Employer lists a $300,000 salary basis, not a summer total.",
+      "url": "https://job-boards.greenhouse.io/imc/jobs/4907430101",
+      "skills": [
+        "deep learning",
+        "machine learning"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [],
+      "gradYears": [
+        2027,
+        2028
+      ]
+    },
+    {
+      "mark": "O",
+      "org": "OpenSesame",
+      "title": "Legal Intern",
+      "type": "Internship",
+      "location": "Remote · US",
+      "pay": "$25/hr",
+      "due": "2027-02-14",
+      "field": "Law & public policy",
+      "details": "U.S. students including associate degree candidates and graduates within 12 months. Application asks about JD status, contract law coursework and AI projects. Full time.",
+      "url": "https://job-boards.greenhouse.io/opensesame/jobs/8418253",
+      "skills": [
+        "contract law",
+        "AI"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate",
+        "Recent graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [
+        "Community college"
+      ]
+    },
+    {
+      "mark": "A",
+      "org": "ACLU",
+      "title": "Trone Center for Justice and Equality Legal Intern",
+      "type": "Internship",
+      "location": "Remote / hybrid · Washington, DC",
+      "pay": "Up to $24/hr",
+      "due": "",
+      "field": "Law & public policy",
+      "details": "U.S.-based JD students who will have completed their first year before summer. Outside funding can reduce the stipend. Rolling review. Confirm timing because the published priority date conflicts with the program dates.",
+      "url": "https://job-boards.greenhouse.io/acluinternships/jobs/8932353002",
+      "skills": [
+        "legal research",
+        "civil rights"
+      ],
+      "levels": [
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "CS",
+      "org": "CYLNDR Studios",
+      "title": "Production Coordinator Intern",
+      "type": "Internship",
+      "location": "Hybrid · Durham, NC; New York, NY",
+      "pay": "$18/hr",
+      "due": "2027-01-31",
+      "field": "Media & entertainment",
+      "details": "College or portfolio school students and recent graduates. Class projects and student work accepted as samples. Submit a résumé and relevant production work. In office Tuesday through Thursday.",
+      "url": "https://job-boards.greenhouse.io/cylndrstudios/jobs/8510134",
+      "skills": [
+        "production"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Recent graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [
+        "No prior internship"
+      ]
+    },
+    {
+      "mark": "CS",
+      "org": "CYLNDR Studios",
+      "title": "Junior Developer Intern",
+      "type": "Internship",
+      "location": "Hybrid · Durham, NC; New York, NY",
+      "pay": "$18/hr",
+      "due": "2027-01-31",
+      "field": "Computer science & IT",
+      "details": "College or portfolio school students and recent graduates. Class projects and student work accepted as samples. Submit a résumé and relevant web development work. In office Tuesday through Thursday.",
+      "url": "https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153",
+      "skills": [
+        "web development"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Recent graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [
+        "No prior internship"
+      ]
+    },
+    {
+      "mark": "JM",
+      "org": "Jomboy Media",
+      "title": "Content Production Intern",
+      "type": "Internship",
+      "location": "New York, NY",
+      "pay": "Unpaid · school credit",
+      "due": "",
+      "field": "Media & entertainment",
+      "details": "Sports media production training for enrolled students eligible to earn school credit. Prepare examples of editing work.",
+      "url": "https://job-boards.greenhouse.io/jomboymedia/jobs/4478128009",
+      "skills": [
+        "video editing",
+        "sports media"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "FC",
+      "org": "Fanatics Collectibles",
+      "title": "Manufacturing Planning and Analytics Intern",
+      "type": "Internship",
+      "location": "Sunnyvale, TX",
+      "pay": "Pay unspecified",
+      "due": "",
+      "field": "Operations & logistics",
+      "details": "Rising sophomores and above in industrial engineering, supply chain, business or operations. Five days on site from June 7 to August 13. This site is in Texas.",
+      "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507789009",
+      "skills": [
+        "manufacturing",
+        "supply chain"
+      ],
+      "levels": [
+        "Freshman",
+        "Sophomore",
+        "Junior",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "TB",
+      "org": "Trove Brands",
+      "title": "Legal Intern",
+      "type": "Internship",
+      "location": "Lehi, UT",
+      "pay": "Pay unspecified",
+      "due": "",
+      "field": "Law & public policy",
+      "details": "For students in law school or actively pursuing law school admission. Undergraduates on that path and first-year law students welcome.",
+      "url": "https://job-boards.greenhouse.io/trovebrands/jobs/4515508009",
+      "skills": [
+        "law",
+        "legal research"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "BR",
+      "org": "BioMed Realty",
+      "title": "Marketing Communications Intern",
+      "type": "Internship",
+      "location": "San Diego, CA",
+      "pay": "$21–30/hr",
+      "due": "2027-01-08",
+      "field": "Marketing & communications",
+      "details": "Rising juniors, rising seniors or first-year graduate students in communications, marketing or related majors. Undergraduates earn $21–25 per hour, graduate students $26–30.",
+      "url": "https://job-boards.greenhouse.io/biomedrealty/jobs/4734857006",
+      "skills": [
+        "communications",
+        "marketing"
+      ],
+      "levels": [
+        "Sophomore",
+        "Junior",
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "UoP",
+      "org": "University of Pennsylvania",
+      "title": "Summer Undergraduate Internship Program",
+      "type": "Internship",
+      "location": "Philadelphia, PA",
+      "pay": "$5,500 + housing",
+      "due": "2027-02-01",
+      "field": "Health & life sciences",
+      "details": "No research experience needed. Must be a U.S. citizen or permanent resident enrolled at a four-year college next fall. Preference for students completing sophomore or junior year. First-generation applicants encouraged.",
+      "url": "https://www.med.upenn.edu/research-trainee-affairs/suip/",
+      "skills": [
+        "biomedical research"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [
+        "No prior experience",
+        "No prior internship",
+        "Housing",
+        "First-generation"
+      ]
+    },
+    {
+      "mark": "UoG",
+      "org": "University of Georgia",
+      "title": "Nanotechnology and Biomedicine REU",
+      "type": "Program",
+      "location": "Athens, GA",
+      "pay": "$7,000 + housing",
+      "due": "2027-02-14",
+      "field": "Engineering",
+      "details": "Apply through NSF ETAP. Research beginners and community college students welcome. Must be a U.S. citizen or permanent resident remaining an undergraduate in fall 2027. Travel allowance included.",
+      "url": "https://reu.engr.uga.edu/faq/",
+      "skills": [
+        "nanotechnology",
+        "biomedicine"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [
+        "No prior experience",
+        "No prior internship",
+        "Community college",
+        "Housing"
+      ]
+    },
+    {
+      "mark": "HC",
+      "org": "Harvard College",
+      "title": "Summer Humanities and Arts Research Program",
+      "type": "Fellowship",
+      "location": "Cambridge, MA",
+      "pay": "$3,000 + room and meals",
+      "due": "2027-02-01",
+      "field": "Design & arts",
+      "details": "Continuing Harvard College students in good standing. Priority to students new to Summer Research Village. Arrange an evaluator and submit by noon Eastern.",
+      "url": "https://uraf.harvard.edu/sharp",
+      "skills": [
+        "humanities",
+        "arts"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "mark": "NE",
+      "org": "NSF EARTH",
+      "title": "FROST Sustainable Technologies REU",
+      "type": "Program",
+      "location": "Notre Dame, IN",
+      "pay": "$6,000 + housing",
+      "due": "2027-03-15",
+      "field": "Engineering",
+      "details": "Hosted by Notre Dame. No research background required. Open to first-years and associate degree students. Must retain undergraduate status through summer. U.S. citizens or permanent residents. Travel assistance up to $600.",
+      "url": "https://erc-earth.ku.edu/frost-reu-fostering-research-opportunities-sustainable-technologies",
+      "skills": [
+        "sustainability",
+        "research"
+      ],
+      "levels": [
+        "Freshman",
+        "Sophomore",
+        "Junior",
+        "Senior",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [
+        "No prior experience",
+        "No prior internship",
+        "Housing",
+        "Community college"
+      ]
+    },
+    {
+      "mark": "DPS",
+      "org": "Danforth Plant Science Center",
+      "title": "Plant Science REU",
+      "type": "Program",
+      "location": "St. Louis, MO",
+      "pay": "$7,000 + allowances",
+      "due": "2027-03-03",
+      "field": "Sciences",
+      "details": "Associate or bachelor’s students with related coursework. No research experience required. U.S. citizenship or permanent residency required for funding. Housing priority for nonlocal students. $500 travel and $1,400 living allowance.",
+      "url": "https://www.danforthcenter.org/our-work/education-outreach/undergraduate-program/internship-program/",
+      "skills": [
+        "plant science",
+        "biology"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [
+        "No prior experience",
+        "No prior internship",
+        "Community college",
+        "Housing"
+      ]
+    },
+    {
+      "mark": "JDC",
+      "org": "Joslin Diabetes Center",
+      "title": "Diabetes Research Student Internship",
+      "type": "Internship",
+      "location": "Boston, MA",
+      "pay": "$4,000 undergraduate stipend",
+      "due": "2027-01-30",
+      "field": "Health & life sciences",
+      "details": "Eight weeks of biomedical research. Four undergraduate places. Stipend requires U.S. citizenship or permanent residency and at least one quarter of study in good standing. No travel or housing assistance.",
+      "url": "https://joslin.org/education-training/internships",
+      "skills": [
+        "diabetes",
+        "biomedical research"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "SS",
+      "org": "Senra Systems",
+      "title": "Apprentice Harnessing Technician",
+      "type": "Apprenticeship",
+      "location": "Cypress, CA",
+      "pay": "$23.50/hr",
+      "due": "",
+      "field": "Engineering",
+      "details": "Wire harness training provided. High school credential and a year in manufacturing or customer service, or a qualifying technical associate degree. Requires fast-paced work experience. Check export rules and start date.",
+      "url": "https://job-boards.greenhouse.io/senrasystems/jobs/4741338008",
+      "skills": [
+        "manufacturing",
+        "wiring"
+      ],
+      "levels": [],
+      "added": "2026-12-30",
+      "term": "Start date unspecified",
+      "tags": []
+    },
+    {
+      "mark": "CU",
+      "org": "Columbia University",
+      "title": "Materials Research REU",
+      "type": "Program",
+      "location": "New York, NY",
+      "pay": "Approx. $6,000 + housing",
+      "due": "2027-02-12",
+      "field": "Sciences",
+      "details": "Rising sophomores through seniors. No research experience needed. U.S. citizens or permanent residents. Include transcripts, résumé, personal statement and at least one reference letter. Program dates tentative.",
+      "url": "https://mrsec.columbia.edu/content/research-experiences-undergraduates-reu",
+      "skills": [
+        "materials science",
+        "research"
+      ],
+      "levels": [
+        "Freshman",
+        "Sophomore",
+        "Junior",
+        "Undergraduate"
+      ],
+      "added": "2026-12-30",
+      "term": "Summer 2027",
+      "tags": [
+        "No prior experience",
+        "No prior internship",
+        "Housing"
+      ]
+    },
+    {
+      "mark": "PCF",
+      "org": "Peninsula College Fund",
+      "title": "College Scholarship and Support Program",
+      "type": "Scholarship",
+      "location": "San Mateo / Santa Clara counties, CA",
+      "pay": "Scholarship · amount unspecified",
+      "due": "2027-02-07",
+      "field": "All majors",
+      "details": "First-generation graduating high school seniors in either county with financial need and at least a 3.0 unweighted GPA. Four-year enrollment or limited community college transfer pathway.",
+      "url": "https://www.peninsulacollegefund.org/students/become-a-scholar/",
+      "skills": [],
+      "levels": [],
+      "added": "2026-12-30",
+      "term": "Fall 2027",
+      "tags": [
+        "First-generation",
+        "Community college"
+      ],
+      "minGpa": 3
+    },
+    {
       "mark": "FC",
       "org": "Fanatics Collectibles",
       "title": "Intern - Accounting & Finance Automation Intern",
@@ -198,7 +2917,7 @@
       "pay": "$27/hr",
       "due": "",
       "field": "Finance & accounting",
-      "details": "Study level mentioned by the employer: Undergraduate.",
+      "details": "Study level mentioned by the employer: Undergraduate. Rising sophomores and above may apply.",
       "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4515586009",
       "skills": [
         "Python",
@@ -208,10 +2927,14 @@
         "finance"
       ],
       "levels": [
+        "Freshman",
+        "Sophomore",
+        "Junior",
         "Undergraduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": []
     },
     {
       "mark": "R",
@@ -292,7 +3015,7 @@
       "pay": "$24 - $40/hr",
       "due": "",
       "field": "Marketing & communications",
-      "details": "Study level mentioned by the employer: Senior, Undergraduate, Graduate.",
+      "details": "Study level mentioned by the employer: Senior, Undergraduate, Graduate. Campus organization or freelance marketing work can count.",
       "url": "https://job-boards.greenhouse.io/andurilindustries/jobs/5261731007",
       "skills": [
         "journalism",
@@ -306,7 +3029,10 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": [
+        "No prior internship"
+      ]
     },
     {
       "mark": "O",
@@ -473,7 +3199,7 @@
       "pay": "$27/hr",
       "due": "",
       "field": "Finance & accounting",
-      "details": "Study level mentioned by the employer: Undergraduate. Graduation date in 2028.",
+      "details": "Study level mentioned by the employer: Undergraduate. Graduation date in 2028. Relevant modeling or analytics coursework can count.",
       "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507802009",
       "skills": [
         "Python",
@@ -488,7 +3214,10 @@
         "Undergraduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": [
+        "No prior internship"
+      ]
     },
     {
       "mark": "G",
@@ -857,7 +3586,7 @@
       "pay": "$30 - $45/hr",
       "due": "",
       "field": "Engineering",
-      "details": "Study level mentioned by the employer: Undergraduate, Graduate.",
+      "details": "Study level mentioned by the employer: Undergraduate, Graduate. Project team or lab leadership can substitute for an internship.",
       "url": "https://job-boards.greenhouse.io/andurilindustries/jobs/5153187007",
       "skills": [
         "CAD",
@@ -870,7 +3599,10 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": [
+        "No prior internship"
+      ]
     },
     {
       "mark": "PE",
@@ -902,7 +3634,7 @@
       "pay": "$30–$40/hr",
       "due": "",
       "field": "Construction & architecture",
-      "details": "Study level mentioned by the employer: Undergraduate, Graduate.",
+      "details": "Study level mentioned by the employer: Undergraduate, Graduate. Includes a monthly housing stipend.",
       "url": "https://job-boards.greenhouse.io/generalmatter/jobs/5377122008",
       "skills": [
         "civil engineering"
@@ -912,7 +3644,10 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": [
+        "Housing"
+      ]
     },
     {
       "mark": "S",
@@ -923,7 +3658,7 @@
       "pay": "From $28/hr",
       "due": "",
       "field": "Engineering",
-      "details": "Study level mentioned by the employer: Freshman, Sophomore, Junior, Senior, Undergraduate, Graduate.",
+      "details": "Study level mentioned by the employer: Freshman, Sophomore, Junior, Senior, Undergraduate, Graduate. Relocation stipend may be available depending on eligibility.",
       "url": "https://job-boards.greenhouse.io/spacex/jobs/8636144002",
       "skills": [
         "communications",
@@ -939,7 +3674,10 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": [
+        "Relocation"
+      ]
     },
     {
       "mark": "KP",
@@ -995,7 +3733,7 @@
       "pay": "$28–$40/hr",
       "due": "",
       "field": "Construction & architecture",
-      "details": "Study level mentioned by the employer: Junior, Senior, Recent graduate.",
+      "details": "Study level mentioned by the employer: Junior, Senior, Recent graduate. Includes a monthly housing stipend.",
       "url": "https://job-boards.greenhouse.io/generalmatter/jobs/5377117008",
       "skills": [
         "Python"
@@ -1006,7 +3744,10 @@
         "Recent graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": [
+        "Housing"
+      ]
     },
     {
       "mark": "A",
@@ -1386,14 +4127,17 @@
       "pay": "$28–$36/hr",
       "due": "",
       "field": "Health & life sciences",
-      "details": "Study level mentioned by the employer: Undergraduate.",
+      "details": "Study level mentioned by the employer: Undergraduate. Includes a monthly housing stipend.",
       "url": "https://job-boards.greenhouse.io/generalmatter/jobs/5376633008",
       "skills": [],
       "levels": [
         "Undergraduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": [
+        "Housing"
+      ]
     },
     {
       "mark": "LA",
@@ -1629,7 +4373,7 @@
       "pay": "$37 - $40/hr",
       "due": "",
       "field": "Operations & logistics",
-      "details": "Study level mentioned by the employer: Undergraduate, Graduate.",
+      "details": "Study level mentioned by the employer: Undergraduate, Graduate. Supply chain or manufacturing projects count toward experience.",
       "url": "https://job-boards.greenhouse.io/divergent/jobs/5393546008",
       "skills": [
         "Excel",
@@ -1642,7 +4386,10 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": [
+        "No prior internship"
+      ]
     },
     {
       "mark": "RL",
@@ -1699,14 +4446,17 @@
       "pay": "$53 - $57/hr",
       "due": "",
       "field": "Operations & logistics",
-      "details": "Check the employer’s posting for student eligibility and application materials.",
+      "details": "Check the employer’s posting for student eligibility and application materials. Relevant hardware lab or research experience can count.",
       "url": "https://job-boards.greenhouse.io/lightmatter/jobs/5475089008",
       "skills": [
         "research"
       ],
       "levels": [],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": [
+        "No prior internship"
+      ]
     },
     {
       "mark": "VS",
@@ -1717,7 +4467,7 @@
       "pay": "$33/hr",
       "due": "",
       "field": "Operations & logistics",
-      "details": "Study level mentioned by the employer: Undergraduate, Graduate.",
+      "details": "Study level mentioned by the employer: Undergraduate, Graduate. Housing stipend available to relocating interns.",
       "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8222826003",
       "skills": [
         "Python",
@@ -1733,7 +4483,10 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": [
+        "Housing"
+      ]
     },
     {
       "mark": "BT",
@@ -1744,7 +4497,7 @@
       "pay": "$22 - $32/hr",
       "due": "",
       "field": "Operations & logistics",
-      "details": "Check the employer’s posting for student eligibility and application materials.",
+      "details": "Check the employer’s posting for student eligibility and application materials. Engineering projects can count instead of an internship.",
       "url": "https://job-boards.greenhouse.io/summer2027/jobs/4399968009",
       "skills": [
         "Excel",
@@ -1757,7 +4510,10 @@
       ],
       "levels": [],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": [
+        "No prior internship"
+      ]
     },
     {
       "mark": "PF",
@@ -1768,7 +4524,7 @@
       "pay": "$30 - $48/hr",
       "due": "",
       "field": "Operations & logistics",
-      "details": "Check the employer’s posting for student eligibility and application materials.",
+      "details": "Check the employer’s posting for student eligibility and application materials. Substantial project work can count toward the six months requested.",
       "url": "https://job-boards.greenhouse.io/pacificfusion/jobs/4517332009",
       "skills": [
         "Excel",
@@ -1776,7 +4532,10 @@
       ],
       "levels": [],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": [
+        "No prior internship"
+      ]
     },
     {
       "mark": "D",
@@ -1915,7 +4674,7 @@
       "pay": "$27/hr",
       "due": "",
       "field": "Human resources & education",
-      "details": "Study level mentioned by the employer: Undergraduate, Graduate.",
+      "details": "Study level mentioned by the employer: Undergraduate, Graduate. Coursework or personal data projects can demonstrate experience.",
       "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4505998009",
       "skills": [
         "Python",
@@ -1930,7 +4689,10 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": [
+        "No prior internship"
+      ]
     },
     {
       "mark": "LE",
@@ -2035,7 +4797,7 @@
       "pay": "$28–$36/hr",
       "due": "",
       "field": "Business & sales",
-      "details": "Study level mentioned by the employer: Undergraduate, Graduate.",
+      "details": "Study level mentioned by the employer: Undergraduate, Graduate. Includes a monthly housing stipend. Relevant commercial or legal coursework can count.",
       "url": "https://job-boards.greenhouse.io/generalmatter/jobs/5377119008",
       "skills": [
         "economics",
@@ -2047,7 +4809,11 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": [
+        "Housing",
+        "No prior internship"
+      ]
     },
     {
       "mark": "NL",
@@ -2149,7 +4915,7 @@
       "pay": "$55/hr",
       "due": "",
       "field": "Computer science & IT",
-      "details": "Check the employer’s posting for student eligibility and application materials.",
+      "details": "Check the employer’s posting for student eligibility and application materials. Includes housing support and travel reimbursement.",
       "url": "https://job-boards.greenhouse.io/figma/jobs/6143238004",
       "skills": [
         "Python",
@@ -2158,7 +4924,10 @@
       ],
       "levels": [],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": [
+        "Housing"
+      ]
     },
     {
       "mark": "S",
@@ -2169,7 +4938,7 @@
       "pay": "From $30/hr",
       "due": "",
       "field": "Computer science & IT",
-      "details": "Study level mentioned by the employer: Freshman, Sophomore, Junior, Senior, Undergraduate, Graduate.",
+      "details": "Study level mentioned by the employer: Freshman, Sophomore, Junior, Senior, Undergraduate, Graduate. Relocation stipend may be available depending on eligibility.",
       "url": "https://job-boards.greenhouse.io/spacex/jobs/8621757002",
       "skills": [
         "Python",
@@ -2186,7 +4955,10 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": [
+        "Relocation"
+      ]
     },
     {
       "mark": "A",
@@ -2262,7 +5034,7 @@
       "pay": "$57 - $67/hr",
       "due": "",
       "field": "Computer science & IT",
-      "details": "Study level mentioned by the employer: Graduate.",
+      "details": "Study level mentioned by the employer: Graduate. Related research or lab work can count.",
       "url": "https://job-boards.greenhouse.io/lightmatter/jobs/5468924008",
       "skills": [
         "Python",
@@ -2273,7 +5045,10 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": [
+        "No prior internship"
+      ]
     },
     {
       "mark": "FC",
@@ -2671,7 +5446,7 @@
       "pay": "$33/hr",
       "due": "",
       "field": "Computer science & IT",
-      "details": "Study level mentioned by the employer: Undergraduate, Graduate.",
+      "details": "Study level mentioned by the employer: Undergraduate, Graduate. Housing stipend available to relocating interns.",
       "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8005821003",
       "skills": [
         "Python",
@@ -2683,7 +5458,10 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": [
+        "Housing"
+      ]
     },
     {
       "mark": "GM",
@@ -2694,7 +5472,7 @@
       "pay": "$32–$46/hr",
       "due": "",
       "field": "Computer science & IT",
-      "details": "Study level mentioned by the employer: Undergraduate, Graduate.",
+      "details": "Study level mentioned by the employer: Undergraduate, Graduate. Includes a monthly housing stipend.",
       "url": "https://job-boards.greenhouse.io/generalmatter/jobs/5448019008",
       "skills": [
         "Python",
@@ -2707,7 +5485,10 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": [
+        "Housing"
+      ]
     },
     {
       "mark": "R",
@@ -2718,7 +5499,7 @@
       "pay": "$45/hr",
       "due": "",
       "field": "Computer science & IT",
-      "details": "Study level mentioned by the employer: Graduate. Graduation date in spring 2027.",
+      "details": "Study level mentioned by the employer: Graduate. Graduation date in spring 2027. Coursework or personal projects can demonstrate the skills.",
       "url": "https://job-boards.greenhouse.io/robinhood/jobs/8383312",
       "skills": [
         "Python",
@@ -2729,7 +5510,10 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": [
+        "No prior internship"
+      ]
     },
     {
       "mark": "H",
@@ -2913,7 +5697,7 @@
       "pay": "See posting",
       "due": "",
       "field": "Engineering",
-      "details": "Study level mentioned by the employer: Undergraduate, Graduate.",
+      "details": "Study level mentioned by the employer: Undergraduate, Graduate. Industrial engineering research or projects can count.",
       "url": "https://job-boards.greenhouse.io/muonspace/jobs/5256284007",
       "skills": [
         "Python",
@@ -2929,7 +5713,10 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": [
+        "No prior internship"
+      ]
     },
     {
       "mark": "AD",
@@ -2964,7 +5751,7 @@
       "pay": "From $24.50/hr",
       "due": "",
       "field": "Operations & logistics",
-      "details": "Study level mentioned by the employer: Freshman, Sophomore, Junior, Senior, Undergraduate, Graduate.",
+      "details": "Study level mentioned by the employer: Freshman, Sophomore, Junior, Senior, Undergraduate, Graduate. Relocation stipend may be available depending on eligibility.",
       "url": "https://job-boards.greenhouse.io/spacex/jobs/8621771002",
       "skills": [
         "data analysis",
@@ -2981,7 +5768,10 @@
         "Graduate"
       ],
       "added": "2026-12-30",
-      "term": "Summer 2027"
+      "term": "Summer 2027",
+      "tags": [
+        "Relocation"
+      ]
     },
     {
       "mark": "AS",
