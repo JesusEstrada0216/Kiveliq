@@ -89,7 +89,7 @@ function init(board){
  x.search=norm([x.title,x.org,x.field,x.location,x.term,x.type,x.details,...(x.skills||[]),...lvl,...loc,...Object.keys(states).filter(c=>loc.includes(states[c]))].join(' '))
  return x})
  let newCount=items.filter(x=>x.fresh).length
- $('#status').innerHTML='<b>'+(seen?newCount+' new since your last visit':items.length+' opportunities')+'</b><span>·</span>'+new Set(items.map(x=>x.org)).size+' organizations<span>·</span>Reviewed '+date(board.checked)+'<span>·</span><span class="light">Daily scan at 7 AM PT</span>'
+ $('#status').innerHTML='<b>'+(seen?newCount+' new since your last visit':items.length+' opportunities')+'</b><span>·</span>'+new Set(items.map(x=>x.org)).size+' organizations<span>·</span>Reviewed '+date(board.checked)+'<span>·</span><span class="light">Hourly scans</span>'
  write('launchSeen',items.map(x=>x.url))
  clear=button('Reset',reset);clear.className='reset';bar.append(clear)
  for(let k of ['Type','Location','Date added','Start term','Company','Class year','Major / field','Pay']){
