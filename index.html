@@ -1,15 +1,286 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#0e0e11"><title>LaunchPath • Student opportunities</title>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LaunchPath — Free student opportunities</title>
+<meta name="description" content="Browse internships, scholarships and early careers across the US. Match your skills, save opportunities and track deadlines for free.">
 <style>
-*{box-sizing:border-box}body{margin:0;background:#0e0e11;color:#faf9ff;font:16px/1.45 system-ui,sans-serif;--purple:#af9aff;--border:#333339;--muted:#b4b3bf;color-scheme:dark}nav,main{width:min(1190px,92%);margin:auto}nav,.flex,.row,.tools,.bar,.search,.chips,.meta,button,.brand{display:flex;align-items:center;gap:10px}nav,.bar{justify-content:space-between}nav{height:76px;border-bottom:1px solid #27272e}.brand{font-size:23px;letter-spacing:-1px;font-weight:790}.brand svg{width:33px;height:33px}button,input,select{font:inherit;color:inherit;background:transparent;border:0}button,select{cursor:pointer;font-size:14px}button{padding:10px 15px;justify-content:center;border-radius:30px;background:#1d1d22;border:1px solid #3e3d46;white-space:nowrap}button:hover,.row:hover{border-color:#9483db}button[aria-pressed=true],.selected{border-color:#836afa;background:#28223e}button[aria-pressed=true] svg{fill:#bbaaff}button svg,svg{width:18px;height:18px;flex-shrink:0}button:focus-visible,a:focus-visible,select:focus-visible{outline:2px solid var(--purple)}h1{font-size:clamp(30px,3.8vw,46px);letter-spacing:-1.8px;margin:31px 0 4px;line-height:1.2}#status{display:flex;align-items:center;flex-wrap:wrap;gap:6px 12px;color:var(--muted);font-size:15px}#status b{color:white}#status:before{content:'';width:9px;height:9px;border-radius:50%;background:#60d698;box-shadow:0 0 0 4px #60d69819}#status span{color:#888794}#status .light{color:#d5c8ff}.rule{height:3px;border-radius:4px;background:linear-gradient(90deg,#784dff 0%,#9a80ff 18%,#d9cdff 26%,#24242b 26%);margin:24px 0 20px}.search{background:#1c1c20;border:1px solid #393940;border-radius:18px;padding:0 21px;gap:14px;box-shadow:0 10px 28px #0003}.search:focus-within{border-color:#9984ff}.search svg{width:23px;height:23px;color:#acabb6}.search input{font-size:18px;width:100%;height:67px;outline:none}.search input::placeholder{color:#cbc9d3}.tools{position:relative;flex-wrap:wrap;margin:20px 0;gap:10px}.tools button{gap:9px;font-size:15px}.tools .count{border-radius:50%;background:#7655f5;color:white;width:26px;height:26px;display:grid;place-items:center;font-size:14px}.tools .reset{padding:6px 11px;background:transparent;color:var(--purple);border-color:transparent}.tools .reset:disabled{color:#aaa}.tools button svg{width:15px}.popover{position:absolute;top:100%;left:0;z-index:3;background:#212127;border:1px solid #464550;border-radius:17px;padding:13px;width:min(330px,100%);box-shadow:0 16px 45px #0009}.popover input[type=search]{width:100%;padding:10px;background:#121216;border-radius:9px}.options{max-height:min(280px,40vh);overflow:auto;margin:8px 0}.options label{display:flex;gap:9px;padding:9px;font-size:15px;align-items:center;border-radius:9px;cursor:pointer}.options label:hover{background:#33323c}.options small{margin-left:auto;color:#b8b6c4}.options input{accent-color:#9472ff;width:17px;height:17px}.solid{background:#7451ef;color:white;border:0}.bar h2{font-size:23px;letter-spacing:-.7px}.bar select{padding:8px;color:#dedbe9;max-width:45%}option{background:#212127}#summary,footer,.sub{color:var(--muted);font-size:14px}.row{background:#19191e;border-radius:16px;border:1px solid #303036;gap:18px;padding:21px 23px;margin-bottom:12px;cursor:pointer}.mark{flex:none;width:58px;height:58px;border-radius:16px;display:grid;place-items:center;font-weight:780;letter-spacing:-.4px;font-size:17px}.info{flex:1;min-width:0}.info button{display:block;white-space:normal;background:none;text-align:left;border:0;font-weight:680;letter-spacing:-.45px;font-size:20px;padding:4px 0 8px;line-height:1.25}.info button:hover{color:#c6b9ff}.meta{color:#b9b8c5;font-size:14px;flex-wrap:wrap;gap:6px 15px}.meta span{display:flex;align-items:center;gap:6px}.meta svg{width:16px;height:16px}.right{text-align:right;font-size:14px;color:#c9c7d0}.tag{font-size:13px;background:#292442;color:#c6b8ff;border-radius:8px;padding:5px 10px;display:inline-block;margin-bottom:8px}.Scholarship{background:#18372f;color:#83ebbd}.Program{color:#9bd6ff;background:#1a3044}.Apprenticeship{background:#422d21;color:#ffc590}.save{padding:11px;background:transparent}.urgent{color:#ffbc84}.new{font-size:11px;color:#64e2aa;font-weight:bold;margin-left:9px}.chips{flex-wrap:wrap;gap:6px}.chips span{background:#292931;border-radius:8px;font-size:13px;color:#dad7eb;padding:5px 10px}dialog{background:#1a1a20;color:white;border:1px solid #444350;border-radius:22px;padding:26px;width:min(550px,94%)}dialog::backdrop{background:#000a}dialog h2{line-height:1.2;letter-spacing:-1px;margin:9px 0}dialog p{color:#d2d1dc}dialog a{display:inline-block;text-decoration:none;padding:12px 20px;border-radius:30px;font-weight:bold;margin-top:20px}#close{float:right;padding:7px 13px}footer{padding:30px 0 55px}#more{margin:22px auto}.empty{text-align:center;padding:45px 15px;background:#19191e;border-radius:18px}.empty button{margin:16px auto}#book b{color:#d1c5ff}[hidden]{display:none!important}
-@media(max-width:700px){nav{height:63px}.brand{font-size:20px}h1{margin-top:23px}#status{font-size:13px;gap:5px 9px}.search{padding:0 12px;gap:8px}.search input{height:54px;font-size:16px;min-width:0}.tools{gap:7px;margin:13px 0}.tools button{padding:8px 11px;font-size:13px;gap:5px}.tools .reset{padding:3px}.row{padding:15px;position:relative;align-items:start;gap:12px;flex-wrap:wrap}.info{flex:1 1 68%;padding-right:22px}.info button{font-size:17px}.mark{width:41px;height:41px;font-size:12px;border-radius:11px}.save{position:absolute;right:10px;top:13px;padding:8px}.right{margin-left:53px;text-align:left;font-size:12px}.right div{display:inline}.tag{margin:0 9px 0 0;font-size:12px}.meta,.sub{font-size:13px}.bar h2{font-size:18px}.bar select{font-size:13px}.rule{margin:16px 0}.bar{gap:4px}nav button{padding:8px 11px}}
+*{box-sizing:border-box}body{margin:0;color:#201d3c;background:#f9f8f5;font:15px/1.5 "Segoe UI",Arial,sans-serif;--ink:#201d3c;--violet:#5941ce;--line:#e4e2e9;--soft:#efecff;--dim:#666477}button,input,select,textarea{font:inherit;color:inherit}button,a,input,select,textarea{border-radius:11px}button,a{cursor:pointer;text-decoration:none;font-weight:600}button{border:1px solid transparent;background:none;padding:9px 13px;line-height:1.35}a{color:var(--violet)}button:hover,a:hover,button.on{color:var(--violet);background:var(--soft)}button:disabled{opacity:.5;cursor:default}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #957bff;outline-offset:2px}header{background:white;border-bottom:1px solid var(--line)}.wrap{width:min(1190px,92%);margin:auto}.row,nav,.logo,button,.primary,.search,.filters,.tabs,.meta,.head,.pair{display:flex;align-items:center;gap:9px}.head{min-height:76px;justify-content:space-between;gap:18px}.row,.filters,.tabs,.meta{flex-wrap:wrap}.logo{font-size:24px;font-weight:800;letter-spacing:-1.15px;padding:0}.logo:hover{background:none;color:inherit}.logo svg{width:37px;height:37px}.ico{width:19px;height:19px;flex:none}nav{gap:4px}nav button,.head .row button{font-size:14px;white-space:nowrap}.outline,select,input,textarea{border:1px solid #dbd9e3;background:white;padding:10px 12px}.primary{background:var(--violet);color:white;padding:11px 17px;justify-content:center}.primary:hover{background:#422ba9;color:white}.push{margin-left:auto}
+.hero{position:relative;background:linear-gradient(110deg,#eeebff 25%,#f8e3e9 76%,#ffdec9);border-radius:25px;margin:28px auto 0;isolation:isolate;overflow:hidden;padding:44px 4% 80px}.art{position:absolute;right:0;bottom:0;width:66%;height:100%;z-index:-1}.eyebrow,.smallcap{text-transform:uppercase;font-weight:750;letter-spacing:1.5px;font-size:11px;color:#5341b8}.eyebrow{display:flex;align-items:center;gap:9px}.dot{width:8px;height:8px;display:inline-block;border-radius:50%;background:#138568;box-shadow:0 0 0 4px #16866918}h1,h2,h3,p{margin:0}h1{font-size:clamp(40px,4.5vw,68px);letter-spacing:-.063em;line-height:1.1;margin:13px 0 10px}em{font:italic 1.06em Georgia,serif;color:#5941ce;letter-spacing:-.055em}.hero p{font-size:17px;color:#514c69;max-width:49%}.search{position:relative;margin:-37px 4% 25px;background:white;border-radius:17px;padding:10px 12px 10px 22px;box-shadow:0 8px 28px #27195614,0 2px 4px #27195608;border:1px solid #e9e6f0}.search input{font-size:17px;padding-left:5px;flex:1;min-width:0;border:0}.search .ico{width:23px;height:23px}.search button{min-height:48px}.search .primary{padding-inline:26px}.filters{margin:18px 0}.filters button,.pill{border-radius:30px;background:white;border:1px solid #dedce5;font-size:14px;padding:9px 14px}.filters button:hover,.filters button.on,.pill.on{background:var(--soft);border-color:#9e8af4;color:#5138b8}.filters .ico{width:16px;height:16px}.tabs{margin:28px 0 18px;justify-content:space-between}.tabs select,.seg button{font-size:14px}.seg{display:flex;background:#edecef;padding:4px;border-radius:13px}.seg .on{background:white;box-shadow:0 1px 5px #3823651a}.tabs h2{font-size:26px;letter-spacing:-1px}.muted,small{color:var(--dim)}small{font-size:13px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card,.box{background:white;border:1px solid var(--line);border-radius:19px;padding:21px;min-width:0}.card{display:flex;flex-direction:column;gap:13px;transition:box-shadow .2s,border-color .2s}.card:hover{box-shadow:0 6px 20px #2216360c;border-color:#bdb3ec}.mark{width:43px;height:43px;flex:none;display:grid;place-items:center;border-radius:13px;font-size:16px;letter-spacing:-.6px;font-weight:800}.org{font-size:14px;font-weight:650;line-height:1.3}.org small{display:block;font-weight:400;margin-top:4px}.save{padding:8px;align-self:flex-start}.title{padding:0;text-align:left;letter-spacing:-.5px;line-height:1.24;font-size:20px;font-weight:700;overflow-wrap:anywhere}.title:hover{background:none}.meta{font-size:14px;color:#5e5a71;gap:7px 16px}.meta span{display:flex;align-items:center;gap:6px}.meta .ico{width:16px}.tag{display:inline-block;border-radius:7px;font-size:12px;background:#f4f3f7;padding:4px 9px;font-weight:600;color:#605b71}.purple{background:#efebff;color:#5b40bb}.green{background:#e1f6ec;color:#17604e}.orange{color:#91441c;background:#fff0df}.bottom{border-top:1px solid #eeedf1;padding-top:13px;margin-top:auto;justify-content:space-between}.bottom button{padding:3px;color:var(--violet);font-size:14px}.list{grid-template-columns:1fr}.list .card{display:grid;grid-template-columns:1fr 1.2fr 1fr 1fr;align-items:center}.list .bottom{display:none}.page{padding-top:32px}.page h1{font-size:40px}.page p,.box p,dialog p{margin:10px 0}.box{margin:16px 0}.stats{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin:28px 0}.stats button{display:grid;text-align:left;background:#eeebfc;gap:5px;padding:18px;font-size:13px}.stats strong{font-size:26px}.stats button:hover{background:#e4defc}footer{padding:32px 0;border-top:1px solid var(--line);margin-top:38px}footer p{font-size:14px;color:var(--dim)}dialog{width:min(600px,94%);border:none;border-radius:21px;color:inherit;padding:26px;max-height:88dvh;box-shadow:0 25px 85px #21163340}dialog::backdrop{background:#201d3c80;backdrop-filter:blur(3px)}dialog h2{letter-spacing:-.6px;line-height:1.2;font-size:24px}dialog .top{justify-content:space-between;flex-wrap:nowrap;margin-bottom:15px}dialog .top button{padding:6px}label{font-size:14px;font-weight:600;display:block;margin:12px 0}label input:not([type=checkbox]),label select,textarea{width:100%;display:block;margin-top:5px;font-weight:400}input[type=checkbox]{accent-color:var(--violet);width:17px;height:17px;vertical-align:middle}textarea{resize:vertical}.options{max-height:45vh;overflow:auto}.options label{padding:8px;margin:0}.options label:hover{background:#f5f3ff}.two{display:grid;grid-template-columns:1fr 1fr;gap:0 15px}.actions{margin-top:17px;gap:10px}.calendar,.map{display:grid;gap:5px;grid-template-columns:repeat(7,1fr);margin:15px 0}.calendar button{display:block;text-align:left;min-height:75px;background:#f6f4fb;padding:10px}.calendar .on,.map .on{background:#503abd;color:white}.map{grid-template-columns:repeat(12,1fr)}.map button{display:block;padding:8px 0;background:#eeedf3;font-size:13px;border-radius:9px}.map strong,.calendar b{display:block}.map strong{font-size:18px}.map button:hover{box-shadow:0 0 0 2px #5b40bb}.map .active{background:#ffd4bb;color:#522919}.map .hot{background:#ffae85;color:#582805}#toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#201d3c;color:white;border-radius:12px;padding:12px 18px;z-index:10;width:max-content;max-width:90%}details{margin:18px 0}summary{cursor:pointer;font-weight:bold}.center{margin:25px auto}.wide{grid-column:1/-1}[hidden]{display:none!important}
+@media(max-width:1050px){.head{flex-wrap:wrap;padding:13px 0;gap:10px}nav{order:3;width:100%;overflow:auto}.grid:not(.list){grid-template-columns:repeat(2,1fr)}.list .card{grid-template-columns:1fr 1fr}.stats{grid-template-columns:repeat(3,1fr)}.art{width:61%}.hero p{max-width:50%}}
+@media(max-width:700px){.wrap{width:93%}.hero{margin-top:12px;padding:25px 20px 145px;border-radius:18px}.art{width:100%;height:55%}.hero p{max-width:100%;font-size:15px}.hero h1{font-size:clamp(31px,8.6vw,47px)}.search{margin:-28px 3% 16px;padding:6px 8px 6px 11px;gap:4px}.search input{font-size:16px;width:100px;padding:8px 2px}.search .primary{padding:10px;min-height:40px;font-size:14px}.search .ico{width:18px}.logo{font-size:21px}.logo svg{width:31px}.head .row button{padding:8px}.head .row span,.hideSmall{display:none}.head .row{gap:3px}nav button{padding:8px 10px}.filters{gap:6px;margin:14px 0}.filters button{font-size:13px;padding:8px 10px}.tabs{margin:18px 0 14px}.tabs h2{font-size:22px}.tabs select{max-width:145px}.grid:not(.list),.two,.list .card{grid-template-columns:1fr}.list .card{gap:8px;padding:15px}.list .tags{display:none}.stats{grid-template-columns:1fr 1fr}.box,dialog{padding:16px}.map{gap:2px}.map button{font-size:10px;border-radius:5px}.map strong{font-size:12px}.calendar{gap:3px}.calendar button{padding:4px;font-size:13px;min-height:55px}.page h1{font-size:32px}.pair{gap:5px}.eyebrow{font-size:10px}}
+.statlink{padding:0;color:var(--violet);font-size:13px}.stats h2{grid-column:1/-1}.search #lens{display:flex}.hero p{max-width:46%}.org{overflow-wrap:anywhere}#modal{overflow-wrap:anywhere}.map .on{background:#503abd;color:white}@media(max-width:700px){.hero p{max-width:100%}.tabs .pair{flex-wrap:wrap}.head{gap:6px}.tabs select{max-width:132px}.hero h1{letter-spacing:-.058em}.stats button{padding:12px}}
 </style></head><body>
-<nav><div class="brand"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="18" fill="#815fff"/><path d="M5 26L17 7l5 8-7 11zm13 0 6-9 7 9" fill="white"/></svg>LaunchPath</div><button id="book">Saved</button></nav>
-<main><h1>Student opportunities</h1><div id="status">Loading opportunities…</div><div class="rule"></div>
-<label class="search"><svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M17 10a7 7 0 1 1-14 0a7 7 0 1 1 14 0M15 15L22 22"/></svg><input type="search" id="q" aria-label="Search roles, skills or companies" placeholder="Search roles, skills or companies" autocomplete="off"></label>
-<div class="tools"><div class="popover" hidden></div></div>
-<div class="bar"><h2 aria-live="polite">Opportunities</h2><select id="sort" aria-label="Sort opportunities"><option>Featured</option><option>Deadline soonest</option><option>Recently added</option><option>Company A–Z</option></select></div>
-<div id="summary"></div><div id="results"></div><button id="more" hidden></button>
-<footer>Free to browse. Saved roles stay in this browser. Confirm eligibility and deadlines on the official listing. Times and dates on LaunchPath use Pacific time unless specified.</footer></main>
-<dialog><button id="close" aria-label="Close">✕</button><section></section></dialog>
-<script src="search.js"></script></body></html>
+<header><div class="wrap head"><button class="logo" data-a="home"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="13" fill="#5941ce"/><path fill="#fff" d="M5 19 34 6 22 34l-4-11 10-11-13 9Z"/><path fill="#ffb087" d="m16 25 1 8-6-4Z"/></svg>LaunchPath</button><nav id="nav"></nav><div class="row" id="tools"></div></div></header>
+<main class="wrap">
+<section id="intro"><div class="hero">
+<svg class="art" viewBox="0 0 760 300" preserveAspectRatio="none" aria-hidden="true">
+<defs><linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ff9d67"/><stop offset="1" stop-color="#ffdaa2"/></linearGradient><linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".35" stop-color="white"/></linearGradient><mask id="edge"><rect width="760" height="300" fill="url(#fade)"/></mask>
+<g id="fir"><path d="M0 0l-10 24h5l-10 19h8l-13 24h17v12h6V67h17L7 43h8L5 24h5Z"/></g></defs>
+<g mask="url(#edge)">
+<circle cx="544" cy="135" r="85" fill="url(#sun)"/>
+<path fill="#fff8ef" d="M270 89q8-11 24-10 13-34 42-14 15-5 23 9 22-1 32 15ZM584 74q8-10 27-10 23-37 53-7 26-4 40 17ZM399 123q6-7 22-7 10-19 31-3 23 0 30 10Z"/>
+<path fill="#c3b0eb" d="M0 200 145 143 202 159 322 110 388 163 423 145 482 167 570 125 625 149 707 105 760 129V300H0Z"/>
+<path fill="#9282d5" d="M0 228 198 176 267 192 383 129 444 171 482 158 545 193 628 136 664 150 760 88V300H0Z"/>
+<path fill="#7060bb" d="M0 260 247 207 325 175 405 203Q515 229 641 151L760 121V300H0Z"/>
+<path fill="#413883" d="M0 300Q123 196 223 208T420 233Q525 217 592 182L658 172 760 132V300Z"/>
+<path fill="#2a265e" d="M151 300Q319 201 442 226T760 160V300Z"/>
+<path fill="#ffb78c" d="M265 300Q281 253 454 241T530 220Q477 205 634 174Q497 209 548 214Q702 236 481 256Q344 267 365 300Z"/>
+<path d="M634 176V105" stroke="#302361" stroke-width="3"/><path d="M636 106q16-10 38-2l-8 10 12 9q-17-6-42 4" fill="#fa6545"/>
+<g fill="#272258" id="trees"></g>
+<path d="M93 166Q213 77 271 134T329 169C363 116 274 122 309 163S416 143 472 67" fill="none" stroke="#5640aa" stroke-width="2.4" stroke-dasharray="6 7" stroke-linecap="round"/>
+<g transform="translate(456 24) rotate(-8 40 35)"><path fill="#5941ce" d="M0 28 87 0 46 68 34 42Z"/><path fill="#302466" d="m34 42 53-42-58 35-4 21Z"/><path fill="#fff" d="M0 28 87 0 29 35Z"/><path fill="#b59aff" d="m25 56 9-14 5 10Z"/></g>
+<path d="M389 35v14m-7-7h14m158-21v14m-7-7h14M224 91v12m-6-6h12" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+<path d="M682 39q9-3 14 5 4-10 16-10M707 56q6-3 11 3 2-7 10-7" stroke="#4d407e" fill="none" stroke-width="2.5"/>
+</g></svg>
+<div class="eyebrow"><i class="dot"></i> Free for every student</div>
+<h1>Find your <em>next move.</em></h1><p>Internships, scholarships and first jobs across every major. No paywall, no sign-up.</p></div>
+<form class="search" id="search"><span id="lens"></span><input id="q" type="search" aria-label="Search roles, skills, companies or cities" placeholder="Search roles, skills, companies or cities"><button class="primary">Search</button></form>
+<div id="updates"></div><div id="filters" class="filters"></div></section>
+<div id="page"></div><div id="results"></div><div id="stats" class="stats"></div>
+<footer><div class="row"><b>LaunchPath</b><small id="review"></small><button class="push" data-a="submit">Submit an opportunity ↗</button></div><p>Opportunity shouldn’t come with a price tag. Built for students, free to explore.</p><small>Personal tools use this browser only. Check deadlines and eligibility on the official listing. Dates on this board use Pacific time.</small></footer></main>
+<dialog id="modal"></dialog><div role="status" hidden id="toast"></div>
+<script>
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'","&#39;")
+const icon=(d,fill=false)=>'<svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" fill="'+(fill?'currentColor':'none')+'"><path d="'+d+'"/></svg>'
+
+const states={AL:'Alabama',AK:'Alaska',AZ:'Arizona',AR:'Arkansas',CA:'California',CO:'Colorado',CT:'Connecticut',DE:'Delaware',DC:'Washington DC',FL:'Florida',GA:'Georgia',HI:'Hawaii',ID:'Idaho',IL:'Illinois',IN:'Indiana',IA:'Iowa',KS:'Kansas',KY:'Kentucky',LA:'Louisiana',ME:'Maine',MD:'Maryland',MA:'Massachusetts',MI:'Michigan',MN:'Minnesota',MS:'Mississippi',MO:'Missouri',MT:'Montana',NE:'Nebraska',NV:'Nevada',NH:'New Hampshire',NJ:'New Jersey',NM:'New Mexico',NY:'New York',NC:'North Carolina',ND:'North Dakota',OH:'Ohio',OK:'Oklahoma',OR:'Oregon',PA:'Pennsylvania',RI:'Rhode Island',SC:'South Carolina',SD:'South Dakota',TN:'Tennessee',TX:'Texas',UT:'Utah',VT:'Vermont',VA:'Virginia',WA:'Washington',WV:'West Virginia',WI:'Wisconsin',WY:'Wyoming'}
+function locations(s){
+ s=s.replace(/Washington,? D\.C\.|Washington, District of Columbia/g,'Washington, DC')
+ const found=Object.entries(states).filter(([abbr,name])=>new RegExp('\\b'+abbr+'\\b').test(s)||s.includes(', '+name+';')||s.endsWith(', '+name)||s===name).map(x=>x[1])
+ if(/remote/i.test(s))found.push('Remote')
+ if(/hybrid/i.test(s))found.push('Hybrid')
+ return found.length?found:['Nationwide / multiple sites']
+}
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9+#]+/g,' ').trim()
+
+const $=s=>document.querySelector(s),html=(s,v)=>$(s).innerHTML=v
+const paths={Explore:'M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M8 16l2-6 6-2-2 6Z',Map:'M2 6l7-3 6 3 7-3v15l-7 3-6-3-7 3ZM9 3v15m6-12v15',Tracker:'M9 5H4v16h16V5h-5M9 3h6v4H9Zm-1 11 3 3 5-6',Calendar:'M3 5h18v16H3Zm0 5h18M8 3v4m8-4v4',Resources:'M3 4q5-2 9 1 4-3 9-1v16q-4-2-9 1-4-3-9-1ZM12 5v16',Alerts:'M4 17h16l-2-4V9a6 6 0 0 0-12 0v4Zm6 3q2 3 4 0',Profile:'M16 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M4 21a8 7 0 1 1 16 0',search:'M18 10A8 8 0 1 1 2 10a8 8 0 1 1 16 0m-2 6 6 6',save:'M6 3H18V21L12 17L6 21Z',down:'M5 9l7 7 7-7',pin:'M12 22Q-2 8 8 3Q12 1 16 3ZM15 10a3 3 0 1 1-6 0a3 3 0 1 1 6 0',cash:'M2 5H22V19H2ZM15 12a3 3 0 1 1-6 0a3 3 0 1 1 6 0',close:'M6 6l12 12M6 18 18 6',grid:'M3 3h7v7H3Zm11 0h7v7h-7ZM3 14h7v7H3Zm11 0h7v7h-7Z',list:'M3 5h18M3 12h18M3 19h18',filter:'M3 7h4m4 0h10M3 17h10m4 0h4M7 5h4v4H7Zm6 10h4v4h-4Z',arrow:'M4 12h16m-6-6 6 6-6 6'}
+const I=(k,b)=>icon(paths[k],b),B=(a,label,c='',attr='')=>'<button type="button" data-a="'+esc(a)+'" class="'+c+'" '+attr+'>'+label+'</button>',tag=(s,c='')=>'<span class="tag '+c+'">'+esc(s)+'</span>',opt=(arr,v)=>arr.map(x=>'<option '+(x===v?'selected':'')+'>'+esc(x)+'</option>').join(''),link=(url,t,c='')=>'<a class="'+c+'" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(t)+' ↗</a>'
+html('#trees',[[185,180,.8],[215,167,1],[244,190,.62],[261,172,.92],[297,204,.45],[338,189,.6],[354,199,.4],[386,191,.48],[677,136,.7],[699,109,1.1],[721,129,.9],[748,65,1.7],[652,169,.44],[619,197,.45],[710,151,1.5],[163,204,.65]].map(([x,y,k])=>'<use href="#fir" transform="translate('+x+' '+y+') scale('+k+')"/>').join(''))
+html('#lens',I('search'))
+let timer
+function toast(t){clearTimeout(timer);$('#toast').textContent=t;$('#toast').hidden=false;timer=setTimeout(()=>$('#toast').hidden=true,4200)}
+const read=k=>{try{return JSON.parse(localStorage.getItem(k))}catch{return null}},write=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{toast('Browser storage unavailable. Changes last only for this visit.')}},day=()=>new Date().toLocaleDateString('sv-SE',{timeZone:'America/Los_Angeles'}),fmt=d=>new Date(d+'T12:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}),age=d=>d?(Date.parse(day())-Date.parse(d))/86400000:Infinity,uniq=a=>[...new Set(a.filter(Boolean))].sort(),words=(s,t)=>norm(s).split(' ').every(w=>norm(t).includes(w)),split=v=>String(v||'').split(/[,;\n]/).map(x=>x.trim()).filter(Boolean)
+let data=[],all=[],profile=read('lpProfile')||{},track=read('lpTrack')||{},alerts=read('lpAlerts')||[],inbox=read('lpInbox')||[],view='Explore',layout='grid',sort='Featured',limit=18,sel={},options={},stage='All',month=day().slice(0,7),selected='',curr='',checked='',loading=true
+const q=$('#q'),modal=$('#modal'),stages=['Saved','Applied','Interviewing','Accepted','Rejected'],classes=['Freshman','Sophomore','Junior','Senior','Undergraduate','Graduate','Recent graduate'],fields=['Type','Location','Major / field','Class year','Start term','Pay','Company','Date added','Benefits','Access','Posted'],extras=['No GPA listed','First-generation','Community college','No prior experience','No prior internship','Housing','Relocation','CPT','OPT','Sponsorship'],filters=()=>Object.values(sel).flat().length
+function decorate(x){
+ if(x.minGpa==null&&/3\.0 GPA|GPA of 3\.0 or higher/.test(x.details)&&!/preferred/i.test(x.details))x.minGpa=3
+ if(x.minGpa==null&&/need a 2\.5 GPA/.test(x.details))x.minGpa=2.5
+ const tags=[...(x.tags||[])],levels=x.levels||[],num=x.pay.match(/\$([\d.]+)/),rate=num&&/hour|\/hr/i.test(x.pay)?Number(num[1]):0
+ if(!/gpa|grade point/i.test(x.details)&&x.minGpa==null)tags.push('No GPA listed')
+ if(levels.includes('Freshman'))tags.push('Freshman friendly')
+ if(/paid|\$/i.test(x.pay)&&!/unpaid/i.test(x.pay))tags.push('Paid or funded')
+ if(x.type==='Scholarship'||x.type==='Fellowship'||x.type==='Apprenticeship'||x.type==='Program'||x.type==='New grad')tags.push(x.type)
+ if(x.field==='Research'||/\bresearch\b/i.test(x.title))tags.push('Research')
+ const days=age(x.added),until=-age(x.due),since=(Date.now()-Date.parse(x.postedAt))/36e5
+ if(until>=0&&until<=7)tags.push('Closing in 7 days')
+ const f=[[x.type],locations(x.location),[x.field],levels.length?levels:['Unspecified'],[x.term],tags.filter(t=>t==='Paid or funded').concat([15,20,25,30,40,50].filter(r=>rate>=r).map(r=>'$'+r+'+/hr')),[x.org],['Today','Last 7 days','Last 30 days'].filter((v,i)=>days>=0&&days<[1,7,30][i]),tags.filter(t=>['Housing','Relocation'].includes(t)),tags.filter(t=>extras.includes(t)&&!['Housing','Relocation'].includes(t)),since>=0&&since<24?['Last 24 hours']:[],tags]
+ return {...x,f,rate,tags,search:norm([x.org,x.title,x.details,x.location,x.term,x.field,x.type,...x.skills||[],...f.flat()].join(' '))}
+}
+function setup(){
+ data=data.filter(x=>!x.archived).map(decorate);all=data.filter(x=>!x.due||age(x.due)<=0)
+ options=fields.map((_,i)=>uniq(all.flatMap(x=>x.f[i])))
+ options[0]=uniq([...options[0],'Fellowship','New grad']);options[7]=['Today','Last 7 days','Last 30 days'];options[8]=['Housing','Relocation'];options[9]=extras.filter(x=>!options[8].includes(x));options[10]=['Last 24 hours']
+}
+function match(x){
+ let yes=[],check=[],score=0,p=profile
+ const has=t=>(' '+x.search+' ').includes(' '+norm(t)+' ')
+ if(p.major){if(has(p.major)||x.field==='All majors'||p.major.toLowerCase().includes(x.field.toLowerCase())||norm(p.major).split(' ').some(w=>w.length>3&&norm(x.field).split(' ').includes(w))){yes.push('Field overlap: '+x.field);score+=3}else check.push('Check accepted majors')}
+ if(p.year){if(x.levels?.includes(p.year)){yes.push(p.year+' listed');score+=3}else if(classes.slice(0,4).includes(p.year)&&x.levels?.includes('Undergraduate')){yes.push('Undergraduate listed');check.push('Confirm class year');score++}else check.push('Confirm class year')}
+ if(p.gpa){if(x.minGpa!=null){if(+p.gpa>=x.minGpa){yes.push('Meets '+x.minGpa+' GPA minimum');score+=2}else{check.push('Below '+x.minGpa+' GPA minimum');score-=10}}else check.push('Check GPA rules')}
+ if(p.grad){if(x.gradYears?.length){if(x.gradYears.map(String).includes(p.grad)){yes.push('Graduation year listed');score+=2}else{check.push('Graduation year outside listed range');score-=8}}else check.push('Confirm graduation window')}
+ let hit=split(p.skills).filter(t=>norm(t)&&has(t)),missing=(x.skills||[]).filter(t=>!split(p.skills).some(s=>norm(s)===norm(t)))
+ if(hit.length){yes.push('Keywords in common: '+hit.join(', '));score+=Math.min(5,hit.length)}
+ return {score,yes,check,missing}
+}
+function passes(x,s=sel,query=q.value){return words(query,x.search)&&Object.entries(s).every(([i,values])=>!values.length||values.some(t=>x.f[i]?.includes(t)))}
+function filtered(){
+ let list=all.filter(x=>passes(x))
+ if(sort==='Best match')list.sort((a,b)=>match(b).score-match(a).score)
+ if(sort==='Recently added')list.sort((a,b)=>b.added.localeCompare(a.added))
+ if(sort==='Deadline soonest')list.sort((a,b)=>(a.due||'z').localeCompare(b.due||'z'))
+ if(sort==='Highest hourly pay')list.sort((a,b)=>b.rate-a.rate)
+ if(sort==='Company A–Z')list.sort((a,b)=>a.org.localeCompare(b.org))
+ return list
+}
+function save(){write('lpTrack',track);write('launchSaved',Object.keys(track))}
+function change(x,status){if(status)track[x.url]={...track[x.url],status,item:x};else delete track[x.url];save();render()}
+function card(x){let j=data.indexOf(x),t=track[x.url],h=(x.org.charCodeAt(0)*47+x.org.length*43)%360,m=match(x),due=x.due?'Due '+fmt(x.due):'Deadline unlisted'
+return '<article class="card"><div class="pair"><span class="mark" style="background:hsl('+h+' 72% 92%);color:hsl('+h+' 50% 30%)">'+esc(x.mark.slice(0,4))+'</span><div class="org">'+esc(x.org)+'<small>'+esc(x.field)+'</small></div>'+B('save:'+j,I('save',!!t),'save push '+(t?'on':''),'aria-label="'+esc((t?'Manage ':'Save ')+x.title)+'" aria-pressed="'+!!t+'"')+'</div>'+B('detail:'+j,esc(x.title.replace(/Intern Intern$/,'Intern').replace(/^Intern - (.* Intern)$/,'$1')),'title')+'<div class="meta"><span>'+I('pin')+esc(x.location)+'</span><span>'+I('cash')+esc(x.pay)+'</span></div><div class="row tags">'+tag(x.type,'purple')+tag(x.term)+(t?tag(t.status,'green'):'')+(x.tags.includes('Freshman friendly')?tag('Freshman friendly','green'):'')+(x.f[10].length?tag('Posted within 24h','orange'):'')+(m.score>0?tag(m.yes.length+' profile overlaps','green'):'')+'</div><div class="row bottom"><small>'+esc(due)+'</small>'+B('detail:'+j,'View details '+I('arrow'))+'</div></article>'}
+function cards(list,empty='Try a different keyword or clear a filter.'){return '<div class="grid '+layout+'">'+(list.slice(0,limit).map(card).join('')||'<div class="box wide"><h3>No matching opportunities</h3><p>'+esc(empty)+'</p>'+B('reset','Clear filters','outline')+'</div>')+'</div>'+(list.length>limit?B('more','Show more ('+(list.length-limit)+' left)','outline center'):'')}
+function controls(){
+ const f=(i)=>B('filter:'+i,esc(sel[i]?.length?sel[i][0]+(sel[i].length>1?' +'+(sel[i].length-1):''):fields[i])+I('down'),sel[i]?.length?'on':'')
+ html('#filters',[0,1,2,3,4,5].map(f).join('')+B('morefilters',I('filter')+'All filters'+(filters()?' · '+filters():''),filters()?'on':'')+B('alerts',I('Alerts')+'Save search','push')+(filters()||q.value?B('reset','Reset '+I('close')):'')+Object.keys(sel).filter(k=>k>=6).flatMap(k=>sel[k].map((v,i)=>B('drop:'+k+':'+i,esc(v)+I('close'),'on'))).join(''))
+}
+function render(){
+ let explore=['Explore','Map','Calendar'].includes(view)
+ $('#intro').hidden=!explore;$('.hero').hidden=view!=='Explore';$('#search').style.margin=view==='Explore'?'':'20px 0';controls()
+ html('#nav',['Explore','Map','Tracker','Calendar','Resources'].map(v=>B('nav:'+v,I(v)+v,view===v?'on':'')).join(''))
+ html('#tools',B('alerts',I('Alerts')+'<span>Alerts</span>'+(inbox.length?' '+inbox.length:''),'outline','aria-label="Alerts"')+B('profile',I('Profile')+'<span>My profile</span>','primary','aria-label="My profile"'))
+ html('#review',checked?'Reviewed '+fmt(checked)+' · Hourly scans':'')
+ html('#updates','<div class="row">'+(inbox.length?B('alerts',I('Alerts')+inbox.length+' new matches','on'):'')+'</div>')
+ html('#page','');html('#results','');html('#stats','')
+ if(loading){html('#results','Loading opportunities…');return}
+ let list=filtered()
+ if(view==='Tracker')return tracker()
+ if(view==='Resources')return resources()
+ if(view==='Map')mapView(list)
+ if(view==='Calendar')list=calendar(list)
+ let name=view==='Explore'?'Opportunities':view==='Map'?'Map results':selected?fmt(selected):'Deadlines this month'
+ html('#results','<div class="tabs"><div><h2 aria-live="polite">'+esc(name)+' <span class="muted">('+list.length+')</span></h2>'+(view==='Explore'?B('stats',uniq(all.map(x=>x.org)).length+' organizations · View stats ↓','statlink'):'')+'</div><div class="pair"><select aria-label="Sort opportunities" id="sort">'+opt(['Featured','Recently added','Deadline soonest','Highest hourly pay','Best match','Company A–Z'],sort)+'</select><div class="seg">'+['grid','list'].map(t=>B('layout:'+t,I(t),layout===t?'on':'','aria-label="'+t+' view"')).join('')+'</div></div></div>'+cards(list,view==='Calendar'?'Only listings with known deadlines appear here. Try another month.':undefined))
+ if(view==='Explore'){
+ const nums=[all.length,all.filter(x=>x.added===day()).length,uniq(all.map(x=>x.org)).length,all.filter(x=>x.f[1].includes('Remote')).length,all.filter(x=>x.tags.includes('Freshman friendly')).length,all.filter(x=>x.tags.includes('Closing in 7 days')).length]
+ html('#stats','<h2 class="wide">Across LaunchPath</h2>'+['Active listings','Added today','Organizations','Remote options','Freshman friendly','Closing in 7 days'].map((s,i)=>B('stat:'+i,'<strong>'+nums[i]+'</strong>'+s)).join(''))
+ }}
+function openBox(title,body){modal.innerHTML='<div class="row top"><h2 id="heading">'+esc(title)+'</h2>'+B('close',I('close'),'','aria-label="Close"')+'</div>'+body;modal.setAttribute('aria-labelledby','heading');if(!modal.open)modal.showModal();modal.scrollTop=0}
+const tips={3:'Specific class years require explicit evidence. Try Undergraduate for more options.',5:'Hourly filters use the bottom of a listed pay range.',7:'When LaunchPath added a role, regardless of the employer’s posting date.',8:'Only explicitly offered benefits are tagged. Check amounts and conditions with the employer.',9:'No GPA listed means our summary lacks a minimum. Confirm eligibility and work authorization with the employer.',10:'Only employer timestamps verified to the hour count. Most listings have no posting time.'}
+function filter(i){
+ openBox(fields[i],'<p class="muted">'+(tips[i]||'Choose one or more. Results update as you select.')+'</p>'+(options[i].length>8?'<input type="search" id="find" placeholder="Find an option" aria-label="Find an option">':'')+'<div class="options">'+options[i].map((t,n)=>'<label><input type="checkbox" data-filter="'+i+'" value="'+esc(t)+'" '+(sel[i]?.includes(t)?'checked':'')+'> '+esc(t)+' ('+all.filter(x=>x.f[i].includes(t)).length+')</label>').join('')+'</div><div class="row actions">'+B('clear:'+i,'Clear')+B('morefilters','All filters','outline')+B('close','Done','primary push')+'</div>')
+}
+function moreFilters(){openBox('All filters','<div class="row">'+fields.map((t,i)=>B('filter:'+i,t+(sel[i]?.length?' · '+sel[i].length:'')+I('down'),sel[i]?.length?'on':'outline')).join('')+'</div><p><b>Quick picks</b></p><div class="row">'+['Freshman friendly','No prior experience','First-generation','Community college','Research','Closing in 7 days','Paid or funded'].map((s,i)=>B('quick:'+i,s,sel[11]?.includes(s)?'on':'outline')).join('')+'</div><div class="row actions">'+B('reset','Clear all')+B('close','Show results','primary push')+'</div>')}
+function mapView(list){
+ const grid=['. . . . . . . . . . . ME','WA ID MT ND MN WI . MI . VT NH .','OR NV WY SD IA IL IN OH PA NY MA RI','CA UT CO NE MO KY WV VA MD NJ CT .','. AZ NM KS AR TN NC SC DC DE . .','. . . OK LA MS AL GA . . . .','AK HI . TX . . . . FL . . .']
+ html('#page','<div class="box"><h2>Explore the U.S.</h2><p class="muted">Pick a state to filter. Counts ignore location selections. Multi-state listings appear in each relevant state.</p><div class="map">'+grid.join(' ').split(' ').map(k=>{
+ if(k==='.')return '<span></span>'
+ const name=states[k],n=all.filter(x=>passes(x,{...sel,1:[]})&&x.f[1].includes(name)).length
+ return B('state:'+k,k+'<strong>'+n+'</strong>',sel[1]?.includes(name)?'on':n>9?'hot':n?'active':'','aria-label="'+name+' '+n+'" title="'+name+'"')
+ }).join('')+'</div><div class="row">'+B('clearMap','All locations','outline')+['Remote','Nationwide / multiple sites'].map((t,i)=>B('region:'+i,t,sel[1]?.includes(t)?'on':'outline')).join('')+'</div></div>')
+}
+function calendar(list){
+ const start=new Date(month+'-01T12:00:00'),last=new Date(start.getFullYear(),start.getMonth()+1,0).getDate()
+ let out='<div class="box"><div class="row">'+B('prev','‹','outline','aria-label="Previous month"')+'<h2>'+start.toLocaleDateString('en-US',{month:'long',year:'numeric'})+'</h2>'+B('next','›','outline','aria-label="Next month"')+B('month','All dates','push outline')+'</div><div class="calendar">'+['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].map(d=>'<small>'+d+'</small>').join('')+'<span></span>'.repeat(start.getDay())
+ for(let d=1;d<=last;d++){let date=month+'-'+String(d).padStart(2,'0'),n=list.filter(x=>x.due===date).length;out+=B('date:'+date,d+(n?'<b>'+n+' due</b>':''),n?'on':'','aria-label="'+fmt(date)+', '+n+' due" '+(n?'':'disabled'))}
+ html('#page',out+'</div><small>Only known deadlines appear. Open a listing to add an all-day reminder to Google Calendar. Check the cutoff time on the official page.</small></div>')
+ return list.filter(x=>selected?x.due===selected:x.due?.startsWith(month)).sort((a,b)=>a.due.localeCompare(b.due))
+}
+function detail(j){
+ let x=data[j],m=match(x),t=track[x.url],cal=x.due?'https://calendar.google.com/calendar/render?'+new URLSearchParams({action:'TEMPLATE',text:'Due: '+x.org+' — '+x.title,details:x.url,dates:x.due.replaceAll('-','')+'/'+new Date(Date.parse(x.due)+86400000).toISOString().slice(0,10).replaceAll('-','')}):''
+ curr=x.url
+ openBox(x.title,'<b>'+esc(x.org)+'</b><p>'+esc(x.location)+' · '+esc(x.pay)+'</p><div class="row">'+[x.type,x.term,x.field,...x.levels||[],...x.tags.filter(t=>extras.includes(t))].map(t=>tag(t,'purple')).join('')+'</div><p>'+esc(x.details)+'</p><p><b>'+(x.due?'Due '+fmt(x.due):'Deadline unlisted')+'</b> · Added '+fmt(x.added)+'</p>'+(x.minGpa!=null?'<p>Minimum GPA '+esc(x.minGpa)+'</p>':'')+(x.gradYears?.length?'<p>Graduation years '+esc(x.gradYears.join(', '))+'</p>':'')+'<div class="row">'+link(x.url,'Official listing','primary')+(cal?link(cal,'Google Calendar','outline'):'')+'</div><div class="box"><h3>How you match</h3>'+(Object.values(profile).some(Boolean)?'<p>'+esc(m.yes.join(' · ')||'No clear overlaps in the summary.')+'</p><p class="muted">'+esc(m.check.join(' · '))+'</p>'+(m.missing.length?'<p>Other listing keywords: '+esc(m.missing.join(', '))+'</p>':'')+'<small>Based on summary text and tags. Verify eligibility with the employer.</small>':'<p>Compare your background with the listing.</p>')+B('profile','Edit profile','on')+'</div><label>Application status<select id="status">'+opt(['Not tracked',...stages],t?.status||'Not tracked')+'</select></label><label>Private notes<textarea id="notes" placeholder="Next steps, contacts, interview dates…">'+esc(t?.notes||'')+'</textarea></label><div class="row">'+B('store','Save to tracker','primary')+(t?B('remove','Remove from tracker','outline'):'')+'</div>')
+}
+function tracker(){
+ const entries=Object.values(track).filter(t=>t.item)
+ html('#page','<section class="page"><h1>My applications</h1><p>Saved on this browser only. Keep a backup before clearing site data.</p><div class="row">'+[ 'All',...stages].map((s,i)=>B('stage:'+i,s+' '+entries.filter(t=>i===0||t.status===s).length,stage===s?'on':'outline')).join('')+B('export','Download backup','push outline')+'</div></section>')
+ const list=entries.filter(t=>stage==='All'||stage===t.status)
+ html('#results',list.map(t=>{let x=t.item,j=data.findIndex(y=>y.url===x.url);if(j<0){j=data.length;data.push({...x,archived:true})}return '<div class="box"><div class="row">'+tag(t.status,'purple')+esc(x.org)+(all.some(y=>y.url===x.url)?'':tag('Off board','orange'))+B('detail:'+j,'Edit','push outline')+'</div><h3>'+esc(x.title)+'</h3><p>'+esc(t.notes||'')+'</p><small>'+esc(x.due?'Due '+fmt(x.due):'Deadline unlisted')+'</small></div>'}).join('')||'<div class="box"><h3>No applications here yet.</h3><p>Bookmark a listing or open its details to track your progress.</p>'+B('nav:Explore','Explore roles','primary')+'</div>')
+}
+const quick=['Freshman friendly','No prior experience','First-generation','Community college','Research','Closing in 7 days','Paid or funded','No prior internship','No GPA listed','Housing','Relocation','CPT','OPT','Sponsorship']
+function resources(){
+ let group=(title,arr)=>'<div class="box"><h2>'+title+'</h2><div class="filters">'+arr.map(s=>B('quick:'+quick.indexOf(s),s+' · '+all.filter(x=>x.tags.includes(s)).length)).join('')+'</div></div>'
+ html('#page','<section class="page"><h1>Career resources</h1><p>Choose a path or start with your first application. Counts reflect the current board.</p><div class="box"><h2>Browse by opportunity</h2><div class="filters">'+options[0].map((s,i)=>B('type:'+i,esc(s)+' · '+all.filter(x=>x.type===s).length)).join('')+B('quick:4','Research · '+all.filter(x=>x.tags.includes('Research')).length)+'</div></div>'+group('Looking for your first experience?',quick.slice(0,4).concat(quick.slice(6,9)))+group('Housing & relocation support',quick.slice(9,11))+'<p>These tags indicate employer support. Ask about stipend amounts, move-in dates and reimbursement before committing to housing.</p>'+group('International student options',quick.slice(11))+'<p>Check each posting and ask your school’s international office about your situation. A missing tag means we have no confirmed support on file.</p><div class="box"><h2>Application toolkit</h2><details><summary>Build a résumé without an internship</summary><p>Choose a class project, volunteer role or club. Describe the problem, your own contribution, tools and measurable result. Replace vague tasks with evidence you can explain.</p><p>Try this structure: “Built [what] using [tool] to [goal]. Tested [how] and achieved [result].”</p></details><details><summary>Prepare for an interview</summary><p>Write down three examples of teamwork, learning and handling mistakes. Practice explaining what happened, what you did and what changed. Prepare a question about mentorship.</p></details><details><summary>Reuse scholarship materials</summary><p>Compare the prompt, length and reuse rules before submitting a video. Confirm whether the program accepts an existing letter or needs your recommender to submit directly.</p></details>'+B('profile','Match my résumé','primary')+'</div>'+B('submit','Suggest a listing ↗','outline')+'</section>')
+}
+function profileBox(){
+ let input=(k,label,type,attrs='')=>'<label>'+label+'<input name="'+k+'" type="'+type+'" '+attrs+' value="'+esc(profile[k]||'')+'"></label>'
+ openBox('My profile','<p>Optional and stored only in this browser. Matching checks fields, keywords and explicit requirements, without predicting acceptance.</p><form id="profileForm"><div class="two">'+input('major','Major','text','placeholder="Mechanical engineering"')+'<label>Class year<select name="year">'+opt(['',...classes],profile.year)+'</select></label>'+input('gpa','GPA (4.0 scale)','number','step="0.01" min="0" max="4"')+input('grad','Graduation year','number','min="2000" max="2100"')+'</div><label>Skills, separated by commas<textarea name="skills" id="skills">'+esc(profile.skills||'')+'</textarea></label><details><summary>Import résumé keywords</summary><p>Choose a .txt or .docx file up to 3 MB, or paste text from a PDF. Only the skills you save stay here. Your document never leaves this device.</p><input type="file" id="file" aria-label="Résumé" accept=".txt,.docx" style="max-width:100%"><label>Résumé text<textarea id="resume"></textarea></label>'+B('extract','Find skills','outline')+'<p id="feedback" role="status"></p></details><div class="row"><button class="primary">Save & find matches</button>'+B('erase','Clear profile')+'</div></form>')
+}
+async function extract(){
+ let message=$('#feedback'),file=$('#file').files[0],str=$('#resume').value
+ try{
+ if(file&&!str.trim()){
+ if(file.size>3145728)throw Error()
+ if(/\.txt$/i.test(file.name))str=await file.text()
+ else if(/\.docx$/i.test(file.name)){
+ let buf=await file.arrayBuffer(),v=new DataView(buf),u=i=>v.getUint16(i,true),w=i=>v.getUint32(i,true),decode=b=>new TextDecoder().decode(b)
+ for(let i=0;i<buf.byteLength-46;i++)if(w(i)===0x02014b50&&decode(buf.slice(i+46,i+46+u(i+28)))==='word/document.xml'){
+ let p=w(i+42),s=p+30+u(p+26)+u(p+28),blob=new Blob([buf.slice(s,s+w(i+20))])
+ if(w(i+24)>8000000)throw Error()
+ let reader=(u(i+10)===8?blob.stream().pipeThrough(new DecompressionStream('deflate-raw')):blob.stream()).getReader(),blocks=[],size=0
+ while(true){let {value,done}=await reader.read();if(done)break;if((size+=value.length)>8000000){reader.cancel();throw Error()}blocks.push(value)}
+ str=(await new Blob(blocks).text()).replace(/<[^>]+>/g,' ');break}
+ }else throw Error()}
+ if(!str.trim())throw Error()
+ let skills=uniq([...all.flatMap(x=>x.skills||[]),...split('CAD,AutoCAD,Inventor,SolidWorks,Formula SAE,FSAE,MATLAB,Python,JavaScript,Java,C++,C#,SQL,Excel,Tableau,Power BI,React,Git,HTML,CSS,Photoshop,Illustrator,Figma,Canva,writing,marketing,accounting,finance,editing,public speaking,Spanish,teaching,leadership,fabrication,CFD,research,project management,communication,data analysis,customer service,design,lab,testing,communications,photography,video production')])
+ let txt=' '+norm(str)+' ',hits=skills.filter(t=>txt.includes(' '+norm(t)+' '));$('#skills').value=uniq([...split($('#skills').value),...hits]).join(', ');message.textContent=hits.length+' keywords found. Review your skills above before saving.'
+ }catch{message.textContent='Paste readable résumé text or choose a .txt or .docx file.'}
+}
+function alertsBox(){
+ let label=[q.value,...Object.values(sel).flat()].filter(Boolean).join(' · ')||'All opportunities'
+ openBox('Search alerts','<p>Save the current search to see new matches when you return. While this tab is open, it checks every 10 minutes. Alerts stay in this browser.</p><div class="box"><b>'+esc(label)+'</b><p>'+filtered().length+' current results</p>'+B('subscribe','Save this search','primary')+'</div>'+(inbox.length?'<h3>New matches</h3>'+inbox.map(url=>{let i=data.findIndex(x=>x.url===url);return i<0?'':B('detail:'+i,esc(data[i].org+' · '+data[i].title))}).join('')+B('read','Mark all read','outline'):'')+'<p><b>Saved searches</b></p>'+alerts.map((s,i)=>'<div class="row">'+B('load:'+i,esc(s.label),'on')+B('delete:'+i,'Remove')+'</div>').join('')+('Notification' in window?B('notify',read('lpNotify')?'Disable desktop notifications':'Enable desktop notifications','outline actions'):'')+'<small id="permission"></small>')
+}
+function checkAlerts(){
+ let hits=[]
+ for(let a of alerts){
+ const found=all.filter(x=>passes(x,a.filters,a.query)&&!a.seen.includes(x.url))
+ hits.push(...found.map(x=>x.url));a.seen.push(...found.map(x=>x.url))}
+ hits=uniq(hits);if(!hits.length)return
+ inbox=uniq([...inbox,...hits]);write('lpInbox',inbox);write('lpAlerts',alerts)
+ try{if(read('lpNotify')&&Notification.permission==='granted')new Notification('LaunchPath',{body:hits.length+' new matches for your saved searches.'})}catch{}
+}
+function submission(){
+ openBox('Suggest an opportunity','<p>Submit a public employer, university or scholarship link for review. GitHub requires an account and shows your username publicly. Never include personal details or application materials.</p><form id="suggest"><label>Organization and role<input name="title" required maxlength="110"></label><label>Official listing URL<input type="url" name="url" required pattern="https://.+" maxlength="900"></label><button class="primary">Prepare submission</button></form><div id="draft"></div>')
+}
+function reset(){sel={};q.value='';sort='Featured';limit=18;selected=''}
+function go(v){view=v;limit=18;modal.close();render();window.scrollTo(0,0)}
+function setFilter(i,v){sel[i]=v?[v]:[];limit=18;selected='';render()}
+document.addEventListener('click',async e=>{
+ let b=e.target.closest('[data-a]');if(!b)return
+ let [a,k,n]=b.dataset.a.split(':'),j=+k,x=data[j]
+ if(a==='close')return modal.close()
+ if(a==='home'){reset();return go('Explore')}
+ if(a==='nav'){if(k==='Calendar'){month=filtered().map(x=>x.due).filter(Boolean).sort()[0]?.slice(0,7)||day().slice(0,7);selected=''}return go(k)}
+ if(a==='reset'){reset();return go(view==='Tracker'?'Explore':view)}
+ if(a==='more'){limit+=24;return render()}
+ if(a==='layout'){layout=k;return render()}
+ if(a==='detail')return detail(j)
+ if(a==='save'){
+ if(track[x.url])return detail(j)
+ change(x,'Saved');toast('Saved to My applications');return}
+ if(a==='store'){x=data.find(y=>y.url===curr);let v=$('#status').value;track[curr]={notes:$('#notes').value};change(x,v==='Not tracked'?'Saved':v);modal.close();toast('Application saved');return}
+ if(a==='remove'){if(!confirm('Remove this application and its notes?'))return;change(data.find(y=>y.url===curr),'');modal.close();return}
+ if(a==='stage'){stage=['All',...stages][j];return render()}
+ if(a==='export'){let el=document.createElement('a');el.href=URL.createObjectURL(new Blob([JSON.stringify(track,null,2)],{type:'application/json'}));el.download='LaunchPath-applications.json';el.click();setTimeout(()=>URL.revokeObjectURL(el.href),1000);return}
+ if(a==='filter')return filter(j)
+ if(a==='clear'){setFilter(j);return filter(j)}
+ if(a==='stats')return $('#stats').scrollIntoView({behavior:'smooth'})
+ if(a==='morefilters')return moreFilters()
+ if(a==='drop'){sel[k].splice(+n,1);limit=18;return render()}
+ if(a==='quick'||a==='type'){if(view==='Resources')reset();let i=a==='quick'?11:0,v=i?quick[j]:options[0][j];sel[i]=sel[i]?.includes(v)?sel[i].filter(t=>t!==v):[...sel[i]||[],v];return go(view==='Resources'?'Explore':view)}
+ if(a==='state'||a==='region'||a==='clearMap'){let v=a==='state'?states[k]:a==='region'?['Remote','Nationwide / multiple sites'][j]:null;return setFilter(1,sel[1]?.includes(v)?null:v)}
+ if(['prev','next','month','date'].includes(a)){
+ if(a==='prev'||a==='next'){let d=new Date(month+'-01T00:00:00Z');d.setUTCMonth(d.getUTCMonth()+(a==='prev'?-1:1));month=d.toISOString().slice(0,7)}
+ selected=a==='date'?k:'';limit=18;return render()}
+ if(a==='stat'){reset();if(j===1)sel[7]=['Today'];if(j===3)sel[1]=['Remote'];if(j>3)sel[11]=[j===4?'Freshman friendly':'Closing in 7 days'];go('Explore');if(j===2)filter(6);return}
+ if(a==='profile')return profileBox()
+ if(a==='erase'){profile={};write('lpProfile',{});sort='Featured';modal.close();return render()}
+ if(a==='extract')return extract()
+ if(a==='submit')return submission()
+ if(a==='alerts')return alertsBox()
+ if(a==='subscribe'){
+ let label=[q.value,...Object.values(sel).flat()].filter(Boolean).join(' · ')||'All opportunities'
+ if(!alerts.some(x=>x.label===label))alerts.push({label,query:q.value,filters:structuredClone(sel),seen:all.map(x=>x.url)})
+ write('lpAlerts',alerts);return alertsBox()}
+ if(a==='load'){sel=structuredClone(alerts[j].filters);q.value=alerts[j].query;return go('Explore')}
+ if(a==='delete'){alerts.splice(j,1);write('lpAlerts',alerts);return alertsBox()}
+ if(a==='read'){inbox=[];write('lpInbox',[]);render();return alertsBox()}
+ if(a==='notify'){let enable=!read('lpNotify');if(enable&&await Notification.requestPermission()!=='granted'){$('#permission').textContent='Desktop notifications unavailable. In-site alerts still work.';return}write('lpNotify',enable);return alertsBox()}
+ if(a==='retry')refresh()
+})
+q.oninput=()=>{limit=18;selected='';render()}
+$('#search').onsubmit=e=>{e.preventDefault();render();$('#results').scrollIntoView({behavior:'smooth'})}
+document.addEventListener('input',e=>{if(e.target.id==='find')for(let l of document.querySelectorAll('.options label'))l.hidden=!words(e.target.value,l.textContent)})
+document.addEventListener('change',e=>{
+ let t=e.target,i=t.dataset.filter
+ if(t.id==='sort'){sort=t.value;if(sort==='Best match'&&!Object.values(profile).some(Boolean))profileBox();render()}
+ if(i!=null){sel[i]=[...document.querySelectorAll('[data-filter]:checked')].map(b=>b.value);limit=18;selected='';render()}
+})
+document.addEventListener('submit',e=>{
+ if(e.target.id==='profileForm'){e.preventDefault();profile=Object.fromEntries(new FormData(e.target));write('lpProfile',profile);sort='Best match';go('Explore')}
+ if(e.target.id==='suggest'){
+ e.preventDefault();let f=new FormData(e.target),u=new URL(f.get('url'))
+ if(u.protocol!=='https:'||u.username||u.password){$('#draft').textContent='Enter a public HTTPS link.';return}
+ let url='https://github.com/JesusEstrada0216/LaunchPath/issues/new?'+new URLSearchParams({title:'[Opportunity] '+f.get('title'),body:'Official listing: '+u.href})
+ html('#draft','<p>Review and submit the issue on GitHub to finish.</p>'+link(url,'Continue on GitHub','outline'))}
+})
+let last=''
+async function refresh(){
+ if(modal.open)return
+ try{
+ let r=await fetch('listings.json',{cache:'no-store'});if(!r.ok)throw Error()
+ let raw=await r.text();if(modal.open)return; if(raw===last){setup();render();return}
+ let d=JSON.parse(raw);if(!Array.isArray(d.items))throw Error()
+ data=d.items.filter(x=>/^https:\/\//i.test(x.url));checked=d.checked;setup()
+ for(let url of read('launchSaved')||[]){let x=data.find(x=>x.url===url);if(x&&!track[url])track[url]={status:'Saved',item:x}}
+ for(let url of Object.keys(track)){let x=data.find(x=>x.url===url);if(x)track[url].item=x}
+ save();checkAlerts();loading=false;render();last=raw
+ }catch(err){console.error(err);if(loading)html('#results','<p>Couldn’t load the board.</p>'+B('retry','Try again','outline'))}
+}
+render();refresh();setInterval(refresh,600000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh()})
+</script></body></html>
