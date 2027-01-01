@@ -1,6 +1,2761 @@
 {
-  "checked": "2026-12-31",
+  "checked": "2027-01-01",
   "items": [
+    {
+      "mark": "INV",
+      "org": "Invenergy",
+      "title": "Engineering Internship – Operations, Thermal & Transmission",
+      "type": "Internship",
+      "location": "United States · Multiple teams",
+      "pay": "",
+      "due": "",
+      "field": "Engineering",
+      "details": "Engineering interns support renewable-energy design, evaluation, construction, operations and transmission projects. Applicants must be enrolled in a four-year bachelor’s program with expected graduation between fall 2027 and summer 2028.",
+      "url": "https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergyllc/job/XMLNAME-2027-Summer-Internships---Engineering_R11456",
+      "skills": [
+        "engineering",
+        "renewable energy",
+        "project management"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Junior",
+        "Senior"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "SYK",
+      "org": "Stryker",
+      "title": "Finance or Accounting Internship – California",
+      "type": "Internship",
+      "location": "California · Multiple sites",
+      "pay": "$20–$35/hr",
+      "due": "",
+      "field": "Finance & accounting",
+      "details": "Support financial planning, accounting, reporting, budgets and process improvement in a medical-technology company. Bachelor’s or master’s students in finance, accounting, business analytics or related fields; 3.0 GPA required and continued enrollment after the internship.",
+      "url": "https://stryker.wd1.myworkdayjobs.com/en-US/StrykerCareers/job/Summer-2027-Internship---Finance---California_R572448",
+      "skills": [
+        "finance",
+        "accounting",
+        "Excel"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": [],
+      "minGpa": 3
+    },
+    {
+      "mark": "Z",
+      "org": "Zayo",
+      "title": "Engineering, Technology & Operations Internship",
+      "type": "Internship",
+      "location": "Hybrid · Denver, CO",
+      "pay": "",
+      "due": "",
+      "field": "Computer science & IT",
+      "details": "Ten-week program spanning network infrastructure, fiber engineering, cybersecurity, data governance, automation, GIS, product and project management. Bachelor’s students entering senior year in fall 2027 or continuing master’s students.",
+      "url": "https://zayo.wd1.myworkdayjobs.com/zayo_careers/job/CO---Denver/Summer-2027-Internship---Engineering--Technology---Operations_R0017870-1",
+      "skills": [
+        "networking",
+        "Python",
+        "cybersecurity",
+        "GIS"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate",
+        "Senior"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "PM",
+      "org": "Publicis Media",
+      "title": "Summer Media Internship – Los Angeles",
+      "type": "Internship",
+      "location": "El Segundo, CA",
+      "pay": "",
+      "due": "2027-01-15",
+      "field": "Marketing & communications",
+      "details": "Ten-week program with placements in media, multicultural media, analytics, research, strategy, content, HR or corporate communications. Intended for students graduating winter 2027 or spring 2028, or applicants with transferable experience.",
+      "url": "https://careers.publicisgroupe.com/jobs/182299",
+      "skills": [
+        "media",
+        "data analysis",
+        "communications"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Junior",
+        "Senior"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "CR",
+      "org": "CohnReznick",
+      "title": "Marketing Graphic Design Internship",
+      "type": "Internship",
+      "location": "Hybrid · Holmdel, NJ; Parsippany, NJ; or New York, NY",
+      "pay": "",
+      "due": "",
+      "field": "Design & arts",
+      "details": "Create marketing and visual communications work in a professional-services environment. Bachelor’s or master’s students in marketing, graphic design, digital media, communication design or related fields.",
+      "url": "https://cohnreznick.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/user-722758/candidate/so/pm/1/pl/2/opp/10384-Marketing-Graphic-Design-Summer-2027-Internship-Holmdel-Parsippany-or-New-York-City/en-GB",
+      "skills": [
+        "graphic design",
+        "marketing",
+        "visual communications"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "IC",
+      "org": "iCapital",
+      "title": "Corporate Finance Intern",
+      "type": "Internship",
+      "location": "New York, NY",
+      "pay": "",
+      "due": "",
+      "field": "Finance & accounting",
+      "details": "Support expense accounting, month-end close, reconciliations, variance analysis and finance automation. The role values curiosity, collaboration, Excel and an interest in financial markets.",
+      "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8937982002",
+      "skills": [
+        "accounting",
+        "Excel",
+        "financial analysis"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "GF",
+      "org": "GoFundMe",
+      "title": "Legal Associate Intern",
+      "type": "Internship",
+      "location": "Hybrid · San Francisco, CA",
+      "pay": "",
+      "due": "",
+      "field": "Law & public policy",
+      "details": "Paid ten-week internship supporting product and go-to-market legal work, consumer protection, advertising, privacy, AI and charitable-fundraising research. Open to current law students who will complete 1L or 2L before the program.",
+      "url": "https://job-boards.greenhouse.io/gofundme/jobs/8380000",
+      "skills": [
+        "legal research",
+        "privacy",
+        "contract review"
+      ],
+      "levels": [
+        "Graduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "WH",
+      "org": "The White House",
+      "title": "White House Internship Program",
+      "type": "Internship",
+      "location": "Washington, DC",
+      "pay": "",
+      "due": "2027-01-04",
+      "field": "Law & public policy",
+      "details": "Summer program runs June 2 through August 6 across White House departments. Review the official eligibility and application requirements before submitting.",
+      "url": "https://www.whitehouse.gov/internships/apply/",
+      "skills": [
+        "public service",
+        "policy",
+        "communications"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate",
+        "Recent graduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "SF",
+      "org": "SFMOMA",
+      "title": "Summer Museum Internship Program",
+      "type": "Internship",
+      "location": "San Francisco, CA",
+      "pay": "",
+      "due": "2027-02-28",
+      "field": "Design & arts",
+      "details": "Paid nine-week museum program for undergraduate and graduate students and recent graduates. Interns work with museum professionals and join weekly career-development programming. Applications open January 4.",
+      "url": "https://www.sfmoma.org/join-the-team/internship-program/",
+      "skills": [
+        "museum studies",
+        "arts administration",
+        "research"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate",
+        "Recent graduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": [],
+      "opens": "2027-01-04"
+    },
+    {
+      "mark": "W",
+      "org": "Wasserman / THE·TEAM",
+      "title": "Brands & Properties Internship",
+      "type": "Internship",
+      "location": "Los Angeles, CA",
+      "pay": "",
+      "due": "2027-01-07",
+      "field": "Marketing & communications",
+      "details": "Sports and entertainment internship focused on research, problem solving, creative execution and presentations. Current U.S. college students or graduates within the past 12 months may apply.",
+      "url": "https://teamwass.wd5.myworkdayjobs.com/WassermanCareers/job/USA-CA---Los-Angeles-HQ/Summer-2027-Internship---Brands---Properties_R5889",
+      "skills": [
+        "sports marketing",
+        "research",
+        "presentations"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate",
+        "Recent graduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "WD",
+      "org": "Western Digital",
+      "title": "Information Technology Internship",
+      "type": "Internship",
+      "location": "San Jose, CA",
+      "pay": "",
+      "due": "",
+      "field": "Computer science & IT",
+      "details": "Hands-on IT automation and solution-development role at the Great Oaks headquarters. Bachelor’s or master’s students in CS, IT or related fields graduating between December 2027 and June 2028.",
+      "url": "https://jobs.smartrecruiters.com/WesternDigital/744000168625309",
+      "skills": [
+        "automation",
+        "cloud computing",
+        "Python",
+        "JavaScript"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate",
+        "Junior",
+        "Senior"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "C",
+      "org": "Calista Corporation",
+      "title": "Summer Internship Program",
+      "type": "Internship",
+      "location": "Alaska · Multiple placements",
+      "pay": "",
+      "due": "2027-03-15",
+      "field": "All majors",
+      "details": "Summer internship opportunities across Calista companies. Positions remain posted until filled, so early applications are encouraged.",
+      "url": "https://calistacorp.wd1.myworkdayjobs.com/en-US/CalistaInternship/job/Calista-2027-Summer-Internship-Program_JR110307",
+      "skills": [
+        "communication",
+        "teamwork"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "NYC",
+      "org": "New York City Comptroller",
+      "title": "Summer Internship Program",
+      "type": "Internship",
+      "location": "New York, NY",
+      "pay": "$17.50–$20/hr",
+      "due": "2027-03-31",
+      "field": "Law & public policy",
+      "details": "Nine-week, in-person program with hands-on departmental projects and professional development. Applicants must be enrolled in an undergraduate, graduate or law program for fall 2027. Applications open January 4.",
+      "url": "https://comptroller.nyc.gov/jobs/summer-internship-program/",
+      "skills": [
+        "research",
+        "public finance",
+        "communication"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": [],
+      "opens": "2027-01-04"
+    },
+    {
+      "mark": "MISG",
+      "org": "Michigan Sea Grant",
+      "title": "Undergraduate Environmental Internship Program",
+      "type": "Program",
+      "location": "Michigan · Multiple host organizations",
+      "pay": "$9,000 stipend",
+      "due": "2027-01-29",
+      "field": "Environment",
+      "details": "Three-month Great Lakes stewardship or research placements with businesses, governments, agencies and environmental nonprofits. Open to undergraduates at accredited Michigan colleges and community colleges.",
+      "url": "https://www.michiganseagrant.org/wp-content/uploads/2026/12/2027-MISG-Undergraduate-Internship-Guidance.pdf",
+      "skills": [
+        "environmental research",
+        "Great Lakes",
+        "community engagement"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Freshman",
+        "Sophomore",
+        "Junior",
+        "Senior"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": [
+        "Community college",
+        "Research"
+      ]
+    },
+    {
+      "mark": "QB3",
+      "org": "QB3 Berkeley",
+      "title": "Undergraduate Biotech Internship Program",
+      "type": "Program",
+      "location": "Berkeley, CA",
+      "pay": "",
+      "due": "2027-01-29",
+      "field": "Health & life sciences",
+      "details": "Full-time summer biotechnology placements for current UC Berkeley sophomores and juniors. International students at Berkeley may qualify under the program’s stated F-1 or J-1 requirements.",
+      "url": "https://qb3.berkeley.edu/education/intern/",
+      "skills": [
+        "biotechnology",
+        "research",
+        "laboratory"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Sophomore",
+        "Junior"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": [
+        "CPT"
+      ]
+    },
+    {
+      "mark": "K",
+      "org": "W. M. Keck Observatory",
+      "title": "Kamaʻāina Pathways Internship Program",
+      "type": "Program",
+      "location": "Hawaiʻi",
+      "pay": "",
+      "due": "2027-01-31",
+      "field": "Sciences",
+      "details": "Paid ten-week program for kamaʻāina undergraduates pursuing STEAM degrees. Includes hands-on projects, mentorship and professional development at the observatory.",
+      "url": "https://keckobservatory.org/2027-kpi/",
+      "skills": [
+        "astronomy",
+        "engineering",
+        "research"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": [
+        "Research"
+      ]
+    },
+    {
+      "mark": "UCB",
+      "org": "UC Berkeley Study Abroad",
+      "title": "Summer Global Internships",
+      "type": "Program",
+      "location": "International · Multiple destinations",
+      "pay": "",
+      "due": "2027-01-13",
+      "field": "All majors",
+      "details": "Structured global internship programs for Berkeley and visiting students. Applicants choose one program and submit a statement of interest; program fees and financial-aid rules apply.",
+      "url": "https://studyabroad.berkeley.edu/program/globalinternships/how-to-apply",
+      "skills": [
+        "cross-cultural communication",
+        "professional development"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "AE",
+      "org": "AECOM Hunt",
+      "title": "Construction Intern",
+      "type": "Internship",
+      "location": "Los Angeles, CA",
+      "pay": "",
+      "due": "",
+      "field": "Construction & architecture",
+      "details": "Support project managers, superintendents and field teams with schedules, subcontractor coordination, drawings, RFIs, safety and construction records. Expected to begin summer 2027.",
+      "url": "https://americas.aecom.jobs/los-angeles-ca/construction-intern-aecom-hunt/6120A292A6AF4E52BA026B1091F22FFB/job/",
+      "skills": [
+        "construction management",
+        "scheduling",
+        "safety"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Recent graduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "STV",
+      "org": "STV",
+      "title": "Architecture Intern",
+      "type": "Internship",
+      "location": "Hybrid · Los Angeles, CA",
+      "pay": "",
+      "due": "",
+      "field": "Construction & architecture",
+      "details": "Assist with architectural plans, code analysis, materials, site inspections and design coordination. Open to bachelor’s and master’s students in architecture; Revit and AutoCAD are preferred.",
+      "url": "https://stvinc.wd5.myworkdayjobs.com/en-US/stv/job/Architecture-Intern---Summer-2027_JR6442",
+      "skills": [
+        "architecture",
+        "Revit",
+        "AutoCAD"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "STV",
+      "org": "STV",
+      "title": "Construction Management Intern",
+      "type": "Internship",
+      "location": "Los Angeles or Roseville, CA",
+      "pay": "",
+      "due": "",
+      "field": "Construction & architecture",
+      "details": "Assist with on-site construction oversight, documentation and project coordination on commercial, aviation and public projects. Undergraduate and graduate candidates may apply.",
+      "url": "https://stvinc.wd5.myworkdayjobs.com/en-US/stv/job/Los-Angeles-California/Construction-Management-Intern---Summer-2027_JR6313",
+      "skills": [
+        "construction management",
+        "documentation",
+        "project coordination"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "NYP",
+      "org": "NewYork-Presbyterian",
+      "title": "Dalio Center for Health Justice Graduate Intern",
+      "type": "Internship",
+      "location": "New York, NY",
+      "pay": "",
+      "due": "",
+      "field": "Health & life sciences",
+      "details": "Paid ten-week graduate internship supporting health equity, population health, community engagement, research and program evaluation.",
+      "url": "https://nyp.wd1.myworkdayjobs.com/en-US/nypcareers/job/Summer-2027-Graduate-Internship-Program--Dalio-Center-for-Health-Justice_00889512",
+      "skills": [
+        "public health",
+        "research",
+        "data analysis"
+      ],
+      "levels": [
+        "Graduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "LAW",
+      "org": "Los Angeles World Affairs Council",
+      "title": "Summer Internship Program",
+      "type": "Internship",
+      "location": "Hybrid · Los Angeles, CA",
+      "pay": "Unpaid; school credit available",
+      "due": "",
+      "field": "Law & public policy",
+      "details": "Part-time internships in nonprofit management, events, marketing, research, development and outreach. Summer applications may be submitted now; review begins in May.",
+      "url": "https://lawac.org/internships/",
+      "skills": [
+        "international affairs",
+        "events",
+        "research"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "WFS",
+      "org": "Worldwide Flight Services",
+      "title": "Aviation Operations Intern",
+      "type": "Internship",
+      "location": "United States · Multiple airports",
+      "pay": "",
+      "due": "",
+      "field": "Aviation",
+      "details": "Rotational airport-operations internship covering cargo, logistics, passenger service, ground handling and process improvement. Associate’s or bachelor’s students in aviation, supply chain, business, operations or engineering; junior or senior standing preferred.",
+      "url": "https://jobs.wfs.aero/job/Multiple-Locations-Operations-Intern-Summer-2027-Texa/1429820700/",
+      "skills": [
+        "aviation operations",
+        "logistics",
+        "Excel"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Junior",
+        "Senior"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": [
+        "Community college"
+      ]
+    },
+    {
+      "mark": "LLNL",
+      "org": "Lawrence Livermore National Laboratory",
+      "title": "Computing Undergraduate Early Internship Program",
+      "type": "Internship",
+      "location": "Hybrid · Livermore, CA",
+      "pay": "$23.26–$31.62/hr",
+      "due": "2027-01-15",
+      "field": "Computer science & IT",
+      "details": "Entry-level research internship in computing, cyber defense, data science, mathematics and related STEM areas. No prior professional experience required; open to community-college and university students with a 3.0 GPA.",
+      "url": "https://www.llnl.gov/join-our-team/careers/find-your-job/intern/all/3743990016985976",
+      "skills": [
+        "Python",
+        "Git",
+        "Bash",
+        "data analysis"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Freshman",
+        "Sophomore",
+        "Junior",
+        "Senior"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": [
+        "Community college",
+        "No prior experience",
+        "No prior internship",
+        "Freshman friendly"
+      ],
+      "minGpa": 3
+    },
+    {
+      "mark": "KP",
+      "org": "Kaiser Permanente",
+      "title": "KP LAUNCH College Internship Program",
+      "type": "Internship",
+      "location": "Northern California · Multiple medical centers",
+      "pay": "",
+      "due": "",
+      "field": "Health & life sciences",
+      "details": "Non-clinical healthcare administration and support internships for college, vocational and community-college students or recent undergraduates ages 18–24. Full-time program runs June 7 through July 30.",
+      "url": "https://kplaunch.kaiserpermanente.org/apply-now/",
+      "skills": [
+        "healthcare administration",
+        "communication",
+        "Excel"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Recent graduate",
+        "Freshman",
+        "Sophomore",
+        "Junior",
+        "Senior"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": [
+        "Community college",
+        "First-generation",
+        "Freshman friendly",
+        "No prior internship"
+      ]
+    },
+    {
+      "mark": "BO",
+      "org": "Blue Origin",
+      "title": "Software Developer Internship – Undergraduate",
+      "type": "Internship",
+      "location": "Seattle, WA; Los Angeles, CA; or Denver, CO",
+      "pay": "$32/hr + housing and relocation support",
+      "due": "",
+      "field": "Computer science & IT",
+      "details": "Twelve-week avionics and software internship spanning requirements, coding, testing, DevOps and data analysis. Requires sophomore standing and continued enrollment after the internship.",
+      "url": "https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/Summer-2027-Software-Developer-Internship---Undergraduate_R71425",
+      "skills": [
+        "software development",
+        "Git",
+        "AWS",
+        "JavaScript"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Sophomore",
+        "Junior",
+        "Senior"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing",
+        "Relocation"
+      ]
+    },
+    {
+      "mark": "BO",
+      "org": "Blue Origin",
+      "title": "Materials & Processes Internship – Undergraduate",
+      "type": "Internship",
+      "location": "Seattle, WA; Huntsville, AL; Denver, CO; or Los Angeles, CA",
+      "pay": "",
+      "due": "",
+      "field": "Engineering",
+      "details": "Support material and process selection, drawing reviews, qualification testing, production support and supplier work for spaceflight systems. Applications are accepted until the requisition closes.",
+      "url": "https://blueorigin.wd5.myworkdayjobs.com/en-US/BlueOrigin/job/Summer-2027-Materials---Processes-Internship---Undergraduate_R71431",
+      "skills": [
+        "materials science",
+        "manufacturing",
+        "testing"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Sophomore",
+        "Junior",
+        "Senior"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing",
+        "Relocation"
+      ]
+    },
+    {
+      "mark": "BO",
+      "org": "Blue Origin",
+      "title": "Finance Intern – Undergraduate",
+      "type": "Internship",
+      "location": "Seattle, WA",
+      "pay": "$28/hr + housing and relocation support",
+      "due": "",
+      "field": "Finance & accounting",
+      "details": "Support financial analysis, market research, business cases, planning and leadership decision-making. Open to continuing undergraduate students in finance, business, economics, engineering or another analytical field.",
+      "url": "https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/Summer-2027-Finance-Intern---Undergraduate_R71499",
+      "skills": [
+        "financial analysis",
+        "market research",
+        "presentations"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing",
+        "Relocation"
+      ]
+    },
+    {
+      "mark": "BO",
+      "org": "Blue Origin",
+      "title": "Guidance, Navigation & Controls Internship – Undergraduate",
+      "type": "Internship",
+      "location": "Seattle, WA",
+      "pay": "",
+      "due": "",
+      "field": "Engineering",
+      "details": "Work on guidance, navigation, controls, autonomy, simulation, system testing and aerospace systems. Requires sophomore standing, continued enrollment and MATLAB or Simulink experience.",
+      "url": "https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/Summer-2027-Guidance--Navigation---Controls-Internship---Undergraduate_R71443",
+      "skills": [
+        "MATLAB",
+        "Simulink",
+        "controls"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Sophomore",
+        "Junior",
+        "Senior"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing",
+        "Relocation"
+      ]
+    },
+    {
+      "mark": "BO",
+      "org": "Blue Origin",
+      "title": "Marine Mechanical & Test Engineering Internship",
+      "type": "Internship",
+      "location": "Space Coast, FL",
+      "pay": "",
+      "due": "",
+      "field": "Engineering",
+      "details": "Hands-on internship supporting offshore recovery of the New Glenn booster, marine vessel systems, operational procedures, mechanical systems and testing. Requires sophomore standing and continued enrollment.",
+      "url": "https://blueorigin.wd5.myworkdayjobs.com/en-US/BlueOrigin/job/Space-Coast-FL/Summer-2027-Marine-Mechanical---Test-Engineering-Internship---Undergraduate_R72238",
+      "skills": [
+        "mechanical engineering",
+        "marine systems",
+        "testing"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Sophomore",
+        "Junior",
+        "Senior"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing",
+        "Relocation"
+      ]
+    },
+    {
+      "mark": "BO",
+      "org": "Blue Origin",
+      "title": "Education Programs & Outreach Intern",
+      "type": "Internship",
+      "location": "Seattle, WA",
+      "pay": "$28/hr + housing and relocation support",
+      "due": "",
+      "field": "Human resources & education",
+      "details": "Create K–12 STEAM resources, coordinate educator events and volunteers, support outreach and use data and automation to improve nonprofit programs. Education and communications majors are encouraged.",
+      "url": "https://blueorigin.wd5.myworkdayjobs.com/en-US/BlueOrigin/job/Summer-2027-Education-Programs-and-Outreach-Intern---Undergraduate_R71515",
+      "skills": [
+        "curriculum development",
+        "events",
+        "communications"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing",
+        "Relocation"
+      ]
+    },
+    {
+      "mark": "AB",
+      "org": "Art Bridges Foundation",
+      "title": "Summer Arts Internship Program",
+      "type": "Internship",
+      "location": "Bentonville, AR",
+      "pay": "",
+      "due": "2027-01-08",
+      "field": "Design & arts",
+      "details": "Hands-on museum and arts-foundation placements across exhibitions, learning and engagement, marketing, communications and other departments.",
+      "url": "https://artbridgesfoundation.org/art-bridges-internship-program",
+      "skills": [
+        "arts administration",
+        "museum studies",
+        "communications"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate",
+        "Recent graduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "CH",
+      "org": "Cooper Hewitt, Smithsonian Design Museum",
+      "title": "Peter A. Krueger Summer Internships",
+      "type": "Program",
+      "location": "New York, NY",
+      "pay": "$7,000 stipend",
+      "due": "2027-02-08",
+      "field": "Design & arts",
+      "details": "Ten-week, in-person museum program with placements in curatorial work, collections, accessibility, visual design and the National Design Awards. Open to undergraduates graduating in 2027 or later.",
+      "url": "https://www.cooperhewitt.org/internship-department-descriptions/",
+      "skills": [
+        "design",
+        "museum research",
+        "accessibility"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "M",
+      "org": "Museum of Modern Art",
+      "title": "Summer Internship Program",
+      "type": "Program",
+      "location": "New York, NY",
+      "pay": "",
+      "due": "2027-02-14",
+      "field": "Design & arts",
+      "details": "Department placements include architecture and design, editorial, exhibition production, film, imaging, international programs, learning, marketing, media and performance. Applications open January 4.",
+      "url": "https://www.moma.org/about/careers/internships/opportunities",
+      "skills": [
+        "museum studies",
+        "design",
+        "editorial"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": [],
+      "opens": "2027-01-04"
+    },
+    {
+      "mark": "FAM",
+      "org": "Frist Art Museum",
+      "title": "College Internship Program",
+      "type": "Internship",
+      "location": "Nashville, TN",
+      "pay": "$16/hr",
+      "due": "2027-03-22",
+      "field": "Design & arts",
+      "details": "Flexible 160-hour internships in education and engagement, design, or communications. Current students and 2026–2027 graduates may apply.",
+      "url": "https://fristartmuseum.org/college-internships/",
+      "skills": [
+        "art education",
+        "design",
+        "communications"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Recent graduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "FOX",
+      "org": "FOX News Media",
+      "title": "Los Angeles Internship Program",
+      "type": "Internship",
+      "location": "Los Angeles, CA",
+      "pay": "$20/hr",
+      "due": "2027-01-10",
+      "field": "Media & entertainment",
+      "details": "On-site journalism and production placements including FOX News programming and engineering. Open to actively enrolled undergraduate and graduate students with sophomore standing or above.",
+      "url": "https://www.foxcareers.com/Search/JobDetail/R50033987/summer-2027-fox-news-media-internship-program-los-angeles-fox-news-media",
+      "skills": [
+        "journalism",
+        "production",
+        "current events"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate",
+        "Sophomore",
+        "Junior",
+        "Senior"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "TA",
+      "org": "Television Academy Foundation",
+      "title": "Summer Television Internships",
+      "type": "Program",
+      "location": "Los Angeles area · In-person or hybrid",
+      "pay": "",
+      "due": "2027-01-13",
+      "field": "Media & entertainment",
+      "details": "Paid eight-week placements across television disciplines including agency work, casting, cinematography, art direction, costume, production and more. Open to college students nationwide.",
+      "url": "https://www.televisionacademy.com/foundation/programs/internships/summer",
+      "skills": [
+        "television production",
+        "media",
+        "storytelling"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "SM",
+      "org": "Sony Music Entertainment",
+      "title": "Business & Legal Affairs Internship",
+      "type": "Internship",
+      "location": "New York, NY",
+      "pay": "$20/hr",
+      "due": "2027-01-15",
+      "field": "Law & public policy",
+      "details": "Music-industry legal placements covering contracts, licensing, rights management, digital business and legal research. Applicants must be current JD students with sophomore college standing or above.",
+      "url": "https://job-boards.greenhouse.io/sonymusicinternshipsus/jobs/8966376002",
+      "skills": [
+        "legal research",
+        "contracts",
+        "licensing"
+      ],
+      "levels": [
+        "Graduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "SM",
+      "org": "Sony Music Entertainment",
+      "title": "Miami Music Industry Internship",
+      "type": "Internship",
+      "location": "Miami, FL",
+      "pay": "",
+      "due": "2027-01-15",
+      "field": "Media & entertainment",
+      "details": "Paid, on-site placements in business development, label management, marketing, digital marketing, international marketing and analytics. Requires English and Spanish fluency and sophomore standing or above.",
+      "url": "https://job-boards.greenhouse.io/sonymusicinternshipsus/jobs/8966000002",
+      "skills": [
+        "music business",
+        "marketing",
+        "Spanish"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate",
+        "Sophomore",
+        "Junior",
+        "Senior"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "SM",
+      "org": "Sony Music Entertainment",
+      "title": "New York Music Industry Internship",
+      "type": "Internship",
+      "location": "New York, NY",
+      "pay": "$17/hr",
+      "due": "2027-01-15",
+      "field": "Media & entertainment",
+      "details": "On-site placements across A&R, archives, brand partnerships, communications, finance, HR, marketing, publicity, royalties, studio/audio, touring and video. Sophomore standing or above required.",
+      "url": "https://job-boards.greenhouse.io/sonymusicinternshipsus/jobs/8965978002",
+      "skills": [
+        "music business",
+        "marketing",
+        "communications"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate",
+        "Sophomore",
+        "Junior",
+        "Senior"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "SM",
+      "org": "Sony Music Entertainment",
+      "title": "Provident Entertainment Marketing Internship",
+      "type": "Internship",
+      "location": "Nashville, TN",
+      "pay": "",
+      "due": "2027-01-15",
+      "field": "Marketing & communications",
+      "details": "On-site marketing internship with Provident Entertainment as part of Sony Music’s paid summer program. Applicants must be enrolled in an associate’s, bachelor’s or graduate program and have sophomore standing or above.",
+      "url": "https://job-boards.greenhouse.io/sonymusicinternshipsus/jobs/8966936002",
+      "skills": [
+        "music marketing",
+        "social media",
+        "communications"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate",
+        "Sophomore",
+        "Junior",
+        "Senior"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "SM",
+      "org": "Sony Music Entertainment",
+      "title": "Nashville Media Internship",
+      "type": "Internship",
+      "location": "Nashville, TN",
+      "pay": "",
+      "due": "2027-01-15",
+      "field": "Media & entertainment",
+      "details": "Paid, on-site internship supporting media work at Sony Music Nashville. Applicants must be enrolled in an associate’s, bachelor’s or graduate program and have sophomore standing or above.",
+      "url": "https://job-boards.greenhouse.io/sonymusicinternshipsus/jobs/8966971002",
+      "skills": [
+        "media",
+        "publicity",
+        "music business"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate",
+        "Sophomore",
+        "Junior",
+        "Senior"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "HC&V",
+      "org": "Holthouse Carlin & Van Trigt",
+      "title": "M&A Advisory Internship – Summer 2027",
+      "type": "Internship",
+      "location": "Pasadena, CA · hybrid",
+      "pay": "Paid",
+      "due": "",
+      "field": "Finance & accounting",
+      "details": "College students; exact class year not stated. Internship · finance opportunity; verify full requirements on the official page.",
+      "url": "https://jobs.lever.co/hcvt/98d68656-0dfb-4fa6-9a95-8d668022c588",
+      "skills": [
+        "m&a",
+        "finance",
+        "excel",
+        "accounting"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "C",
+      "org": "Cologix",
+      "title": "Data Center AI and Software Development Intern",
+      "type": "Internship",
+      "location": "Denver-area data center portfolio; location on posting",
+      "pay": "Paid",
+      "due": "",
+      "field": "Data & AI",
+      "details": "Rising junior or senior in an undergraduate program. Internship · software / AI opportunity; verify full requirements on the official page.",
+      "url": "https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9",
+      "skills": [
+        "python",
+        "ai",
+        "automation",
+        "technical documentation"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate",
+        "Junior",
+        "Senior"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "M",
+      "org": "Moloco",
+      "title": "Software Engineer Intern (2027 Summer U.S.)",
+      "type": "Internship",
+      "location": "Menlo Park, CA or Seattle, WA",
+      "pay": "Paid",
+      "due": "",
+      "field": "Computer science & IT",
+      "details": "Enrolled BS/MS/PhD in CS or related; BS/MS graduation by June 2028; 12 weeks full time. Internship · software engineering opportunity; verify full requirements on the official page.",
+      "url": "https://job-boards.greenhouse.io/moloco/jobs/8220100003",
+      "skills": [
+        "c/c++",
+        "java",
+        "go",
+        "rust",
+        "distributed systems"
+      ],
+      "levels": [
+        "Graduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "M",
+      "org": "Moloco",
+      "title": "Machine Learning Engineer Intern (2027 Summer U.S.)",
+      "type": "Internship",
+      "location": "U.S. locations on posting",
+      "pay": "Paid",
+      "due": "",
+      "field": "Data & AI",
+      "details": "Enrolled technical degree; 12 weeks full time. Internship · AI / ML opportunity; verify full requirements on the official page.",
+      "url": "https://job-boards.greenhouse.io/moloco/jobs/8220103003",
+      "skills": [
+        "machine learning",
+        "python",
+        "modeling"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "LLNL",
+      "org": "Lawrence Livermore National Laboratory",
+      "title": "Data Science Institute Undergraduate Student Intern",
+      "type": "Internship",
+      "location": "Livermore, CA · possible hybrid",
+      "pay": "Paid",
+      "due": "2027-01-15",
+      "field": "Data & AI",
+      "details": "Current undergraduate in CS, math, statistics, physics, chemistry, engineering or related. Research internship · STEM / data opportunity; verify full requirements on the official page.",
+      "url": "https://jobs.smartrecruiters.com/LLNL/3743990015289136-data-science-institute-undergraduate-student-intern---summer-2027",
+      "skills": [
+        "python",
+        "statistics",
+        "research",
+        "data science"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "NJPL",
+      "org": "NASA Jet Propulsion Laboratory",
+      "title": "JPL Summer Internship Program",
+      "type": "Internship",
+      "location": "Pasadena, CA · on site",
+      "pay": "Paid",
+      "due": "2027-03-12",
+      "field": "Research",
+      "details": "Undergraduate or graduate STEM student; program eligibility rules apply. Research internship · STEM opportunity; verify full requirements on the official page.",
+      "url": "https://www.jpl.nasa.gov/edu/internships/apply/jpl-summer-internship-program",
+      "skills": [
+        "aerospace",
+        "engineering",
+        "science",
+        "computing"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "GM",
+      "org": "General Matter",
+      "title": "Information Technology Intern",
+      "type": "Internship",
+      "location": "Los Angeles, CA · on site",
+      "pay": "Paid",
+      "due": "",
+      "field": "Computer science & IT",
+      "details": "Current undergraduate or graduate student in IT, CS or related; U.S.-person/export-control requirement. Internship · IT opportunity; verify full requirements on the official page.",
+      "url": "https://job-boards.greenhouse.io/generalmatter/jobs/5440483008",
+      "skills": [
+        "it support",
+        "infrastructure",
+        "cybersecurity"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "O",
+      "org": "Oklo",
+      "title": "General Internship Application 2027",
+      "type": "Internship",
+      "location": "Santa Clara, CA or offices in Denver, Brooklyn, Idaho Falls, Washington, DC",
+      "pay": "Paid",
+      "due": "",
+      "field": "All majors",
+      "details": "Enrolled or 2027 graduate in bachelor's or master's program; 30–40 hours weekly. Internship · engineering / business / multidisciplinary opportunity; verify full requirements on the official page.",
+      "url": "https://job-boards.greenhouse.io/oklo/jobs/6204291004",
+      "skills": [
+        "nuclear energy",
+        "engineering",
+        "operations",
+        "policy"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate",
+        "Recent graduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "FC",
+      "org": "FOX Corporation",
+      "title": "Summer 2027 Internship Program – Los Angeles",
+      "type": "Internship",
+      "location": "Los Angeles, CA · on site",
+      "pay": "$20/hr",
+      "due": "2027-01-10",
+      "field": "Media & entertainment",
+      "details": "Enrolled undergraduate or graduate; sophomore standing or above. Internship · corporate / media opportunity; verify full requirements on the official page.",
+      "url": "https://www.foxcareers.com/search/jobdetail/r50034004/summer-2027-fox-corporation-internship-program-los-angeles-ca-fox-corporation",
+      "skills": [
+        "learning & development",
+        "business",
+        "communications"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate",
+        "Sophomore"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "FC",
+      "org": "FOX Corporation",
+      "title": "Studio ID Intern",
+      "type": "Internship",
+      "location": "Los Angeles, CA · on site",
+      "pay": "$20/hr",
+      "due": "2027-01-10",
+      "field": "Computer science & IT",
+      "details": "Enrolled undergraduate or graduate; sophomore standing or above. Internship · security / IT / administration opportunity; verify full requirements on the official page.",
+      "url": "https://fox.wd1.myworkdayjobs.com/domestic/job/Los-Angeles-California-USA/Summer-2027-FOX-Corporation-Internship-Program---Studio-ID---Los-Angeles--CA_R50033972",
+      "skills": [
+        "access control",
+        "excel",
+        "it",
+        "criminal justice"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate",
+        "Sophomore"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "FC",
+      "org": "FOX Corporation",
+      "title": "Planning, Design and Construction Intern",
+      "type": "Internship",
+      "location": "Los Angeles, CA · on site",
+      "pay": "$20/hr",
+      "due": "2027-01-10",
+      "field": "Construction & architecture",
+      "details": "Enrolled undergraduate or graduate; sophomore standing or above. Internship · architecture / construction opportunity; verify full requirements on the official page.",
+      "url": "https://fox.wd1.myworkdayjobs.com/domestic/job/los-angeles-california-usa/summer-2027-fox-corporation-internship---planning--design--and-construction---los-angeles_r50034253",
+      "skills": [
+        "autocad",
+        "rhino",
+        "adobe",
+        "architectural drawings"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate",
+        "Sophomore"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "WD",
+      "org": "Western Digital",
+      "title": "Software Engineering Intern",
+      "type": "Internship",
+      "location": "San Jose, Irvine, Fremont, Longmont, Colorado Springs or Rochester",
+      "pay": "Paid; location-dependent",
+      "due": "",
+      "field": "Computer science & IT",
+      "details": "Student / early-career pipeline; coursework and personal projects accepted. Internship · software engineering opportunity; verify full requirements on the official page.",
+      "url": "https://jobs.smartrecruiters.com/WesternDigital/744000138727213",
+      "skills": [
+        "c/c++",
+        "python",
+        "java",
+        "go",
+        "sql",
+        "javascript"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": [
+        "No prior experience",
+        "No prior internship"
+      ]
+    },
+    {
+      "mark": "WD",
+      "org": "Western Digital",
+      "title": "Hardware Engineering Intern",
+      "type": "Internship",
+      "location": "San Jose, CA and other U.S. engineering sites",
+      "pay": "$34.52–$46/hr for listed San Jose role",
+      "due": "",
+      "field": "Engineering",
+      "details": "Student / early-career pipeline; coursework, labs, capstones or personal projects accepted. Internship · hardware engineering opportunity; verify full requirements on the official page.",
+      "url": "https://jobs.smartrecruiters.com/WesternDigital/744000140949875",
+      "skills": [
+        "embedded systems",
+        "firmware",
+        "asic",
+        "testing"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "WD",
+      "org": "Western Digital",
+      "title": "Global Supply Chain & Procurement Intern",
+      "type": "Internship",
+      "location": "U.S. sites on posting",
+      "pay": "Paid",
+      "due": "",
+      "field": "Business & sales",
+      "details": "Bachelor's student in industrial engineering, supply chain, business or related; graduating Dec. 2027–June 2028. Internship · supply chain / business opportunity; verify full requirements on the official page.",
+      "url": "https://jobs.smartrecruiters.com/westerndigital/744000165141479",
+      "skills": [
+        "excel",
+        "procurement",
+        "logistics",
+        "python/sql helpful"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "WD",
+      "org": "Western Digital",
+      "title": "Financial Analyst Intern – Undergraduate & MBA",
+      "type": "Internship",
+      "location": "U.S. sites on posting",
+      "pay": "Paid",
+      "due": "",
+      "field": "Finance & accounting",
+      "details": "Current undergraduate or MBA student. Internship · finance / accounting opportunity; verify full requirements on the official page.",
+      "url": "https://jobs.smartrecruiters.com/WesternDigital/744000148348049",
+      "skills": [
+        "financial analysis",
+        "accounting",
+        "excel"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "WD",
+      "org": "Western Digital",
+      "title": "Sales & Marketing Intern",
+      "type": "Internship",
+      "location": "Southern California · remote office designation",
+      "pay": "Paid",
+      "due": "",
+      "field": "Marketing & communications",
+      "details": "Current student available full-time for 12 weeks. Internship · sales / marketing opportunity; verify full requirements on the official page.",
+      "url": "https://jobs.smartrecruiters.com/WesternDigital/744000148618930",
+      "skills": [
+        "sales",
+        "marketing",
+        "data storage",
+        "communications"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "W/M",
+      "org": "Wasserman / MUSIC·TEAM",
+      "title": "Summer 2027 Music Internship Program",
+      "type": "Internship",
+      "location": "Los Angeles, CA · on site",
+      "pay": "Paid",
+      "due": "2027-01-08",
+      "field": "Media & entertainment",
+      "details": "College students; full-time availability June 7–Aug. 13. Internship · music / entertainment opportunity; verify full requirements on the official page.",
+      "url": "https://teamwass.wd5.myworkdayjobs.com/en-US/WassermanCareers/job/USA-CA---Los-Angeles-HQ/Summer-2027-Music-Internship-Program---MUSICTEAM_R5805",
+      "skills": [
+        "music business",
+        "talent representation",
+        "operations"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "P",
+      "org": "PulteGroup",
+      "title": "Construction Intern – Southern California",
+      "type": "Internship",
+      "location": "Mission Viejo, CA / Southern California",
+      "pay": "$21–$27/hr",
+      "due": "2027-03-12",
+      "field": "Construction & architecture",
+      "details": "At least 18; enrolled undergrad/grad or just graduated; minimum sophomore standing. Internship · construction / business opportunity; verify full requirements on the official page.",
+      "url": "https://pultegroup.wd1.myworkdayjobs.com/PGI/job/Mission-Viejo-CA/Construction-Intern-Summer-2027---Southern-California_JR9856",
+      "skills": [
+        "construction management",
+        "engineering",
+        "architecture",
+        "business"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate",
+        "Recent graduate",
+        "Sophomore"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "DE&E",
+      "org": "Disney Entertainment & ESPN Technology",
+      "title": "UX Design Intern",
+      "type": "Internship",
+      "location": "Glendale, CA",
+      "pay": "Paid",
+      "due": "",
+      "field": "Design & arts",
+      "details": "Enrolled student taking at least one class at application or current Disney program participant. Internship · product design opportunity; verify full requirements on the official page.",
+      "url": "https://join.disneycareers.com/global/en/job/10166038/UX-Design-Intern-Glendale-CA-Summer-2027",
+      "skills": [
+        "ux design",
+        "prototyping",
+        "user research"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "CON",
+      "org": "City of Norfolk",
+      "title": "Executive Internship Program",
+      "type": "Internship",
+      "location": "Norfolk, VA · assignment-dependent",
+      "pay": "$17/hr",
+      "due": "2027-01-24",
+      "field": "Law & public policy",
+      "details": "Undergraduate or graduate student. Internship · local government opportunity; verify full requirements on the official page.",
+      "url": "https://www.governmentjobs.com/jobs/5562521-0/executive-intern-municipal-intern-ii",
+      "skills": [
+        "public service",
+        "economics",
+        "environment",
+        "education",
+        "administration"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "FJCC",
+      "org": "Fifteenth Judicial Circuit Court",
+      "title": "Undergraduate Summer Internship Program",
+      "type": "Internship",
+      "location": "West Palm Beach, FL · on site",
+      "pay": "Unpaid / benefits not provided on posting",
+      "due": "2027-01-15",
+      "field": "Law & public policy",
+      "details": "Junior or senior pursuing bachelor's degree; interest in law school. Internship · law / judiciary opportunity; verify full requirements on the official page.",
+      "url": "https://www.governmentjobs.com/careers/15thcircuit/jobs/5558391/undergraduate-summer-internship-program",
+      "skills": [
+        "legal research",
+        "writing",
+        "case management"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Junior",
+        "Senior"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "BAAD",
+      "org": "Bay Area Air District",
+      "title": "College Intern",
+      "type": "Internship",
+      "location": "Bay Area, CA · hybrid possible; at least two onsite days",
+      "pay": "Paid",
+      "due": "",
+      "field": "Environment",
+      "details": "Entering junior, senior or graduate level in listed majors. Internship · environmental / IT / public service opportunity; verify full requirements on the official page.",
+      "url": "https://www.governmentjobs.com/careers/baaqmd/jobs/5521790/college-intern",
+      "skills": [
+        "environmental science",
+        "it support",
+        "power platform",
+        "policy"
+      ],
+      "levels": [
+        "Graduate",
+        "Junior",
+        "Senior"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "NMOA",
+      "org": "National Museum of Asian Art / Smithsonian",
+      "title": "Summer Undergraduate Internship Program",
+      "type": "Internship",
+      "location": "Washington, DC",
+      "pay": "Paid",
+      "due": "2027-02-28",
+      "field": "Design & arts",
+      "details": "Current undergraduate; specifically designed for little or no museum experience. Internship · museums / arts / business opportunity; verify full requirements on the official page.",
+      "url": "https://internships.si.edu/opportunity/undergraduate-internship-national-museum-asian-art",
+      "skills": [
+        "collections",
+        "design",
+        "finance",
+        "hr",
+        "marketing",
+        "digital media"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": [
+        "No prior experience",
+        "No prior internship"
+      ]
+    },
+    {
+      "mark": "WM",
+      "org": "Wende Museum",
+      "title": "Collections Internship",
+      "type": "Internship",
+      "location": "Culver City, CA · part time",
+      "pay": "$18/hr for 120 hours; course credit available",
+      "due": "",
+      "field": "Design & arts",
+      "details": "Current undergraduate, graduate student or recent graduate. Internship · museum / archives opportunity; verify full requirements on the official page.",
+      "url": "https://wendemuseum.org/opportunities",
+      "skills": [
+        "collections management",
+        "artifact research",
+        "archives"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate",
+        "Recent graduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "LOC",
+      "org": "Library of Congress",
+      "title": "Library of Congress Internships (LOCI)",
+      "type": "Internship",
+      "location": "Washington, DC or remote, project-dependent",
+      "pay": "Paid",
+      "due": "2027-01-04",
+      "field": "All majors",
+      "details": "Undergraduate, graduate students and recent graduates; no prior experience required. Internship · libraries / IT / communications / policy opportunity; verify full requirements on the official page.",
+      "url": "https://www.loc.gov/item/internships/loci-program",
+      "skills": [
+        "archives",
+        "cybersecurity",
+        "data",
+        "hr",
+        "marketing",
+        "law"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate",
+        "Recent graduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": [
+        "No prior experience",
+        "No prior internship"
+      ]
+    },
+    {
+      "mark": "HTCS",
+      "org": "Harvard T.H. Chan School of Public Health",
+      "title": "Biological Sciences in Public Health Summer Internship",
+      "type": "Internship",
+      "location": "Boston, MA · on site",
+      "pay": "Stipend, housing and travel",
+      "due": "2027-02-05",
+      "field": "Health & life sciences",
+      "details": "Rising junior or senior in fall 2027; U.S. citizen/permanent resident; age 18+. Research internship · public health / biology opportunity; verify full requirements on the official page.",
+      "url": "https://hsph.harvard.edu/fellowship-special-program/biological-sciences-undergraduate-summer-internship",
+      "skills": [
+        "biology",
+        "lab research",
+        "public health"
+      ],
+      "levels": [
+        "Junior",
+        "Senior"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "mark": "GF",
+      "org": "Getty Foundation",
+      "title": "Getty Marrow Undergraduate Internships",
+      "type": "Internship",
+      "location": "Los Angeles County",
+      "pay": "$7,400 stipend",
+      "due": "2027-01-20",
+      "field": "Design & arts",
+      "details": "Undergraduates from any field; LA County residency/college and program-specific work authorization rules; community college and trade-school students eligible. Internship · arts / museums opportunity; verify full requirements on the official page.",
+      "url": "https://www.getty.edu/projects/getty-marrow-undergraduate-internships",
+      "skills": [
+        "arts administration",
+        "museums",
+        "community college"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": [
+        "Community college"
+      ]
+    },
+    {
+      "mark": "SO&M",
+      "org": "Skidmore, Owings & Merrill",
+      "title": "Marketing Intern",
+      "type": "Internship",
+      "location": "Los Angeles, CA · full time",
+      "pay": "$25–$27/hr",
+      "due": "2027-01-18",
+      "field": "Marketing & communications",
+      "details": "Interest in marketing and communications; CRM knowledge is optional. Internship · marketing / architecture opportunity; verify full requirements on the official page.",
+      "url": "https://som.wd5.myworkdayjobs.com/en-US/external/job/Los-Angeles/Marketing-Intern_R-4236",
+      "skills": [
+        "communications",
+        "google/microsoft/adobe suites",
+        "crm"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "LACS",
+      "org": "Los Angeles County Sanitation Districts",
+      "title": "Budget Analyst Intern",
+      "type": "Internship",
+      "location": "Whittier, CA · summer full time",
+      "pay": "$21–$26/hr",
+      "due": "",
+      "field": "Finance & accounting",
+      "details": "Enrolled in summer/fall 2027 in business, finance, accounting or related. Internship · finance / public sector opportunity; verify full requirements on the official page.",
+      "url": "https://www.governmentjobs.com/careers/lacsd/jobs/5518453/budget-analyst-intern",
+      "skills": [
+        "budgeting",
+        "finance",
+        "accounting",
+        "environmental services"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "LACS",
+      "org": "Los Angeles County Sanitation Districts",
+      "title": "GIS Analyst Intern",
+      "type": "Internship",
+      "location": "Whittier, CA · summer full time",
+      "pay": "$21–$26/hr",
+      "due": "",
+      "field": "Environment",
+      "details": "Enrolled in summer/fall 2027 in geography, environmental science, urban planning or related. Internship · GIS / planning opportunity; verify full requirements on the official page.",
+      "url": "https://www.governmentjobs.com/careers/lacsd/jobs/5518271/gis-analyst-intern",
+      "skills": [
+        "gis",
+        "mapping",
+        "planning",
+        "environmental review"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "WU",
+      "org": "WSP USA",
+      "title": "MEP Engineering Intern",
+      "type": "Internship",
+      "location": "Los Angeles, San Francisco, Irvine, San Diego or Riverside, CA",
+      "pay": "Paid; location-dependent",
+      "due": "",
+      "field": "Engineering",
+      "details": "Enrolled undergraduate/graduate; ME, EE, architectural or plumbing engineering; graduation Aug. 2027 or later. Internship · mechanical / electrical engineering opportunity; verify full requirements on the official page.",
+      "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99030",
+      "skills": [
+        "mep",
+        "design calculations",
+        "field work"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "SCE",
+      "org": "Southern California Edison",
+      "title": "Civil or Structural Engineering Intern",
+      "type": "Internship",
+      "location": "Pomona / Rosemead, CA",
+      "pay": "Paid; union range not exposed in result",
+      "due": "",
+      "field": "Engineering",
+      "details": "Pursuing bachelor's or higher in civil/structural engineering; graduation Dec. 2027 or later. Internship · civil engineering opportunity; verify full requirements on the official page.",
+      "url": "https://www.edisoncareers.com/job/23751588",
+      "skills": [
+        "civil design",
+        "structures",
+        "utilities"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "DG",
+      "org": "DLR Group",
+      "title": "Electrical Engineering Intern",
+      "type": "Internship",
+      "location": "Los Angeles, CA · on site",
+      "pay": "Paid",
+      "due": "",
+      "field": "Engineering",
+      "details": "Current student in electrical/architectural engineering or related. Internship · electrical engineering opportunity; verify full requirements on the official page.",
+      "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441288008",
+      "skills": [
+        "building electrical systems",
+        "revit/cad",
+        "construction documents"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "DG",
+      "org": "DLR Group",
+      "title": "Mechanical Engineering Intern",
+      "type": "Internship",
+      "location": "Los Angeles, CA · on site",
+      "pay": "Paid",
+      "due": "",
+      "field": "Engineering",
+      "details": "Current student in mechanical/architectural engineering or related. Internship · mechanical engineering opportunity; verify full requirements on the official page.",
+      "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441262008",
+      "skills": [
+        "hvac",
+        "building systems",
+        "revit/cad"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "R",
+      "org": "Rosendin",
+      "title": "Engineering Internship – Northern California",
+      "type": "Internship",
+      "location": "Northern California",
+      "pay": "Paid",
+      "due": "",
+      "field": "Construction & architecture",
+      "details": "Bachelor's student graduating Dec. 2027 or later; junior/senior preferred. Internship · electrical construction / engineering opportunity; verify full requirements on the official page.",
+      "url": "https://rosendin.wd1.myworkdayjobs.com/careers/job/Office-CA-Concord/XMLNAME-2027-Summer-Internship---Engineering--Northern-California-_JR106547",
+      "skills": [
+        "electrical systems",
+        "construction",
+        "design"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Junior",
+        "Senior"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "BO",
+      "org": "Blue Origin",
+      "title": "Electrical Systems Engineering Internship – Undergraduate",
+      "type": "Internship",
+      "location": "Seattle, Space Coast, Huntsville, Denver or Los Angeles",
+      "pay": "Paid",
+      "due": "",
+      "field": "Engineering",
+      "details": "Undergraduate engineering student; export-control/work authorization rules apply. Internship · aerospace / electrical engineering opportunity; verify full requirements on the official page.",
+      "url": "https://blueorigin.wd5.myworkdayjobs.com/en-US/BlueOrigin/job/Greater-Seattle-Area/Summer-2027-Electrical-Systems-Engineering-Internship---Undergraduate_R71438",
+      "skills": [
+        "avionics",
+        "pcb",
+        "controls",
+        "test",
+        "power systems"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "MP",
+      "org": "Mission Produce",
+      "title": "Summer 2027 Internship Program",
+      "type": "Internship",
+      "location": "Oxnard, CA · on site",
+      "pay": "$20–$24/hr; housing assistance available",
+      "due": "2027-01-04",
+      "field": "Operations & logistics",
+      "details": "Bachelor's/master's student in agriculture, business, economics, marketing, communications, supply chain or related. Internship · agriculture / business opportunity; verify full requirements on the official page.",
+      "url": "https://missionproduce.hire.trakstar.com/jobs/fk0ztdh",
+      "skills": [
+        "operations",
+        "sales",
+        "marketing",
+        "food safety",
+        "supply chain"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "mark": "C",
+      "org": "Cargill",
+      "title": "Food Innovation R&D Intern 2027",
+      "type": "Internship",
+      "location": "Plymouth, MN · lab/plant/office",
+      "pay": "Paid",
+      "due": "",
+      "field": "Health & life sciences",
+      "details": "BS/MS food science or related; graduation Dec. 2027–May 2028; 12 weeks. Internship · food science / R&D opportunity; verify full requirements on the official page.",
+      "url": "https://careers.cargill.com/en/job/plymouth/food-innovation-r-and-d-intern-2027/23251/100719842816",
+      "skills": [
+        "food science",
+        "chemistry",
+        "pilot plant",
+        "r&d"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "FI",
+      "org": "F3 Innovate",
+      "title": "TerraTech Summer Internship",
+      "type": "Internship",
+      "location": "California Central Valley",
+      "pay": "Paid",
+      "due": "",
+      "field": "Environment",
+      "details": "Undergraduate or graduate student. Internship · agriculture / AI / sustainability opportunity; verify full requirements on the official page.",
+      "url": "https://www.f3i.org/terratech",
+      "skills": [
+        "food systems",
+        "robotics",
+        "data science",
+        "automation"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "G/MJ",
+      "org": "Gannett / Milwaukee Journal Sentinel",
+      "title": "2027 Summer Grant-Funded Journalism Internship",
+      "type": "Internship",
+      "location": "Newsrooms nationwide; placement-dependent",
+      "pay": "Paid",
+      "due": "2027-01-15",
+      "field": "Media & entertainment",
+      "details": "College students or recent graduates; junior year preferred. Internship · journalism opportunity; verify full requirements on the official page.",
+      "url": "https://jobs.dayforcehcm.com/gannett/gannettinternships/jobs/92728",
+      "skills": [
+        "reporting",
+        "video",
+        "social media",
+        "photography"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate",
+        "Recent graduate",
+        "Junior"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "UIFC",
+      "org": "USC Institute for Creative Technologies",
+      "title": "Research Experience for Undergraduates",
+      "type": "Program",
+      "location": "Los Angeles, CA · on site",
+      "pay": "$8,650 package, housing, up to $600 travel",
+      "due": "2027-01-27",
+      "field": "Media & entertainment",
+      "details": "Current undergraduate; U.S. citizen/permanent resident. REU · computing / media / psychology opportunity; verify full requirements on the official page.",
+      "url": "https://ict.usc.edu/reu",
+      "skills": [
+        "hci",
+        "vr",
+        "graphics",
+        "ai",
+        "animation",
+        "linguistics"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "mark": "HM",
+      "org": "Harvard MRSEC",
+      "title": "2027 Materials Research REU",
+      "type": "Program",
+      "location": "Cambridge, MA · on site",
+      "pay": "",
+      "due": "2027-02-01",
+      "field": "Engineering",
+      "details": "Current undergraduate; U.S. citizen/permanent resident/national; graduation no earlier than Dec. 2028. REU · materials science / engineering opportunity; verify full requirements on the official page.",
+      "url": "https://www.mrsec.harvard.edu/education/REU_2027.php",
+      "skills": [
+        "materials",
+        "physics",
+        "chemistry",
+        "engineering"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "JHL",
+      "org": "Johns Hopkins LCSR",
+      "title": "AI-CARE Summer REU",
+      "type": "Program",
+      "location": "Baltimore, MD · on site",
+      "pay": "",
+      "due": "2027-02-01",
+      "field": "Health & life sciences",
+      "details": "U.S. citizen/permanent resident; completed freshman year and one semester engineering; still undergraduate. REU · robotics / healthcare AI opportunity; verify full requirements on the official page.",
+      "url": "https://lcsr.jhu.edu/education/summer-reu-program",
+      "skills": [
+        "robotics",
+        "sensing",
+        "ai",
+        "healthcare"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate",
+        "Freshman"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": [
+        "Freshman friendly"
+      ]
+    },
+    {
+      "mark": "MHO",
+      "org": "MIT Haystack Observatory",
+      "title": "Research Experiences for Undergraduates",
+      "type": "Program",
+      "location": "Westford, MA · on site",
+      "pay": "Paid",
+      "due": "2027-02-01",
+      "field": "Engineering",
+      "details": "Undergraduate who has not graduated before June 2027; NSF eligibility applies. REU · science / engineering / CS opportunity; verify full requirements on the official page.",
+      "url": "https://www.haystack.mit.edu/haystack-public-outreach/research-experiences-for-undergraduates-reu",
+      "skills": [
+        "radio astronomy",
+        "engineering",
+        "computer science"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "CFPR",
+      "org": "CSU Fullerton Project RAISE",
+      "title": "Undergraduate Research Experience",
+      "type": "Program",
+      "location": "Fullerton, CA · on site",
+      "pay": "$8,500 stipend",
+      "due": "2027-03-01",
+      "field": "Research",
+      "details": "Student at one of ten named Southern California partner community colleges; first-year students can qualify with specified AP math. Research program · STEM opportunity; verify full requirements on the official page.",
+      "url": "https://www.fullerton.edu/projectraise/community-college-students/ure",
+      "skills": [
+        "community college",
+        "stem research",
+        "poster presentation"
+      ],
+      "levels": [
+        "Freshman"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": [
+        "Community college",
+        "Freshman friendly"
+      ]
+    },
+    {
+      "mark": "NDBS",
+      "org": "Notre Dame Biological Sciences",
+      "title": "NSF Summer REU",
+      "type": "Program",
+      "location": "Notre Dame, IN · on site",
+      "pay": "$7,000 stipend, housing, $1,400 meals, up to $500 travel",
+      "due": "",
+      "field": "Health & life sciences",
+      "details": "Current freshman, sophomore, junior or non-graduating senior in biological sciences; U.S. citizen/permanent resident. REU · biology opportunity; verify full requirements on the official page.",
+      "url": "https://academicweb.nd.edu/~biosreu/apply.html",
+      "skills": [
+        "freshman-friendly",
+        "biology",
+        "lab research"
+      ],
+      "levels": [
+        "Freshman",
+        "Sophomore",
+        "Junior",
+        "Senior"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": [
+        "Freshman friendly",
+        "Housing"
+      ]
+    },
+    {
+      "mark": "V",
+      "org": "Vestwell",
+      "title": "2027 Summer Internship Program",
+      "type": "Internship",
+      "location": "U.S. locations / team-dependent",
+      "pay": "Paid",
+      "due": "",
+      "field": "All majors",
+      "details": "Current students; exact class year varies by placement. Internship · fintech / multidisciplinary opportunity; verify full requirements on the official page.",
+      "url": "https://job-boards.greenhouse.io/vestwell/jobs/8039992003",
+      "skills": [
+        "ai",
+        "cybersecurity",
+        "finance",
+        "compliance",
+        "sales",
+        "operations"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "OC",
+      "org": "Obra Capital",
+      "title": "2027 Summer Analyst – Operations",
+      "type": "Internship",
+      "location": "New York, NY · on site",
+      "pay": "$35/hr",
+      "due": "",
+      "field": "Finance & accounting",
+      "details": "Bachelor's in STEM/business; graduation Dec. 2027 or Spring 2028; 3.7 GPA. Internship · finance / operations opportunity; verify full requirements on the official page.",
+      "url": "https://job-boards.greenhouse.io/obracapitalinc/jobs/4528536009",
+      "skills": [
+        "investments",
+        "excel",
+        "sql/python/vba",
+        "operations"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "A",
+      "org": "Atlassian",
+      "title": "Marketing Business Operations Intern",
+      "type": "Internship",
+      "location": "San Francisco or remote U.S.",
+      "pay": "Paid",
+      "due": "",
+      "field": "Marketing & communications",
+      "details": "Current student; no F-1/J-1 or sponsorship for this role. Internship · marketing / AI opportunity; verify full requirements on the official page.",
+      "url": "https://www.atlassian.com/company/careers/details/26846",
+      "skills": [
+        "marketing analytics",
+        "ai agents",
+        "okrs",
+        "rovo"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "S",
+      "org": "Salesforce",
+      "title": "Product Solutions & Strategy Intern – Financial Services",
+      "type": "Internship",
+      "location": "U.S. location on posting",
+      "pay": "Paid",
+      "due": "",
+      "field": "Business & sales",
+      "details": "Bachelor's/master's in business, economics, finance, CS or related. Internship · product / business opportunity; verify full requirements on the official page.",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/Futureforce_Internships/job/Summer-2027-Intern---Product-Solutions---Strategy--Financial-Services_JR369852",
+      "skills": [
+        "crm",
+        "product strategy",
+        "research",
+        "go-to-market"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "RAVG",
+      "org": "Rivian and Volkswagen Group Technologies",
+      "title": "Technical Program Management Intern",
+      "type": "Internship",
+      "location": "Palo Alto or Irvine, CA · hybrid",
+      "pay": "$38–$51/hr; housing stipend eligible",
+      "due": "",
+      "field": "Engineering",
+      "details": "Pursuing CS, computer/electrical engineering or related; returning to school. Internship · technical program management opportunity; verify full requirements on the official page.",
+      "url": "https://jobs.ashbyhq.com/rivianvw.tech/7dabfc30-b9b7-4227-a6f8-38f169f599aa",
+      "skills": [
+        "integration testing",
+        "project planning",
+        "hardware/software"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "mark": "RAVG",
+      "org": "Rivian and Volkswagen Group Technologies",
+      "title": "Software Engineering Intern – Applications, Infotainment & Mobile",
+      "type": "Internship",
+      "location": "California locations · hybrid",
+      "pay": "Paid; amount varies by location",
+      "due": "",
+      "field": "Computer science & IT",
+      "details": "Pursuing CS/software engineering or related; returning to school. Internship · software engineering opportunity; verify full requirements on the official page.",
+      "url": "https://jobs.ashbyhq.com/rivianvw.tech/7cc3dd48-631f-45ec-ae95-46c7cf05b160",
+      "skills": [
+        "android",
+        "mobile",
+        "infotainment",
+        "test automation"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "RAVG",
+      "org": "Rivian and Volkswagen Group Technologies",
+      "title": "Software Engineering Intern – Vehicle Controls",
+      "type": "Internship",
+      "location": "California locations · hybrid",
+      "pay": "Paid; amount varies by location",
+      "due": "",
+      "field": "Engineering",
+      "details": "Pursuing CS, CE, EE or related; returning to school. Internship · embedded / controls opportunity; verify full requirements on the official page.",
+      "url": "https://jobs.ashbyhq.com/rivianvw.tech/cb3559f0-2514-45f1-8d36-a11fa1dded0c",
+      "skills": [
+        "vehicle controls",
+        "embedded software",
+        "c/c++"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "RAVG",
+      "org": "Rivian and Volkswagen Group Technologies",
+      "title": "Software Engineering Intern – Embedded Platforms",
+      "type": "Internship",
+      "location": "California locations · hybrid",
+      "pay": "Paid; amount varies by location",
+      "due": "",
+      "field": "Engineering",
+      "details": "Pursuing CS, CE, EE or related; returning to school. Internship · embedded systems opportunity; verify full requirements on the official page.",
+      "url": "https://jobs.ashbyhq.com/rivianvw.tech/30c3af69-2dfc-4224-9abc-b2d9c0c41048",
+      "skills": [
+        "embedded development",
+        "firmware",
+        "c/c++"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "RAVG",
+      "org": "Rivian and Volkswagen Group Technologies",
+      "title": "Software Engineering Intern – Connected Systems",
+      "type": "Internship",
+      "location": "California locations · hybrid",
+      "pay": "Paid; amount varies by location",
+      "due": "",
+      "field": "Computer science & IT",
+      "details": "Pursuing CS, CE, EE or related; returning to school. Internship · software / connected vehicles opportunity; verify full requirements on the official page.",
+      "url": "https://jobs.ashbyhq.com/rivianvw.tech/62e45b20-cbdc-4d16-9466-00bc158b7a7f",
+      "skills": [
+        "backend",
+        "telemetry",
+        "ota",
+        "test automation"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "RAVG",
+      "org": "Rivian and Volkswagen Group Technologies",
+      "title": "Data Engineering Intern – AI & Analytics",
+      "type": "Internship",
+      "location": "California locations · hybrid",
+      "pay": "Paid; amount varies by location",
+      "due": "",
+      "field": "Data & AI",
+      "details": "Pursuing technical degree; returning to school. Internship · data / AI opportunity; verify full requirements on the official page.",
+      "url": "https://jobs.ashbyhq.com/rivianvw.tech/7967cd44-5469-48b8-b69f-f036e4098464",
+      "skills": [
+        "data engineering",
+        "analytics",
+        "ml pipelines"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "FR",
+      "org": "First Resonance",
+      "title": "Forward Deployed Engineering Intern",
+      "type": "Internship",
+      "location": "El Segundo, CA · on site",
+      "pay": "$30–$35/hr",
+      "due": "",
+      "field": "Computer science & IT",
+      "details": "Programming experience through coursework/projects accepted; U.S.-person export-control requirement. Internship · software / manufacturing opportunity; verify full requirements on the official page.",
+      "url": "https://jobs.ashbyhq.com/first-resonance/465193ff-26d7-41d1-8202-2b4ecb22ad0a",
+      "skills": [
+        "python",
+        "manufacturing software",
+        "customer deployment"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": [
+        "No prior experience",
+        "No prior internship"
+      ]
+    },
+    {
+      "mark": "A",
+      "org": "Amplify",
+      "title": "Sales Intern",
+      "type": "Internship",
+      "location": "Remote U.S.; two-day Brooklyn experience",
+      "pay": "Paid",
+      "due": "",
+      "field": "Business & sales",
+      "details": "U.S. work authorization; relevant coursework/campus/customer-facing experience accepted. Internship · sales / education technology opportunity; verify full requirements on the official page.",
+      "url": "https://jobs.ashbyhq.com/amplify/d7018048-760b-492c-a6ab-d51673331ae2",
+      "skills": [
+        "sales",
+        "business development",
+        "communication"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "A",
+      "org": "Amplify",
+      "title": "Marketing Intern",
+      "type": "Internship",
+      "location": "Remote U.S.; two-day Brooklyn experience",
+      "pay": "Paid",
+      "due": "",
+      "field": "Marketing & communications",
+      "details": "U.S. work authorization; coursework, campus groups or freelance work accepted. Internship · marketing / education technology opportunity; verify full requirements on the official page.",
+      "url": "https://jobs.ashbyhq.com/amplify/c99b2457-451b-4a7b-a874-e50b955288f5",
+      "skills": [
+        "digital marketing",
+        "email",
+        "social media",
+        "content"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "A",
+      "org": "Amplify",
+      "title": "Customer Experience Intern",
+      "type": "Internship",
+      "location": "Remote U.S.; two-day Brooklyn experience",
+      "pay": "Paid",
+      "due": "",
+      "field": "Business & sales",
+      "details": "U.S. work authorization; full-time availability. Internship · customer research / edtech opportunity; verify full requirements on the official page.",
+      "url": "https://jobs.ashbyhq.com/amplify/cb658439-f141-451e-9949-8651dc8c549d",
+      "skills": [
+        "customer research",
+        "feedback analysis",
+        "problem solving"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "A",
+      "org": "Amplify",
+      "title": "Product Management Intern",
+      "type": "Internship",
+      "location": "Remote U.S.; two-day Brooklyn experience",
+      "pay": "Paid",
+      "due": "",
+      "field": "Computer science & IT",
+      "details": "U.S. work authorization; coursework/personal projects can demonstrate fit. Internship · product / edtech opportunity; verify full requirements on the official page.",
+      "url": "https://jobs.ashbyhq.com/amplify/c95f690f-28af-42b1-8847-5dcf14c1155e",
+      "skills": [
+        "product requirements",
+        "ux research",
+        "analytics"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "A",
+      "org": "Amplify",
+      "title": "IT Services Intern",
+      "type": "Internship",
+      "location": "Remote U.S.; two-day Brooklyn experience",
+      "pay": "Paid",
+      "due": "",
+      "field": "Computer science & IT",
+      "details": "U.S. work authorization; full-time availability. Internship · IT / edtech opportunity; verify full requirements on the official page.",
+      "url": "https://jobs.ashbyhq.com/amplify/ae648c1a-0973-440e-902d-cc41dc60f52f",
+      "skills": [
+        "it support",
+        "saas administration",
+        "security"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "A",
+      "org": "Amplify",
+      "title": "AI Scientist Intern",
+      "type": "Internship",
+      "location": "Remote U.S.; two-day Brooklyn experience",
+      "pay": "Paid",
+      "due": "",
+      "field": "Data & AI",
+      "details": "U.S. work authorization; ML/data modeling background. Internship · AI / education opportunity; verify full requirements on the official page.",
+      "url": "https://jobs.ashbyhq.com/amplify/bb45b7f6-dd7e-40e5-84e6-52e21650a7b8",
+      "skills": [
+        "ml",
+        "applied ai",
+        "personalization",
+        "research"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "DT",
+      "org": "DV Trading",
+      "title": "Software Developer Intern – DV Equities",
+      "type": "Internship",
+      "location": "New York, NY · on site",
+      "pay": "Paid",
+      "due": "",
+      "field": "Computer science & IT",
+      "details": "Student developer; C++ or Python track. Internship · software / finance opportunity; verify full requirements on the official page.",
+      "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4733138005",
+      "skills": [
+        "c++",
+        "python",
+        "low-latency systems",
+        "backtesting"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "WMOA",
+      "org": "Whitney Museum of American Art",
+      "title": "Research Resources – Archives Intern",
+      "type": "Internship",
+      "location": "New York, NY · on site",
+      "pay": "$6,500 stipend",
+      "due": "2027-02-01",
+      "field": "Design & arts",
+      "details": "Completed at least one year of coursework; all majors considered; freshmen ineligible. Internship · archives / museums opportunity; verify full requirements on the official page.",
+      "url": "https://whitneymuseumofamericanart.applytojob.com/apply/IMBf5MgtdF",
+      "skills": [
+        "archives",
+        "library science",
+        "public history",
+        "digitization"
+      ],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "WMOA",
+      "org": "Whitney Museum of American Art",
+      "title": "Education – Family Programs Intern",
+      "type": "Internship",
+      "location": "New York, NY · on site",
+      "pay": "$6,500 stipend",
+      "due": "2027-02-01",
+      "field": "Design & arts",
+      "details": "Program page says first- and second-year undergraduates ineligible; no museum experience required. Internship · museum education opportunity; verify full requirements on the official page.",
+      "url": "https://whitneymuseumofamericanart.applytojob.com/apply/eIOO58ztKc",
+      "skills": [
+        "education",
+        "art materials",
+        "event support",
+        "excel"
+      ],
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": []
+    },
+    {
+      "mark": "ECC",
+      "org": "El Camino College",
+      "title": "Intern South Bay",
+      "type": "Program",
+      "location": "Southern California",
+      "pay": "Paid",
+      "due": "2027-04-08",
+      "field": "All majors",
+      "details": "Paid eight-week internships for eligible El Camino students with 12–24 major-related units",
+      "url": "https://www.elcamino.edu/support/careers/intern-south-bay.php",
+      "skills": [],
+      "levels": [
+        "Undergraduate"
+      ],
+      "added": "2027-01-01",
+      "term": "Summer 2027",
+      "tags": [],
+      "opens": "2027-02-23"
+    },
     {
       "mark": "AHP",
       "org": "Art House Productions",
